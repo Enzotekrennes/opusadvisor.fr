@@ -30,7 +30,7 @@ export const sectors: Sector[] = [
     short: 'Devis, situations de travaux, relances, suivi de chantier et révision de prix.',
     href: '/secteurs/btp/',
     pilot: {
-      text: "Une application de chantiers construite en sous-traitance, pas encore de mission en direct : 3 places pilotes en Bretagne et Pays-de-la-Loire, système complet à tarif pilote.",
+      text: "Une application de planning et de devis de chantiers construite en sous-traitance, pas encore de mission en direct : 3 places pilotes en Bretagne et Pays-de-la-Loire, système complet à tarif pilote.",
       href: '/cas-clients/#programme-pilote',
     },
   },

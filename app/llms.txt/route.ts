@@ -67,7 +67,7 @@ export function GET() {
 
 ## Cas clients (missions réelles, sans nom de client)
 ${caseLines}
-- Bâtiment : une application de gestion des chantiers construite en sous-traitance pour une agence, chez une entreprise de traitement du bois. Pas encore de mission en direct dans le second œuvre.
+- Bâtiment : une application de gestion des chantiers (planning des chantiers et devis) construite en sous-traitance pour une agence, chez une entreprise de traitement du bois. Pas encore de mission en direct dans le second œuvre.
 - Programme Opus Pilotes : 3 places pour le BTP second œuvre en Bretagne et Pays-de-la-Loire.
 Détails : ${SITE_URL}/cas-clients/
 
