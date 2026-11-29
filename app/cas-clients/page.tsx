@@ -13,7 +13,7 @@ import sections from '@/components/sections/sections.module.css';
 import inner from '@/components/sections/inner.module.css';
 import { cases } from '@/lib/cases';
 
-const PAGE_URL = 'https://opusadvisor.fr/cas-clients';
+const PAGE_URL = 'https://opusadvisor.fr/cas-clients/';
 const PAGE_TITLE = 'Cas clients : formation, conciergerie, immobilier';
 const PAGE_DESCRIPTION =
   "Dossiers de financement automatisés, système de gestion d'une conciergerie repris et maintenu, outil de suivi d'agents immobiliers : nos missions réelles.";

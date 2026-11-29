@@ -3,7 +3,7 @@ import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { ServicesView } from '@/components/pages/ServicesView';
 
-const PAGE_URL = 'https://opusadvisor.fr/services';
+const PAGE_URL = 'https://opusadvisor.fr/services/';
 const PAGE_TITLE = 'Services et tarifs : audit et mise en œuvre';
 const PAGE_DESCRIPTION =
   'Pré-audit gratuit, diagnostic 2 500 €, mise en œuvre à partir de 5 500 €, Gardien dès 400 €/mois. Quatre étapes chiffrées, et l’Audit Stack à 990 € à part.';

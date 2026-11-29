@@ -6,7 +6,7 @@ import { Footer } from '@/components/layout/Footer';
 import { PageHero } from '@/components/sections/PageHero';
 import inner from '@/components/sections/inner.module.css';
 
-const PAGE_URL = 'https://opusadvisor.fr/projets';
+const PAGE_URL = 'https://opusadvisor.fr/projets/';
 const PAGE_TITLE = 'Cas clients — Opus Advisor';
 const PAGE_DESCRIPTION =
   "Cette page a été déplacée vers /cas-clients.";
@@ -14,7 +14,7 @@ const PAGE_DESCRIPTION =
 export const metadata: Metadata = {
   title: PAGE_TITLE,
   description: PAGE_DESCRIPTION,
-  alternates: { canonical: 'https://opusadvisor.fr/cas-clients' },
+  alternates: { canonical: 'https://opusadvisor.fr/cas-clients/' },
   robots: { index: false, follow: true },
   other: {
     refresh: '0; url=/cas-clients',
