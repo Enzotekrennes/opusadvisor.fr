@@ -24,7 +24,7 @@ faq:
 
 ## Où partent ces 13 heures
 
-En ordre de grandeur, pour une boîte du second œuvre, les devis prennent 3 à 4 heures. Les factures et les relances, 2 à 3 heures. La compta et les déclarations, encore 2 à 3 heures. Le reste se perd dans la gestion courante : un fournisseur à rappeler, [un dossier d'aide à compléter](/articles/maprimerenov-2026/), un planning à refaire parce qu'un client a décalé.
+En ordre de grandeur, pour une boîte du second œuvre, les devis prennent 3 à 4 heures. Les factures, [situations de travaux](/outils/calcul-situation-de-travaux/) comprises, et les relances, 2 à 3 heures. La compta et les déclarations, encore 2 à 3 heures. Le reste se perd dans la gestion courante : un fournisseur à rappeler, [un dossier d'aide à compléter](/articles/maprimerenov-2026/), un planning à refaire parce qu'un client a décalé.
 
 La CAPEB chiffrait déjà cette charge à 15 ou 20 % du temps de travail total. L'étude de 2026 confirme la tendance et l'aggrave. Et ce sont rarement des heures de bureau bien rangées : c'est le devis fait à 22 h, la relance repoussée au dimanche, la déclaration bouclée la veille de l'échéance.
 

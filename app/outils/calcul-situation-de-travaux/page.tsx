@@ -1,12 +1,73 @@
 import type { Metadata } from 'next';
 import { ToolPage, ToolH2, ToolP, Formula, ToolLink, ToolTable } from '@/components/pages/ToolPage';
 import { SituationCalculator } from '@/components/pages/calc/SituationCalculator';
+import { InvoiceSheet } from '@/components/pages/InvoiceSheet';
 
 const PAGE_URL = 'https://opusadvisor.fr/outils/calcul-situation-de-travaux/';
-const PAGE_TITLE = 'Facture de situation de travaux : calcul, exemple et mentions';
+const PAGE_TITLE = 'Facture de situation de travaux : calcul, modèle et exemple';
 const PAGE_DESCRIPTION =
-  "Calculez une facture de situation de travaux à partir de l'avancement cumulé : HT, TVA, retenue de garantie, net à payer. Exemple poste par poste et mentions obligatoires.";
+  "Calculez une situation de travaux à partir de l'avancement cumulé : HT, TVA, retenue de garantie, net à payer. Modèle de facture de situation et exemple poste par poste.";
 const MENTIONS_URL = 'https://entreprendre.service-public.fr/vosdroits/F31808';
+
+/** Situation 2 of the worked example below, laid out as an invoice (same figures as the tables). */
+const MODELE_FACTURE = `ÉLEC EXEMPLE, SARL
+Électricité générale (exemple fictif)
+1 rue de l'Exemple, 00000 Ville-Exemple
+SIREN 000 000 000
+
+FACTURE N° F-2027-118
+Situation de travaux n° 2, travaux réalisés en mars 2027
+Date d'émission : 31/03/2027
+
+Client : M. et Mme EXEMPLE
+3 allée de l'Exemple, 00000 Ville-Exemple
+Marché : devis n° D-2027-014 accepté le 12/01/2027, lot électricité
+
+Avancement cumulé par poste
+Tableau et protections : 100 % × 6 000 € HT =    6 000,00 €
+Câblage et appareillage : 60 % × 30 000 € HT =    18 000,00 €
+Éclairage : 40 % × 12 000 € HT =    4 800,00 €
+
+Cumul réalisé HT (60 % du marché)    28 800,00 €
+Déjà facturé HT (situation n° 1)    19 200,00 €
+Situation n° 2 HT    9 600,00 €
+TVA 10 %    960,00 €
+Total TTC    10 560,00 €
+Retenue de garantie (5 % du TTC)    528,00 €
+Net à payer    10 032,00 €
+
+Échéance : 30/04/2027
+Retenue de garantie restituée un an après la réception des travaux, sauf opposition motivée`;
+
+/** Questions shown at the bottom of the page and repeated in the FAQPage structured data. */
+const FAQ = [
+  {
+    q: "Qu'est-ce qu'une situation de travaux ?",
+    a: "C'est la facture qui fait payer au client la part d'un chantier déjà réalisée, en général chaque mois. On parle aussi de situation de chantier ou de facture d'avancement. Elle se calcule en cumulé : ce qui est réalisé depuis le début du chantier, moins ce qui a déjà été facturé.",
+  },
+  {
+    q: 'Une situation de travaux est-elle une vraie facture ?',
+    a: "Oui. Elle porte toutes les mentions obligatoires d'une facture. Entre entreprises, elle passera au format électronique avec les autres factures : au plus tard le 1er septembre 2027 pour une PME.",
+  },
+  {
+    q: "Quelle différence entre une situation et un acompte ?",
+    a: "L'acompte est versé avant que les travaux avancent, souvent à la commande. La situation paie l'avancement réellement constaté. La facture de solde arrête les comptes en fin de chantier.",
+  },
+  {
+    q: 'La retenue de garantie se calcule-t-elle sur le HT ou le TTC ?',
+    a: "La loi plafonne la retenue à 5 % sans dire HT ou TTC : c'est le marché qui fixe la base. En pratique, le TTC est le plus courant.",
+  },
+  {
+    q: 'À quel rythme envoyer les situations ?',
+    a: "Celui que fixe le contrat, le plus souvent une fois par mois. Faites constater l'avancement avant d'émettre la facture, surtout quand un maître d'œuvre doit la valider.",
+  },
+];
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: FAQ.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -21,7 +82,7 @@ export default function SituationPage() {
       url={PAGE_URL}
       breadcrumbName="Calcul d'une facture de situation"
       title="Calcul d'une facture de situation de travaux"
-      intro="Indiquez l'avancement du chantier et ce que vous avez déjà facturé : vous obtenez le montant de la situation, la TVA, la retenue de garantie et le net à payer."
+      intro="Indiquez l'avancement du chantier et ce que vous avez déjà facturé : vous obtenez le montant de la situation, la TVA, la retenue de garantie et le net à payer. Un modèle de facture complet suit le calculateur."
       calculator={<SituationCalculator />}
       ctaTitle="Vos situations partent-elles à temps ?"
       ctaText="Une situation envoyée avec dix jours de retard, c'est dix jours de trésorerie en moins. On relie le suivi de vos chantiers à votre facturation pour qu'elles partent à date. On en parle pendant le pré-audit : 30 minutes, gratuites."
@@ -75,6 +136,16 @@ export default function SituationPage() {
       <ToolP>
         On retire les 19 200 € HT de la situation 1 : la situation 2 vaut 9 600 € HT, comme dans le tableau plus haut. Un
         client qui voit l'avancement de chaque poste conteste moins qu'un pourcentage global.
+      </ToolP>
+
+      <ToolH2>Modèle de facture de situation</ToolH2>
+      <ToolP>
+        Voici cette situation 2 mise en forme comme une facture. L'entreprise, le client et les numéros sont fictifs.
+      </ToolP>
+      <InvoiceSheet text={MODELE_FACTURE} />
+      <ToolP>
+        L'avancement reprend les lignes du devis, et la ligne « déjà facturé » rappelle la situation précédente : le client
+        vérifie le calcul sans rouvrir son dossier. La retenue s'écrit après le total TTC, sur une ligne à part.
       </ToolP>
 
       <ToolH2>Ce que doit contenir une facture de situation</ToolH2>
@@ -131,6 +202,14 @@ export default function SituationPage() {
         Oublier de déduire les situations précédentes, appliquer deux fois la retenue de garantie, ou envoyer une situation
         sans référence au marché ni au devis : chacune de ces erreurs donne au client une bonne raison d'attendre.
       </ToolP>
+
+      <ToolH2>Questions fréquentes</ToolH2>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+      {FAQ.map((f) => (
+        <ToolP key={f.q}>
+          <strong>{f.q}</strong> {f.a}
+        </ToolP>
+      ))}
     </ToolPage>
   );
 }
