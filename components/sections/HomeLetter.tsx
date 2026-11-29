@@ -33,7 +33,7 @@ export const HomeLetter: React.FC = () => (
       <Window title="Message">
         <div className={styles.mailHead} data-reveal>
           <div className={styles.mailFrom}>
-            <img src="/images/enzo.jpg" alt="Enzo Monnier, fondateur d'Opus Advisor" width={104} height={104} loading="lazy" />
+            <img src="/images/enzo-monnier.jpg" alt="Enzo Monnier, fondateur d'Opus Advisor" width={104} height={104} loading="lazy" />
             <p>
               <b>Enzo Monnier</b>
               <span>Fondateur, ancien développeur</span>
