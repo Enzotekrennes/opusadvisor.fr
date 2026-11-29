@@ -136,7 +136,7 @@ const PILLARS = [
   },
 ];
 
-// Pas encore de client à montrer : on présente des objectifs, jamais des résultats.
+// Pas encore de client du second œuvre en direct : on présente des objectifs, jamais des résultats.
 const BUILDS = [
   {
     profile: 'Plombier-chauffagiste, 8 à 20 personnes',
@@ -216,7 +216,7 @@ export default function BtpPage() {
           <SectionHead
             id="builds-title"
             title="Trois systèmes qu'on sait monter"
-            lede="Pas encore de client du bâtiment à vous présenter. Voici trois systèmes typiques, qu'on documentera avec nos premiers clients pilotes."
+            lede="On a déjà construit l'application de gestion des chantiers d'une entreprise de traitement du bois, en sous-traitance pour une agence. Pas encore de client du second œuvre en direct : voici trois systèmes typiques, qu'on documentera avec nos premiers clients pilotes."
           />
           <WindowCards items={BUILDS.map((b) => ({ key: b.title, label: b.profile, title: b.title, text: b.desc }))} />
           <p className={inner.headLink}>
