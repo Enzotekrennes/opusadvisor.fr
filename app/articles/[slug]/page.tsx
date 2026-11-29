@@ -85,6 +85,7 @@ export default async function ArticlePage({ params }: PageProps) {
       '@id': 'https://opusadvisor.fr/equipe/#enzo-monnier',
       name: 'Enzo Monnier',
       url: 'https://opusadvisor.fr/equipe/',
+      image: 'https://opusadvisor.fr/images/enzo-monnier.jpg',
       jobTitle: "Fondateur d'Opus Advisor",
       worksFor: {
         '@type': 'Organization',

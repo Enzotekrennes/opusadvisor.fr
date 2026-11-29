@@ -104,6 +104,7 @@ const organizationJsonLd = {
         '@id': `${SITE_URL}/equipe/#enzo-monnier`,
         name: 'Enzo Monnier',
         jobTitle: 'Consultant en organisation et automatisation',
+        image: `${SITE_URL}/images/enzo-monnier.jpg`,
         url: 'https://www.linkedin.com/in/enzo-monnier/',
       },
       // City only: the street address is not published in structured data.

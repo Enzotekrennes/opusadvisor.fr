@@ -117,7 +117,7 @@ export const ArticleView: React.FC<ArticleViewProps> = ({
     <>
       <PageHero titleId="article-title" back={{ href: '/articles/', label: 'Tous les articles' }} title={title} lede={description}>
         <div className="mt-7 flex items-center gap-3">
-          <img src="/images/enzo.jpg" alt="" width={44} height={44} className="h-11 w-11 shrink-0 rounded-full object-cover shadow-[0_0_0_2px_rgba(255,255,255,0.25)]" />
+          <img src="/images/enzo-monnier.jpg" alt="" width={44} height={44} className="h-11 w-11 shrink-0 rounded-full object-cover shadow-[0_0_0_2px_rgba(255,255,255,0.25)]" />
           <div className="text-[14.5px] leading-snug text-white/80">
             <Link href="/equipe/" className="font-semibold text-white underline-offset-4 hover:underline">
               Enzo Monnier
@@ -212,7 +212,7 @@ export const ArticleView: React.FC<ArticleViewProps> = ({
           )}
 
           <section aria-label="L'auteur" className="mt-16 flex gap-5 rounded-2xl px-6 py-6" style={{ background: GROUND }}>
-            <img src="/images/enzo.jpg" alt="Enzo Monnier" width={64} height={64} className="h-16 w-16 shrink-0 rounded-full object-cover" />
+            <img src="/images/enzo-monnier.jpg" alt="Enzo Monnier, fondateur d'Opus Advisor" width={64} height={64} className="h-16 w-16 shrink-0 rounded-full object-cover" />
             <div>
               <p className="text-[13.5px] font-semibold" style={{ color: INK_SOFT }}>
                 Écrit par

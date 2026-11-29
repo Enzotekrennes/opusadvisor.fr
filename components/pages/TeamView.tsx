@@ -26,7 +26,7 @@ const team: Member[] = [
   {
     name: 'Enzo Monnier',
     role: 'Fondateur · Organisation et automatisation',
-    photo: '/images/enzo.jpg',
+    photo: '/images/enzo-monnier.jpg',
     location: 'Vannes · Interventions partout en France',
     experience: "5 ans d'études à Epitech · 3 ans de dev avant Opus",
     label: 'Pourquoi Opus Advisor',
