@@ -10,7 +10,7 @@ import inner from '@/components/sections/inner.module.css';
 const PAGE_URL = 'https://opusadvisor.fr/mentions-legales/';
 const PAGE_TITLE = 'Mentions légales';
 const PAGE_DESCRIPTION =
-  "Mentions légales du site opusadvisor.fr : éditeur, hébergeur, propriété intellectuelle et données personnelles.";
+  "Mentions légales d'opusadvisor.fr : éditeur (Opus Advisor, entreprise individuelle d'Enzo Monnier), hébergeur, propriété intellectuelle, données personnelles.";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,

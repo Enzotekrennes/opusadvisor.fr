@@ -7,7 +7,7 @@ const PAGE_URL = 'https://opusadvisor.fr/contact/';
 const PAGE_TITLE =
   'Pré-audit gratuit de 30 minutes en visio';
 const PAGE_DESCRIPTION =
-  "Réservez 30 minutes en visio. On passe en revue vos outils et on repère 3 points de friction en direct. Gratuit, sans engagement.";
+  "Réservez votre pré-audit : 30 minutes en visio avec Enzo Monnier. On passe en revue vos outils et on repère 3 points de friction. Gratuit, sans engagement.";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
