@@ -28,6 +28,8 @@ export interface SectorPageProps {
   pains: { title: string; desc: string }[];
   setupTitle: string;
   setup: { what: string; tools?: string; desc: string }[];
+  /** How the system sits next to the sector's own software (e.g. Digiforma, Dendreo). Without it, the section does not appear. */
+  existingSoftware?: { title: string; lede?: string; items: { title: string; desc: string }[] };
   cases: ClientCase[];
   demo: DemoKey[];
   ctaTitle: string;
@@ -38,7 +40,8 @@ export interface SectorPageProps {
 
 /**
  * Template of the /secteurs/* pages (BTP has its own page): the sector's hero with its example flow,
- * its pains, what is set up, its missions, the method and prices, articles to read, and the close.
+ * its pains, what is set up, how it sits next to the sector's software, its missions, the method and prices,
+ * articles to read, and the close.
  */
 export const SectorPage: React.FC<SectorPageProps> = (p) => {
   const breadcrumbJsonLd = {
@@ -56,6 +59,15 @@ export const SectorPage: React.FC<SectorPageProps> = (p) => {
     .filter((a) => a !== undefined);
 
   const hasCases = p.cases.length > 0;
+
+  // Daylight sections alternate grey and white: pains (grey) and setup (white) come first,
+  // then each optional section takes the next tone.
+  let sectionCount = 2;
+  const nextTone = (): 'ground' | 'white' => (sectionCount++ % 2 === 0 ? 'ground' : 'white');
+  const softwareTone = p.existingSoftware ? nextTone() : 'ground';
+  const casesTone = hasCases ? nextTone() : 'ground';
+  const methodTone = nextTone();
+  const readingTone = nextTone();
 
   return (
     <div className="min-h-screen flex flex-col bg-white">
@@ -77,20 +89,30 @@ export const SectorPage: React.FC<SectorPageProps> = (p) => {
 
         <SetupWindow id="setup-title" title={p.setupTitle} windowTitle="Votre système" items={p.setup} tone="white" />
 
+        {p.existingSoftware && (
+          <PointsPanel
+            id="software-title"
+            title={p.existingSoftware.title}
+            lede={p.existingSoftware.lede}
+            items={p.existingSoftware.items}
+            tone={softwareTone}
+          />
+        )}
+
         {hasCases && (
           <CaseStories
             id="sector-cases-title"
             title={p.cases.length > 1 ? 'Ce qu’on a déjà mis en place dans ce secteur' : 'Une mission dans ce secteur'}
             cases={p.cases}
             link={{ href: '/cas-clients', label: 'Tous les cas clients' }}
-            tone="ground"
+            tone={casesTone}
           />
         )}
 
-        <HomeMethod tone={hasCases ? 'white' : 'ground'} />
+        <HomeMethod tone={methodTone} />
 
         {readingArticles.length > 0 && (
-          <Section tone={hasCases ? 'ground' : 'white'} labelledBy="reading-title">
+          <Section tone={readingTone} labelledBy="reading-title">
             <SectionHead id="reading-title" title={p.reading?.title} />
             <LinkCards items={readingArticles.map((a) => ({ href: `/articles/${a.slug}/`, title: a.title, text: a.description }))} />
           </Section>

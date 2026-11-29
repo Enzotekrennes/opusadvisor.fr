@@ -62,8 +62,10 @@ Pour savoir où vous en êtes, faites le [diagnostic gratuit](/diagnostic-factur
 La veille réglementaire de votre secteur est comprise dans le Gardien du système.`,
   },
   {
-    question: "Qu'est-ce qui se passe si vous disparaissez dans 2 ans ?",
-    answer: `Votre système continue de tourner sans nous. Pour que ce soit vrai, on prend quatre engagements :
+    question: "Et si Enzo n'est pas disponible, ou si vous disparaissez dans 2 ans ?",
+    answer: `Votre système continue de tourner. Gwendoline, associée, est en appui sur tous les projets : si vous l'acceptez, elle a aussi accès aux sauvegardes de votre système.
+
+Et pour qu'il tienne même sans nous, on prend quatre engagements :
 - des scénarios simples, documentés un par un, qui envoient une alerte quand ils échouent, et qu'un autre prestataire peut reprendre ;
 - une documentation complète remise à votre équipe à la fin de la mise en œuvre ;
 - la formation des personnes qui utilisent le système au quotidien ;
@@ -145,8 +147,10 @@ Pour savoir où vous en êtes, faites le [diagnostic gratuit](/diagnostic-factur
 La veille réglementaire (RE2020, MaPrimeRénov', facturation électronique, autoliquidation de TVA) est comprise dans le Gardien du système.`,
   },
   {
-    question: "Qu'est-ce qui se passe si vous disparaissez dans 2 ans ?",
-    answer: `Votre système continue de tourner sans nous. Pour que ce soit vrai, on prend quatre engagements :
+    question: "Et si Enzo n'est pas disponible, ou si vous disparaissez dans 2 ans ?",
+    answer: `Votre système continue de tourner. Gwendoline, associée, est en appui sur tous les projets : si vous l'acceptez, elle a aussi accès aux sauvegardes de votre système.
+
+Et pour qu'il tienne même sans nous, on prend quatre engagements :
 - des scénarios simples, documentés un par un, qui envoient une alerte quand ils échouent, et qu'un autre prestataire peut reprendre ;
 - une documentation complète remise à votre équipe à la fin de la mise en œuvre ;
 - la formation de vos collaborateurs (secrétaire, chefs d'équipe, chargé d'affaires) ;

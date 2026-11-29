@@ -115,9 +115,10 @@ export default function CasClientsPage() {
                     3 places pour les entreprises du bâtiment.
                   </h2>
                   <p className={inner.announceText}>
-                    On n'a pas encore de mission dans le BTP à vous montrer. Plutôt que d'en inventer une, on ouvre 3 places
-                    pilotes pour des entreprises du second œuvre en Bretagne et Pays-de-la-Loire : système complet à tarif
-                    pilote, et le cas publié après 6 mois.
+                    Dans le bâtiment, on a construit l'application de gestion des chantiers d'une entreprise de traitement
+                    du bois, en sous-traitance pour une agence. On n'a pas encore de mission en direct dans le second œuvre.
+                    Plutôt que d'en inventer une, on ouvre 3 places pilotes pour des entreprises du second œuvre en Bretagne
+                    et Pays-de-la-Loire : système complet à tarif pilote, et le cas publié après 6 mois.
                   </p>
                 </div>
               </div>

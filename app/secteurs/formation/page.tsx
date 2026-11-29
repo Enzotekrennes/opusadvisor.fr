@@ -70,6 +70,28 @@ export default function FormationPage() {
           desc: "Chaque document est rangé au moment où il est produit, prêt pour l'audit Qualiopi et pour le BPF.",
         },
       ]}
+      existingSoftware={{
+        title: 'Vous avez Digiforma ou Dendreo ? On le branche, on ne le remplace pas.',
+        lede: "Votre logiciel de gestion de formation reste votre base : il gère déjà vos sessions, vos conventions et vos émargements. On s'occupe de ce qui se passe autour.",
+        items: [
+          {
+            title: 'Ce qui reste dans votre logiciel',
+            desc: 'Les sessions, les stagiaires, les conventions, les émargements. Votre équipe garde ses habitudes.',
+          },
+          {
+            title: 'Ce qu’on relie autour',
+            desc: "Le formulaire d'inscription du site, la comptabilité, la banque, les mails de relance. Digiforma et Dendreo ont chacun une API (chez Digiforma, selon l'abonnement) : c'est par là qu'on les branche, sans ressaisie.",
+          },
+          {
+            title: 'Ce qui manque à votre logiciel',
+            desc: 'Un tableau de bord à votre façon, une relance propre à chaque financeur, un document que vos modèles ne savent pas produire : on l’ajoute à côté, sans toucher au reste.',
+          },
+          {
+            title: 'Si vous n’en avez pas',
+            desc: "On vous aide à en choisir un, ou on construit l'application centrale avec vous, comme pour le réseau d'organismes de formation présenté plus bas. On ne touche aucune commission sur les logiciels.",
+          },
+        ],
+      }}
       demo={['formation']}
       cases={casesFor('formation')}
       reading={{ title: 'À lire pour les organismes de formation', slugs: ['automatisation-organisme-de-formation', 'fin-subrogation-opco-organisme-formation', 'facturation-electronique-organisme-formation', 'audit-de-surveillance-qualiopi', 'conservation-documents-organisme-de-formation', 'certificat-de-realisation-formation', 'facture-organisme-de-formation-sans-tva', 'documents-obligatoires-qualiopi'] }}

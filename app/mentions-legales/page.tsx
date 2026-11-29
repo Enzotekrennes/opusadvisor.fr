@@ -169,10 +169,17 @@ export default function MentionsLegalesPage() {
                   vous pouvez retirer votre consentement à tout moment en nous écrivant.
                 </p>
                 <p>
-                  Le site est hébergé sur un serveur situé au Canada, pays reconnu par la Commission
-                  européenne comme assurant un niveau de protection adéquat des données personnelles
-                  (décision d'adéquation). Les outils que nous installons chez nos clients sont ouverts
-                  à leur nom, sur leurs propres comptes.
+                  Le site est hébergé par OVHcloud, société française, sur un serveur situé au Canada.
+                  Le Canada est reconnu par la Commission européenne comme assurant un niveau de
+                  protection adéquat des données personnelles (décision d'adéquation) : les données
+                  peuvent y être transférées sans garantie supplémentaire. Pour ce site, le serveur ne
+                  garde que deux choses : les statistiques de visite et les demandes du diagnostic
+                  facture électronique.
+                </p>
+                <p>
+                  Les données de nos clients n'y sont pas. Les systèmes que nous installons (Airtable,
+                  Make, Softr, Supabase…) sont ouverts au nom de chaque client, sur ses propres comptes,
+                  et ses données y restent.
                 </p>
                 <p>
                   Conformément au RGPD, vous disposez d'un droit d'accès, de rectification,
