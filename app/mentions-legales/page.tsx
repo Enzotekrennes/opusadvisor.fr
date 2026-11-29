@@ -198,6 +198,51 @@ export default function MentionsLegalesPage() {
               </div>
             </div>
 
+            {/* Prospection : what outbound e-mails rely on, linked from each first message. */}
+            <div id="prospection" className="scroll-mt-24">
+              <h2 className={sections.subtitle}>Prospection</h2>
+              <div>
+                <p>
+                  Nous écrivons parfois à des entreprises qui ne nous ont rien demandé, pour leur
+                  présenter nos services : par e-mail ou par le formulaire de contact de leur site, et
+                  parfois sur LinkedIn. Nous ne contactons que des professionnels, sur leurs coordonnées
+                  professionnelles, et pour un sujet lié à leur métier.
+                </p>
+                <p>
+                  Nous utilisons pour cela le nom de l'entreprise, son numéro SIREN, son activité, sa
+                  taille, le nom et la fonction de ses dirigeants, et ses coordonnées professionnelles
+                  (adresse e-mail, téléphone, site). Elles viennent de sources publiques : l'Annuaire
+                  des Entreprises de l'État, la liste publique des organismes de formation, la liste des
+                  entreprises RGE de l'ADEME, le site de l'entreprise et sa page LinkedIn. Le premier
+                  message dit d'où vient l'adresse utilisée. Nous ne contactons pas les entreprises qui
+                  se sont opposées à la prospection au Registre national des entreprises.
+                </p>
+                <p>
+                  Ce traitement repose sur notre intérêt légitime à faire connaître nos services aux
+                  entreprises qu'ils peuvent aider (article 6.1.f du RGPD). Nos e-mails de prospection
+                  ne contiennent ni pixel ni lien de suivi : nous ne savons pas si vous les avez
+                  ouverts.
+                </p>
+                <p>
+                  Ces données sont rangées dans notre compte Google Workspace, et ne sont ni vendues ni
+                  cédées. Nous les gardons 3 ans après leur collecte ou après votre dernier contact avec
+                  nous (une réponse, une demande de rendez-vous), puis nous les supprimons.
+                </p>
+                <p>
+                  Vous pouvez vous opposer à tout moment, sans vous justifier : répondez « stop » à
+                  notre message, ou écrivez à{' '}
+                  <a href="mailto:enzo@opusadvisor.fr" className={sections.textLink}>
+                    enzo@opusadvisor.fr
+                  </a>
+                  . Nous effaçons alors vos coordonnées et ne vous recontactons plus. Pour ne pas vous
+                  réécrire par erreur, nous gardons seulement le nom de votre entreprise, votre adresse
+                  e-mail et la date de votre demande, pendant 3 ans. Vos autres droits (accès,
+                  rectification, effacement, réclamation auprès de la CNIL) s'exercent comme indiqué
+                  plus haut.
+                </p>
+              </div>
+            </div>
+
             {/* Mesure d'audience */}
             <div>
               <h2 className={sections.subtitle}>Mesure d'audience</h2>
