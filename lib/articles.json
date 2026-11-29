@@ -48,7 +48,7 @@
         "related": [
             "facturation-electronique-2026",
             "facturation-electronique-agence-immobiliere",
-            "organisation-avant-developpement"
+            "diagnostic-operationnel-pme"
         ],
         "tools": []
     },
@@ -245,7 +245,7 @@
         "seoTitle": "IA dans le BTP : inutile tant que vos données sont en vrac",
         "related": [
             "automatiser-sans-erp",
-            "organisation-avant-developpement",
+            "marge-chantier-suivi-reel",
             "applications-glide"
         ]
     },
@@ -379,7 +379,7 @@
         "category": "Outils & systèmes",
         "seoTitle": "Logiciel second œuvre : s'équiper sans ERP, 200 à 500 €/mois",
         "related": [
-            "organisation-avant-developpement",
+            "relance-devis-btp",
             "ia-btp-donnees-propres",
             "applications-glide"
         ]
@@ -397,28 +397,11 @@
         "seoTitle": "Diagnostiquer une entreprise du second œuvre en 3 semaines",
         "related": [
             "marge-chantier-suivi-reel",
-            "organisation-avant-developpement",
+            "automatiser-sans-erp",
             "temps-administratif-artisans-btp"
         ],
         "tools": [
             "calcul-marge-chantier"
-        ]
-    },
-    {
-        "id": 3,
-        "slug": "organisation-avant-developpement",
-        "title": "Changer de logiciel BTP ? 4 questions avant de signer",
-        "description": "Envie de changer de logiciel BTP ? Le plus souvent, le frein vient de l'usage, pas de l'outil. Quatre questions avant de signer un devis à 30 000 €.",
-        "imageSrc": "/images/Logo_1200x630.png",
-        "icon": "layers",
-        "publishedAt": "2026-04-25",
-        "updatedAt": "2026-10-19",
-        "category": "Outils & systèmes",
-        "seoTitle": "Changer de logiciel BTP ? 4 questions avant de signer",
-        "related": [
-            "automatiser-sans-erp",
-            "diagnostic-operationnel-pme",
-            "ia-btp-donnees-propres"
         ]
     },
     {
