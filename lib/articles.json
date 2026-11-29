@@ -370,14 +370,14 @@
     {
         "id": 7,
         "slug": "automatiser-sans-erp",
-        "title": "Logiciel BTP : s'équiper pour 200 à 500 € par mois, sans ERP",
-        "description": "Un commercial vous propose un tout-en-un à 35 000 € ? Le plus souvent, 200 à 500 €/mois d'outils existants couvrent 90 % du besoin. Pourquoi, et comment.",
+        "title": "Logiciel BTP second œuvre : s'équiper sans ERP, 200 à 500 €/mois",
+        "description": "Quel logiciel pour le second œuvre, et faut-il un ERP ? Le plus souvent, 200 à 500 €/mois d'outils bien reliés couvrent 90 % du besoin. Pourquoi, et comment.",
         "imageSrc": "/images/Logo_1200x630.png",
         "icon": "workflow",
         "publishedAt": "2026-04-25",
-        "updatedAt": "2026-10-19",
+        "updatedAt": "2026-11-29",
         "category": "Outils & systèmes",
-        "seoTitle": "Logiciel BTP sans ERP : s'équiper pour 200 à 500 €/mois",
+        "seoTitle": "Logiciel second œuvre : s'équiper sans ERP, 200 à 500 €/mois",
         "related": [
             "organisation-avant-developpement",
             "ia-btp-donnees-propres",

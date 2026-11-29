@@ -1,12 +1,19 @@
 ---
-title: "Logiciel BTP : s'équiper pour 200 à 500 € par mois, sans ERP"
+title: "Logiciel BTP second œuvre : s'équiper sans ERP, 200 à 500 €/mois"
 metaDescription: "Vous passez de 8 à 15 salariés et un commercial vous propose un logiciel tout-en-un à 35 000 €. Dans la majorité des cas, 200 à 500 € par mois d'outils existants couvrent 90 % du besoin. Voici pourquoi, comment, et les rares cas où le gros logiciel se justifie."
 date: "2026-04-25"
-keywords: ["logiciel BTP second œuvre", "Batappli Obat Tolteck EBP", "automatisation BTP TPE", "Make n8n bâtiment", "outils numériques bâtiment"]
+keywords: ["logiciel second œuvre", "logiciel BTP second œuvre", "Batappli Obat Tolteck EBP", "automatisation BTP TPE", "Make n8n bâtiment", "outils numériques bâtiment"]
 essentiel:
   - "Un logiciel « qui fait tout » coûte souvent 30 000 à 50 000 € d'installation, plus 8 000 à 15 000 € de licences par an pour 15 utilisateurs."
-  - "Logiciel BTP, espace de documents partagé et automatisations : comptez 200 à 500 € par mois pour une entreprise de 15 personnes."
+  - "Un logiciel de second œuvre qui gère situations, retenues de garantie, taux de TVA et facture électronique, un espace de documents partagé et des automatisations : comptez 200 à 500 € par mois pour 15 personnes."
   - "Avant de signer, testez trois mois à 500 € par mois. Si rien ne bouge, le problème vient de l'organisation."
+faq:
+  - q: "Quel logiciel choisir pour une entreprise du second œuvre ?"
+    a: "Un logiciel de devis et de facturation du bâtiment, comme Batappli, Obat, Tolteck ou EBP Bâtiment, couvre 80 à 90 % du besoin courant : devis, situations de travaux, retenues de garantie, factures. Choisissez celui qui gère vos taux de TVA, vos situations et la facture électronique, puis reliez-le au reste de vos outils avant d'envisager un ERP."
+  - q: "Combien coûte un logiciel BTP pour une petite entreprise ?"
+    a: "D'après les tarifs publics relevés en 2026, de 19 à 129 € HT par mois selon l'éditeur et la formule. Avec un espace de documents partagé et des automatisations, une entreprise de 15 personnes s'équipe pour 200 à 500 € par mois."
+  - q: "Faut-il un ERP dans le BTP ?"
+    a: "Rarement sous 25 salariés. Un ERP se justifie surtout au-delà de 50 salariés avec plusieurs équipes et plusieurs sites, en préfabrication industrielle, ou quand l'activité change de nature, par exemple avec l'arrivée de contrats de maintenance."
 ctaMid:
   text: "Vous voulez savoir ce que vos outils actuels couvrent déjà ? C'est l'objet de l'Audit Stack : 990 €, rendu en 10 jours ouvrés."
   label: "Voir l'Audit Stack"
@@ -55,6 +62,20 @@ Pour une boîte de 15 personnes avec 4 à 5 utilisateurs simultanés, comptez 10
 **Le pilier automation : faire parler les outils entre eux.** Make ou n8n. C'est ce qui fait que les photos WhatsApp d'un chantier atterrissent automatiquement dans le bon dossier, que la facture émise dans Batappli [génère une relance à 30 jours](/articles/relances-automatiques-impayes-btp/), qu'un [devis resté sans réponse soit relancé avant sa date de validité](/articles/relance-devis-btp/), que le devis signé crée une fiche chantier dans le drive partagé. Make démarre à environ 10 $/mois, n8n à 24 €/mois en cloud (gratuit en self-hosted). Comptez 30 à 100 €/mois selon le volume d'opérations.
 
 **Total pour une boîte de 15 personnes : 200 à 500 €/mois**, soit 2 400 à 6 000 € par an. Face à 35 000 € d'installation et 10 000 €/an de licences pour le gros logiciel, l'écart est de 5 à 10 fois moins cher la première année, et 2 à 3 fois moins cher en rythme de croisière.
+
+## Ce qu'un logiciel de second œuvre doit savoir faire
+
+Électricien, plombier, chauffagiste, menuisier ou peintre : avant de choisir un logiciel, ou de décider d'en changer, vérifiez qu'il couvre ce que votre métier facture vraiment.
+
+- **Des devis bâtis sur votre bibliothèque d'ouvrages**, avec vos prix fournisseurs à jour et [un taux horaire qui couvre vos coûts](/outils/calcul-cout-horaire-main-doeuvre/).
+- **Les situations de travaux et la retenue de garantie**, calculées en cumulé, poste par poste.
+- **Les trois taux de TVA du bâtiment** (5,5 %, 10 % et 20 %), et l'autoliquidation quand vous travaillez en sous-traitance.
+- **Les heures passées sur chaque chantier**, pour [comparer la marge prévue à la marge réelle](/articles/marge-chantier-suivi-reel/).
+- **Les contrats d'entretien et le SAV**, si vous êtes chauffagiste ou frigoriste.
+- **La facture électronique.** Les PME devront émettre leurs factures entre entreprises au format électronique au plus tard le 1er septembre 2027. Demandez à l'éditeur s'il est plateforme agréée ou relié à une plateforme de la liste officielle, et faites le [diagnostic gratuit](/diagnostic-facture-electronique/) pour connaître vos dates.
+- **Un export propre vers votre comptable**, pour arrêter la ressaisie.
+
+Si votre logiciel actuel coche la plupart de ces cases, gardez-le : le temps se gagne dans ce qui l'entoure.
 
 ## Un cas type
 
