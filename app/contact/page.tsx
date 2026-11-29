@@ -3,7 +3,7 @@ import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { ContactView } from '@/components/pages/ContactView';
 
-const PAGE_URL = 'https://opusadvisor.fr/contact';
+const PAGE_URL = 'https://opusadvisor.fr/contact/';
 const PAGE_TITLE =
   'Pré-audit gratuit de 30 minutes en visio';
 const PAGE_DESCRIPTION =

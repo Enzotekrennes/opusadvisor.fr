@@ -7,7 +7,7 @@ import { Window } from '@/components/sections/Window';
 import sections from '@/components/sections/sections.module.css';
 import inner from '@/components/sections/inner.module.css';
 
-const PAGE_URL = 'https://opusadvisor.fr/mentions-legales';
+const PAGE_URL = 'https://opusadvisor.fr/mentions-legales/';
 const PAGE_TITLE = 'Mentions légales';
 const PAGE_DESCRIPTION =
   "Mentions légales du site opusadvisor.fr : éditeur, hébergeur, propriété intellectuelle et données personnelles.";

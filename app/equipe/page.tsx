@@ -3,7 +3,7 @@ import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { TeamView } from '@/components/pages/TeamView';
 
-const PAGE_URL = 'https://opusadvisor.fr/equipe';
+const PAGE_URL = 'https://opusadvisor.fr/equipe/';
 const PAGE_TITLE = "Qui bosse sur votre système";
 const PAGE_DESCRIPTION =
   "Enzo Monnier, développeur devenu consultant en automatisation des petites entreprises, code lui-même les systèmes qu'il installe chez vous, sans sous-traitant.";

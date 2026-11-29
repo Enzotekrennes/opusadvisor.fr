@@ -7,7 +7,7 @@ import { HomeClose } from '@/components/sections/HomeClose';
 import { ArticlesGrid } from '@/components/pages/ArticlesGrid';
 import { getAllArticles } from '@/lib/articles';
 
-const PAGE_URL = 'https://opusadvisor.fr/articles';
+const PAGE_URL = 'https://opusadvisor.fr/articles/';
 const PAGE_TITLE = 'Articles sur la gestion des entreprises du BTP';
 const PAGE_DESCRIPTION =
   "Conseils et retours terrain pour les patrons du BTP second œuvre : consolidation des outils, comparatifs Batappli/Obat/EBP, facturation 2027, automatisations.";
@@ -40,7 +40,7 @@ export default function ArticlesPage() {
     itemListElement: articles.map((article, index) => ({
       '@type': 'ListItem',
       position: index + 1,
-      url: `https://opusadvisor.fr/articles/${article.slug}`,
+      url: `https://opusadvisor.fr/articles/${article.slug}/`,
     })),
   };
 
