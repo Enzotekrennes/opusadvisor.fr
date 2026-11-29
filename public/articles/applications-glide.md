@@ -11,7 +11,7 @@ essentiel:
 
 *Catégorie : Outils & organisation BTP — Lecture : 7 minutes — Auteur : Enzo Monnier, Opus Advisor*
 
-« Il nous faudrait une app pour les chefs de chantier. » La phrase revient souvent chez les patrons du second œuvre. Parfois la demande est solide. Le plus souvent, elle remplace une réflexion sur [ce qui coince dans la chaîne d'information](/articles/organisation-avant-developpement/). Glide, Softr ou Bubble règlent des problèmes très concrets pour une boîte de second œuvre, dans des cas précis. On va voir trois situations où ça marche, trois situations où c'est de l'argent jeté, et combien ça coûte vraiment.
+« Il nous faudrait une app pour les chefs de chantier. » La phrase revient souvent chez les patrons du second œuvre. Parfois la demande est solide. Le plus souvent, elle remplace une réflexion sur [ce qui coince dans la chaîne d'information](/articles/diagnostic-operationnel-pme/). Glide, Softr ou Bubble règlent des problèmes très concrets pour une boîte de second œuvre, dans des cas précis. On va voir trois situations où ça marche, trois situations où c'est de l'argent jeté, et combien ça coûte vraiment.
 
 ---
 

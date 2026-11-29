@@ -38,7 +38,7 @@ Donnez ça à manger à une IA, elle ne saura rien en tirer. Garbage in, garbage
 
 ## Ranger avant d'automatiser
 
-C'est le bon ordre, et la plupart le prennent à l'envers. On veut l'outil magique avant d'avoir [mis de l'ordre dans la maison](/articles/organisation-avant-developpement/).
+C'est le bon ordre, et la plupart le prennent à l'envers. On veut l'outil magique avant d'avoir [mis de l'ordre dans la maison](/articles/diagnostic-operationnel-pme/).
 
 Concrètement, avant de parler IA, il faut que vos données de base soient tenues :
 

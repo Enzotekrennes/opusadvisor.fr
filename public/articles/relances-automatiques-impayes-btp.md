@@ -146,7 +146,7 @@ Le plus dur n'est pas d'écrire ces messages, c'est de les envoyer à la bonne d
 
 ## Comment l'automatiser sur vos outils actuels
 
-Vous n'avez pas besoin de [changer de logiciel BTP](/articles/organisation-avant-developpement/). Dans la grande majorité des cas, on garde Batappli, Obat, Tolteck ou EBP, et [on ajoute la couche relance autour](/secteurs/btp/).
+Vous n'avez pas besoin de [changer de logiciel BTP](/articles/automatiser-sans-erp/). Dans la grande majorité des cas, on garde Batappli, Obat, Tolteck ou EBP, et [on ajoute la couche relance autour](/secteurs/btp/).
 
 **Si votre logiciel BTP sait exporter ses factures** (export programmé ou API, selon le logiciel et l'abonnement : à vérifier avec l'éditeur), Make ou n8n les range dans un Google Sheet ou une base Airtable, lit chaque matin la liste des factures non payées, calcule l'écart entre la date d'échéance et aujourd'hui, et déclenche le bon mail au bon moment. Le coût dépend du volume et des outils retenus.
 

@@ -14,13 +14,15 @@ faq:
     a: "D'après les tarifs publics relevés en 2026, de 19 à 129 € HT par mois selon l'éditeur et la formule. Avec un espace de documents partagé et des automatisations, une entreprise de 15 personnes s'équipe pour 200 à 500 € par mois."
   - q: "Faut-il un ERP dans le BTP ?"
     a: "Rarement sous 25 salariés. Un ERP se justifie surtout au-delà de 50 salariés avec plusieurs équipes et plusieurs sites, en préfabrication industrielle, ou quand l'activité change de nature, par exemple avec l'arrivée de contrats de maintenance."
+  - q: "Faut-il changer de logiciel BTP quand il agace ?"
+    a: "Rarement. Changez si l'éditeur ne maintient plus le logiciel, si votre modèle change (SAV, marchés publics, sous-traitance systématique) ou si votre métier change. Sinon, exploitez d'abord ce que vous payez déjà : une étude de Pendo sur 615 abonnements montre que 80 % des fonctionnalités des logiciels professionnels sont rarement ou jamais utilisées."
 ctaMid:
   text: "Vous voulez savoir ce que vos outils actuels couvrent déjà ? C'est l'objet de l'Audit Stack : 990 €, rendu en 10 jours ouvrés."
   label: "Voir l'Audit Stack"
   href: "/services/#audit-stack"
 ---
 
-*Catégorie : Outils & organisation BTP — Lecture : 7 minutes — Auteur : Enzo Monnier, Opus Advisor*
+*Catégorie : Outils & organisation BTP — Lecture : 9 minutes — Auteur : Enzo Monnier, Opus Advisor*
 
 Vous êtes passé de 8 à 15 salariés. Votre comptable vous dit qu'il faut "un vrai logiciel qui fait tout". Le commercial qui passe vous fait une démo qui fait rêver, devis à 35 000 € d'installation et 8 000 € de licences par an. Avant de signer, prenez 7 minutes. Dans la majorité des cas, vos outils actuels couvrent déjà 70 % du besoin. Vous payez juste pour ne pas vous en servir.
 
@@ -38,7 +40,7 @@ Quatre raisons reviennent en boucle dans les boîtes BTP qui ont basculé sur ce
 
 **Le logiciel ne colle pas à la réalité du chantier.** La facturation BTP suit rarement une ligne droite. Vous gérez des acomptes, des situations mensuelles, des [retenues de garantie de 5 %](/outils/calcul-retenue-de-garantie/), de [l'autoliquidation TVA](/articles/sous-traitance-btp-paiement-direct/) pour la sous-traitance, des avenants, des moins-values. Un logiciel généraliste plié à votre métier coûte 6 mois de paramétrage. Le vrai logiciel BTP métier, vous l'avez peut-être déjà.
 
-**L'équipe terrain ne l'utilise pas.** Vos chefs de chantier ouvrent WhatsApp 80 fois par jour. Le grand logiciel sur tablette qui demande un login, 4 clics et une connexion correcte, ils l'ouvrent 3 fois la première semaine puis plus jamais. Au final, le bureau passe son temps à ressaisir ce que les chefs de chantier disent par messagerie.
+**L'équipe terrain ne l'utilise pas.** Vos chefs de chantier ouvrent WhatsApp 80 fois par jour. Le grand logiciel sur tablette qui demande un login, 4 clics et une connexion correcte, ils l'ouvrent 3 fois la première semaine puis plus jamais. Au final, le bureau passe son temps à ressaisir ce que les chefs de chantier disent par messagerie. Le phénomène dépasse le BTP : une étude de Pendo sur 615 abonnements à des logiciels professionnels montre que 80 % des fonctionnalités achetées sont rarement ou jamais utilisées.
 
 **Le paramétrage prend 6 à 12 mois pendant lesquels rien ne change.** Le temps que les modèles soient en place, que les imports clients soient propres, que les circuits de validation soient calés, vous avez payé 35 000 € et travaillez toujours comme avant. Les études sectorielles convergent toutes vers le même ordre de grandeur : autour de 70 % des projets de gros logiciel en PME n'atteignent pas leurs objectifs initiaux. Les causes sont organisationnelles bien plus que techniques : process flous, conduite du changement bâclée, données mal préparées en amont.
 
@@ -77,6 +79,20 @@ Pour une boîte de 15 personnes avec 4 à 5 utilisateurs simultanés, comptez 10
 
 Si votre logiciel actuel coche la plupart de ces cases, gardez-le : le temps se gagne dans ce qui l'entoure.
 
+## Changer de logiciel BTP ? 4 questions avant de signer
+
+Le réflexe arrive presque toujours au même moment. Le logiciel est là depuis deux ou trois ans, les devis et les factures sortent en retard, [l'assistante saisit la même donnée trois fois](/articles/temps-administratif-artisans-btp/), et le patron conclut qu'il faut en changer. Les démos s'enchaînent, Obat à la place de Batappli, Tolteck à la place d'EBP. Avant de signer, posez-vous ces quatre questions.
+
+**1. Mon problème vient-il de l'outil ou de l'organisation ?** Décrivez-le à trois patrons de votre réseau. S'ils vous répondent « ce sont tes process », un nouveau logiciel ne le réglera pas : la même donnée sera saisie trois fois, dans une nouvelle interface.
+
+**2. Est-ce que j'exploite vraiment l'outil actuel ?** Demandez à l'éditeur la liste des modules de votre formule et cochez ceux que vous utilisez. En dessous de 60 %, changer ne servira à rien : votre outil n'a sans doute jamais été bien paramétré, ou personne n'a appris à s'en servir.
+
+**3. Mon équipe terrain a-t-elle testé ?** Un logiciel choisi sans les chefs de chantier ne sera pas utilisé par eux. Faites tester deux candidats sur un vrai chantier pendant deux semaines. Si aucun ne s'impose à l'usage, le besoin est ailleurs.
+
+**4. Est-ce que je sais ce que le problème me coûte chaque semaine ?** Si vous ne pouvez pas le chiffrer en heures et en euros, vous n'êtes pas prêt à acheter : vous paieriez un nouveau logiciel pour un problème dont vous ne connaissez ni l'ampleur ni le coût.
+
+Changer d'outil sans changer d'organisation se paie deux fois : d'abord la migration (paramétrage, double saisie pendant la transition, données à reprendre, équipe à former), puis les mêmes problèmes qu'avant, dans le nouvel outil.
+
 ## Un cas type
 
 Un exemple construit à partir de situations courantes dans le second œuvre. Une boîte d'élec de 15 personnes paie Batappli depuis 4 ans à 79 €/mois. Le patron utilise le module devis et le module facture, mais pas le module suivi de chantier, pas le module situation, pas l'export comptable. Le drive Google contient 3 200 fichiers, dont 200 nommés "Devis_v2_FINAL_corrigé.pdf". Les photos de chantier circulent dans 12 groupes WhatsApp distincts, jamais sauvegardées. Le comptable reçoit chaque mois un Excel rempli à la main par l'assistante.
@@ -90,14 +106,15 @@ Le vrai besoin, c'est de :
 
 Coût total : 0 € d'investissement, 60 à 100 €/mois en plus de l'existant, 3 à 5 semaines de mise en place. Gain visé : 6 à 10 heures par semaine au bureau, un comptable qui ne ressaisit plus rien et des photos de chantier classées toutes seules.
 
-## Quand le gros logiciel se justifie quand même
+## Quand changer d'outil se justifie
 
-Soyons honnêtes. Il y a des cas où la grosse machine est la bonne réponse :
+Soyons honnêtes : il y a des cas où changer de logiciel est la bonne décision.
 
-- Au-delà de 50 salariés avec une vraie complexité multi-équipes et multi-sites
-- Pour les activités industrielles type préfabrication, où le chiffrage repose sur des nomenclatures et de la GPAO
-- Quand vous gérez des chantiers internationaux avec des règles de TVA croisées
-- Quand votre activité bascule fondamentalement (intégration d'une activité de SAV avec contrats de maintenance, par exemple)
+- **L'éditeur ne maintient plus le logiciel**, ou son support a clairement décroché. La migration devient alors une question de continuité.
+- **Votre modèle change.** Vous passez à 25 salariés structurés, vous ajoutez une activité de SAV avec des contrats de maintenance, ou une équipe de chiffrage pour les marchés publics, avec CCTP et DPGF.
+- **Votre métier change.** Vous reprenez une entreprise d'une autre activité, vous passez de la pose simple à la pose et maintenance, ou la sous-traitance avec autoliquidation devient votre quotidien.
+
+Et le gros logiciel de type ERP a sa place au-delà de 50 salariés avec plusieurs équipes et plusieurs sites, en préfabrication industrielle où le chiffrage repose sur des nomenclatures et de la GPAO, ou avec des chantiers internationaux aux règles de TVA croisées.
 
 Sous 25 salariés et sur de l'installation classique en second œuvre, ces cas restent une minorité.
 
@@ -107,9 +124,9 @@ Trois actions à mener dans les 30 jours, avant de signer quoi que ce soit.
 
 **1. Listez [les 5 frictions qui vous coûtent le plus de temps par semaine](/articles/diagnostic-operationnel-pme/).** Pas en théorie, dans le concret de votre semaine. Combien d'heures votre assistante passe-t-elle à ressaisir des données ? Combien de fois vos chefs de chantier appellent-ils le bureau pour une info qui devrait être dans un document ? Combien de devis sortent en retard à cause d'un modèle non paramétré ?
 
-**2. Vérifiez ce que votre logiciel actuel couvre déjà.** Demandez à votre éditeur (Batappli, Obat, Tolteck, EBP) la liste des modules de votre formule. Cochez ceux que vous utilisez réellement. La plupart des boîtes utilisent 30 à 50 % de ce qu'elles paient.
+**2. Vérifiez ce que votre logiciel actuel couvre déjà.** Demandez à votre éditeur (Batappli, Obat, Tolteck, EBP) la liste des modules de votre formule. Cochez ceux que vous utilisez réellement. La plupart des boîtes utilisent 30 à 50 % de ce qu'elles paient. Le plus simple pour le savoir : quatre entretiens de 20 minutes, avec le patron, l'assistante, un chef de chantier et le comptable.
 
-**3. Faites un test à 500 €/mois sur 3 mois avant tout engagement à 50 000 €.** Activez les modules manquants, ajoutez Make ou n8n pour une automation pilote, structurez votre drive. Si au bout de 3 mois vous avez réglé 60 % de vos frictions, vous avez votre réponse. Et si rien n'a bougé, [le souci vient de l'organisation, pas de l'outil](/articles/organisation-avant-developpement/) ; un nouveau logiciel à 50 000 € ne le réglera pas davantage.
+**3. Faites un test à 500 €/mois sur 3 mois avant tout engagement à 50 000 €.** Activez les modules manquants, ajoutez Make ou n8n pour une automation pilote, structurez votre drive. Si au bout de 3 mois vous avez réglé 60 % de vos frictions, vous avez votre réponse. Et si rien n'a bougé, le souci vient de l'organisation : un nouveau logiciel à 50 000 € ne le réglera pas davantage.
 
 ---
 
@@ -119,4 +136,4 @@ Trois actions à mener dans les 30 jours, avant de signer quoi que ce soit.
 
 ---
 
-*Sources : [Baromètre France Num 2025](https://www.economie.gouv.fr/actualites/transformation-numerique-des-tpepme-les-enseignements-du-barometre-2025-de-france-num) (DGE, 11 021 entreprises), [tarifs Batappli 2026](https://www.batappli.fr/tarifs), [tarifs Obat 2026](https://www.obat.fr/tarifs/), [tarifs EBP Bâtiment](https://www.ebp.com/logiciel-devis-facture-batiment/batiment/), [Make.com pricing](https://www.make.com/en/pricing), [n8n pricing](https://n8n.io/pricing/), synthèse Force5 sur l'échec des projets logiciel en PME ([source](https://force5.ca/blog/4-erreurs-transformation-erp-pme-echec/)).*
+*Sources : [Baromètre France Num 2025](https://www.economie.gouv.fr/actualites/transformation-numerique-des-tpepme-les-enseignements-du-barometre-2025-de-france-num) (DGE, 11 021 entreprises), [tarifs Batappli 2026](https://www.batappli.fr/tarifs), [tarifs Obat 2026](https://www.obat.fr/tarifs/), [tarifs EBP Bâtiment](https://www.ebp.com/logiciel-devis-facture-batiment/batiment/), [Make.com pricing](https://www.make.com/en/pricing), [n8n pricing](https://n8n.io/pricing/), [Pendo, 2019 Feature Adoption Report, 615 abonnements analysés](https://www.pendo.io/resources/the-2019-feature-adoption-report/), synthèse Force5 sur l'échec des projets logiciel en PME ([source](https://force5.ca/blog/4-erreurs-transformation-erp-pme-echec/)).*
