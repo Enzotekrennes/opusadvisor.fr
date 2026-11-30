@@ -77,7 +77,7 @@ Pour une boîte de 15 personnes avec 4 à 5 utilisateurs simultanés, comptez 10
 - **La facture électronique.** Les PME devront émettre leurs factures entre entreprises au format électronique au plus tard le 1er septembre 2027. Demandez à l'éditeur s'il est plateforme agréée ou relié à une plateforme de la liste officielle, et faites le [diagnostic gratuit](/diagnostic-facture-electronique/) pour connaître vos dates.
 - **Un export propre vers votre comptable**, pour arrêter la ressaisie.
 
-Si votre logiciel actuel coche la plupart de ces cases, gardez-le : le temps se gagne dans ce qui l'entoure.
+Si votre logiciel actuel coche la plupart de ces cases, gardez-le : le temps se gagne dans ce qui l'entoure. S'il n'a pas de module de pointage, les heures peuvent venir d'un carnet, d'un Excel ou d'une appli à part : l'essentiel est que [chaque pointage relève le chantier concerné](/articles/application-pointage-chantier/).
 
 ## Changer de logiciel BTP ? 4 questions avant de signer
 

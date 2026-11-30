@@ -45,7 +45,7 @@ Et ça, ça relève moins du budget que du système.
 
 ## Ce qu'un système qui tient change pour vos équipes
 
-On ne va pas vous vendre un logiciel RH, le sujet est ailleurs. La plupart des frictions qui font fuir vos bons gars viennent d'outils qui ne se parlent pas : le planning dans une tête, les chantiers dans WhatsApp, les heures sur un carnet, le matériel nulle part. Le plus souvent, [votre logiciel de second œuvre](/articles/automatiser-sans-erp/) fait déjà une partie du travail : il reste à le relier au reste.
+On ne va pas vous vendre un logiciel RH, le sujet est ailleurs. La plupart des frictions qui font fuir vos bons gars viennent d'outils qui ne se parlent pas : le planning dans une tête, les chantiers dans WhatsApp, [les heures sur un carnet](/articles/application-pointage-chantier/), le matériel nulle part. Le plus souvent, [votre logiciel de second œuvre](/articles/automatiser-sans-erp/) fait déjà une partie du travail : il reste à le relier au reste.
 
 Quand on remet tout ça en ordre, voilà ce que vos équipes voient changer sur le terrain :
 
