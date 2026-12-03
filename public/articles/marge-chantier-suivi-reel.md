@@ -45,7 +45,7 @@ Rien de tout ça ne se parle. Donc personne ne peut mettre côte à côte « ce 
 
 Vous n'avez pas besoin d'un contrôleur de gestion. Vous avez besoin que trois choses remontent automatiquement au bon endroit, chantier par chantier :
 
-- **Les heures réelles**, [pointées simplement par les équipes](/articles/penurie-main-doeuvre-organisation/), comparées aux heures vendues.
+- **Les heures réelles**, [pointées simplement par les équipes](/articles/application-pointage-chantier/), comparées aux heures vendues.
 - **Les achats**, rattachés au bon chantier dès le ticket, pas ressaisis en fin de mois.
 - **Les avenants**, tracés au moment où ils sont décidés, pour être facturés.
 

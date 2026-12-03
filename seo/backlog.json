@@ -641,9 +641,9 @@
       },
       "serp": "Uniquement des pages commerciales d'éditeurs (Traxxeo, KeoBat, Skello, Tim Management, iXbat, WHY, Bonjour Patron, Weascom via Sonepar, Definima) qui décrivent leurs fonctions : saisie mobile par chantier, géolocalisation, export vers la paie. Aucun guide indépendant ni comparatif dans les résultats. Ce qui manque : ce que le pointage doit alimenter (paie, paniers et trajets, marge par chantier), les règles de décompte du temps de travail citées d'après le Code du travail, et les cas où une feuille Excel suffit."
     },
-    "status": "validated",
+    "status": "published",
     "reason": "Requête vue dans la Search Console (export du 2026-11-18) sans page qui la vise. Les heures qui remontent au bon chantier conditionnent la marge réelle et le coût horaire, deux calculateurs du site, et c'est un des premiers circuits à automatiser chez un patron de 8 à 60 compagnons et plus. L'article ne doit pas renvoyer vers applications-glide.",
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-11-30"
   },
   {
     "id": "btp-logiciel-second-oeuvre",
