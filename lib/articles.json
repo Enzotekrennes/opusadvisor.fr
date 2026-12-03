@@ -234,18 +234,18 @@
     {
         "id": 18,
         "slug": "marge-chantier-suivi-reel",
-        "title": "Calculer la marge d'un chantier : prévue contre réelle",
-        "description": "Comment calculer la marge réelle d'un chantier BTP : déboursé sec, heures improductives, petites dépenses oubliées. Avec un calculateur gratuit.",
+        "title": "Marge prévue contre marge réelle : suivre un chantier BTP",
+        "description": "Comparer la marge prévue et la marge réelle d'un chantier BTP : tableau poste par poste, lecture des écarts, et quand faire le point avant la fin.",
         "imageSrc": "/images/Logo_1200x630.png",
         "icon": "stethoscope",
         "publishedAt": "2026-07-03",
-        "updatedAt": "2026-10-19",
+        "updatedAt": "2026-12-03",
         "category": "Méthode",
-        "seoTitle": "Calculer la marge d'un chantier : prévue contre réelle",
+        "seoTitle": "Marge prévue contre marge réelle : suivre un chantier BTP",
         "related": [
             "temps-administratif-artisans-btp",
             "diagnostic-operationnel-pme",
-            "automatiser-sans-erp"
+            "application-pointage-chantier"
         ],
         "tools": [
             "calcul-marge-chantier",
