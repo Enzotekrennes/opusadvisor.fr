@@ -1,68 +1,100 @@
 ---
-title: "Calculer la marge d'un chantier : prévue contre réelle"
-metaDescription: "Comment calculer la marge réelle d'un chantier BTP : déboursé sec, heures improductives, petites dépenses oubliées. Avec un calculateur gratuit."
+title: "Marge prévue contre marge réelle : suivre un chantier BTP"
+metaDescription: "Comparer la marge prévue et la marge réelle d'un chantier BTP : tableau poste par poste, lecture des écarts, et quand faire le point avant la fin."
 date: "2026-07-03"
-keywords: ["marge chantier BTP", "rentabilité chantier", "déboursé sec", "suivi coûts second œuvre", "heures improductives BTP"]
+keywords: ["marge réelle chantier", "suivi rentabilité chantier", "écart prévu réel chantier", "suivi de chantier marge", "marge prévue marge réelle"]
 essentiel:
-  - "Un devis bien chiffré ne dit pas ce que le chantier a rapporté : il faut comparer le prévu au réel."
-  - "Trois fuites reviennent : les petites dépenses (5 à 15 % du déboursé sec), les heures improductives et les avenants jamais facturés."
-  - "Pour connaître la marge réelle, il suffit que les heures, les achats et les avenants remontent chantier par chantier."
+  - "La marge réelle d'un chantier, c'est le prix facturé moins ce que le chantier a vraiment coûté : heures pointées, achats rattachés au chantier, sous-traitance et location."
+  - "On la compare à la marge du devis poste par poste, pas en un seul total, pour savoir d'où vient l'écart : les heures, les achats hors devis ou les travaux en plus jamais facturés."
+  - "Le point se fait pendant le chantier, à chaque situation de travaux ou chaque mois, tant qu'on peut encore faire signer un avenant, puis une dernière fois à la clôture."
+faq:
+  - q: "Comment calculer la marge réelle d'un chantier ?"
+    a: "Prenez le montant réellement facturé au client, avenants compris, et retirez le déboursé sec réel : heures pointées sur le chantier multipliées par le coût horaire chargé, achats et locations rattachés au chantier, sous-traitance. Divisez le résultat par le montant facturé pour obtenir le taux de marge réelle, à comparer à celui du devis."
+  - q: "Quel écart entre marge prévue et marge réelle doit alerter ?"
+    a: "Il n'existe pas de seuil officiel. Fixez le vôtre, par exemple quelques points de marge ou un nombre d'heures au-delà du prévu sur un poste, et regardez-le à chaque situation de travaux. Ce qui compte, c'est de voir l'écart pendant le chantier, quand un avenant est encore possible."
+  - q: "Faut-il un logiciel pour suivre la marge réelle d'un chantier ?"
+    a: "Non. Un tableur suffit si trois choses y arrivent chantier par chantier : les heures pointées, les factures fournisseurs et les avenants. La difficulté tient à la collecte de ces données, pas au calcul. Un outil devient utile quand la ressaisie prend plus de temps que l'analyse."
+  - q: "Un travail supplémentaire non signé peut-il être facturé ?"
+    a: "Cela dépend du marché. Pour la construction d'un bâtiment à forfait, sur un plan convenu avec le client, l'article 1793 du Code civil interdit de demander un supplément de prix si les changements n'ont pas été autorisés par écrit, avec un prix convenu. Hors de ce cadre, il faut pouvoir prouver que le client a commandé ou accepté ces travaux. Un avenant signé avant les travaux reste la meilleure protection. En cas de désaccord, voyez votre conseil."
 ctaMid:
-  text: "Faites le calcul sur votre dernier chantier : déboursé sec, marge brute et bénéfice net en une minute."
-  label: "Calculer la marge"
+  text: "Pour la marge prévue, partez de votre devis : le calculateur donne déboursé sec, marge brute et bénéfice en une minute."
+  label: "Calculer la marge prévue"
   href: "/outils/calcul-marge-chantier/"
 ---
 
-*Catégorie : Méthode Opus — Lecture : 6 minutes — Auteur : Enzo Monnier, Opus Advisor*
+*Catégorie : Méthode Opus — Lecture : 7 minutes — Auteur : Enzo Monnier, Opus Advisor*
 
-Posez la question à un patron du second œuvre : « Ton dernier chantier, il t'a rapporté combien ? » Bien souvent, la réponse est une estimation au feeling, pas un chiffre. Le devis était peut-être bien fait. Mais entre le prix vendu et ce qui reste vraiment dans la poche, il y a un trou que personne ne mesure. Et ce trou, c'est votre marge qui s'y perd.
+La marge réelle d'un chantier, c'est ce qui reste une fois payé tout ce que le chantier a réellement consommé. Le devis, lui, donne la marge prévue. Entre les deux, il y a tout ce qui s'est passé sur le chantier. Comparer les deux, poste par poste, est le moyen le plus direct de savoir si vos prix sont justes.
 
-## Chiffrer, ce n'est pas suivre
+## Marge prévue, marge réelle : deux calculs, la même formule
 
-La plupart des boîtes savent faire un devis. Elles calculent leur déboursé sec (main-d'œuvre, matériaux, matériel), ajoutent les frais généraux et une marge, et sortent un prix. Jusque-là, tout va bien.
+La formule ne change pas : prix de vente moins déboursé sec. Ce qui change, ce sont les chiffres qu'on y met.
 
-Le problème arrive après la signature. Une fois le chantier lancé, plus personne ne compare ce qui avait été prévu à ce qui se passe réellement. Les heures dérapent, les achats hors devis s'accumulent, une reprise passe à la trappe. À la fin, le patron sent que « ça s'est bien passé » ou « ça a été juste », mais il ne sait pas de combien.
+- **Marge prévue** : le prix du devis moins le déboursé sec estimé au chiffrage (heures vendues, matériaux, matériel, sous-traitance).
+- **Marge réelle** : le montant réellement facturé, avenants compris, moins le déboursé sec constaté (heures pointées au coût horaire chargé, factures fournisseurs rattachées au chantier, locations, sous-traitance).
 
-Les contenus pros de 2026 convergent tous sur le même constat : les artisans veulent un suivi de la rentabilité réelle, pas seulement un chiffrage initial. C'est là que se joue la différence entre une boîte qui gagne sa vie et une qui rame sans comprendre pourquoi.
+Pour les frais généraux (loyer, véhicules, assurances, bureau), on garde dans la colonne réelle le montant affecté au devis : ils dépendent de l'entreprise, pas du déroulement du chantier, et n'expliquent pas l'écart. Pour la marge prévue, le [calculateur de marge chantier](/outils/calcul-marge-chantier/) fait le calcul à partir du devis. Cet article parle de l'autre colonne : celle qu'on remplit pendant et après le chantier.
 
-## Où part la marge, concrètement
+La FFB le résume dans un de ses dossiers de gestion : en contrôlant les heures productives et en pointant les factures fournisseurs, on constate aussitôt si le prévu est conforme au réel. La CAPEB recommande la même chose : un suivi financier chantier par chantier pour analyser les écarts entre devis et réalisations.
 
-Trois fuites reviennent sur presque tous les chantiers.
+## Un chantier suivi poste par poste
 
-**Les petites dépenses qu'on oublie de compter.** Nettoyage de fin de chantier, EPI, petites fournitures, allers-retours au dépôt. Prises une par une, elles semblent négligeables. Cumulées, elles pèsent 5 à 15 % du déboursé sec. Sur un chantier chiffré serré, ça suffit à effacer la marge.
+Exemple fictif, pour la méthode. Rénovation électrique complète d'une maison, vendue 24 000 € HT. Coût horaire chargé retenu : 45 €.
 
-**Les heures improductives.** Un compagnon n'est pas [productif 100 % de son temps payé](/outils/calcul-cout-horaire-main-doeuvre/) : en moyenne, 70 à 75 % seulement. Le reste part en déplacements, attente de matériel, reprises, aléas. Deux heures improductives par jour sur une équipe de trois, ça représente environ 40 000 € sur l'année. Si vous ne les suivez pas, vous ne les voyez pas.
+| Poste | Prévu (devis) | Réel (fin de chantier) | Écart |
+| :- | -: | -: | -: |
+| Main-d'œuvre | 160 h, 7 200 € | 205 h, 9 225 € | +2 025 € |
+| Matériel électrique | 8 400 € | 8 950 € | +550 € |
+| Location (nacelle) | 600 € | 600 € | 0 € |
+| Petites fournitures, déplacements | 400 € | 1 150 € | +750 € |
+| **Déboursé sec** | **16 600 €** | **19 925 €** | **+3 325 €** |
+| Prix facturé | 24 000 € | 24 000 € | 0 € |
+| **Marge brute** | **7 400 € (30,8 %)** | **4 075 € (17,0 %)** | **−3 325 €** |
 
-**Les avenants jamais facturés.** Le client demande un petit truc en plus, vous le faites pour ne pas bloquer le chantier, et ça ne ressort nulle part. Du travail livré, jamais payé.
+Avec 2 490 € de frais généraux affectés au chantier, le bénéfice prévu était de 4 910 €. Il finit à 1 585 €. Le chantier n'est pas en perte, et c'est bien le piège : le patron a l'impression que « ça s'est bien passé ».
 
-## Pourquoi vous ne le voyez pas
+Le total seul ne dit rien d'utile. Le détail, si. Ici, environ 60 % de l'écart vient des heures : 45 heures de plus que prévu, soit 28 %. Le reste se partage entre des achats de matériel au-dessus du chiffrage et une ligne « petites fournitures » presque triplée.
 
-Ce n'est pas un problème de compétence. C'est [un problème de données éparpillées](/articles/ia-btp-donnees-propres/). Les heures sont sur un carnet ou dans la tête du chef d'équipe. Les achats sont dans des tickets qui traînent dans le camion. Les avenants se décident à l'oral sur le chantier. Le devis, lui, dort dans le logiciel.
+## Lire l'écart : où chercher
 
-Rien de tout ça ne se parle. Donc personne ne peut mettre côte à côte « ce qui était prévu » et « ce qui a été dépensé ». La marge réelle n'est pas fausse, elle est juste invisible.
+**Les heures.** C'est le premier poste à regarder, parce que c'est souvent le plus gros. Un écart d'heures a presque toujours une cause identifiable : une cloison qui cachait une gaine à refaire, deux jours d'attente d'un autre corps d'état, une reprise après le passage du plaquiste. Encore faut-il que les heures aient été pointées par chantier, et pas seulement par salarié et par semaine. Sans ça, on sait que l'équipe a fait 39 heures, pas où elles sont parties.
 
-## Ce qu'un suivi propre change
+**Les achats hors devis.** Le tableau électrique qui passe d'une gamme à l'autre parce que le client a changé d'avis, les fournitures prises au comptoir pour ne pas bloquer l'équipe. Une facture fournisseur qui n'est pas rattachée au bon chantier au moment de sa saisie finit dans les frais généraux, et l'écart disparaît du suivi.
 
-Vous n'avez pas besoin d'un contrôleur de gestion. Vous avez besoin que trois choses remontent automatiquement au bon endroit, chantier par chantier :
+**Les travaux en plus jamais facturés.** Dans l'exemple, le client a demandé six prises supplémentaires et le déplacement d'un point lumineux. Le chef d'équipe l'a fait pour ne pas retarder le chantier. Ces travaux expliquent 14 des 45 heures en trop et 300 € du matériel. Au prix de vente, ils valaient environ 1 200 €, jamais facturés faute d'avenant. Facturés, ils remontaient la marge réelle à 5 275 €.
 
-- **Les heures réelles**, [pointées simplement par les équipes](/articles/application-pointage-chantier/), comparées aux heures vendues.
-- **Les achats**, rattachés au bon chantier dès le ticket, pas ressaisis en fin de mois.
-- **Les avenants**, tracés au moment où ils sont décidés, pour être facturés.
+Sur ce point, la règle dépend du marché. Pour la construction d'un bâtiment à forfait, d'après un plan arrêté et convenu avec le client, l'[article 1793 du Code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006443573) interdit de demander un supplément de prix si les changements n'ont pas été autorisés par écrit, avec un prix convenu. Selon l'ampleur des travaux, une rénovation peut entrer ou non dans ce cadre. Hors de ce cadre, il faudra prouver que le client a commandé ou accepté les travaux. Dans les deux cas, la protection est la même : un avenant écrit, signé avant de faire les travaux. En cas de litige, voyez votre conseil.
 
-Avec ça, à la fin de chaque chantier, vous avez un chiffre : marge prévue contre marge réelle. Et surtout, vous voyez le pattern se répéter. Tel type de chantier est toujours sous-marge. Tel client fait toujours déraper les heures. Là, vous pouvez agir : réajuster vos prix, refuser certains jobs, corriger une habitude.
+## Quand faire le point
+
+À la fin du chantier, il est trop tard pour récupérer quoi que ce soit. Le bilan sert à corriger les prochains devis, pas celui-là.
+
+Le point utile se fait pendant le chantier, à chaque situation de travaux ou au moins une fois par mois sur les chantiers longs. On met en face l'avancement facturé et le déboursé déjà engagé. Si 50 % du chantier est facturé et que 70 % des heures prévues sont déjà consommées, l'écart est visible à mi-parcours, au moment où un avenant peut encore se discuter avec le client. Estimez aussi le reste à dépenser : déboursé engagé plus reste à dépenser, comparé au prix, donne la marge probable en fin de chantier.
+
+À la clôture, on fait le bilan complet, poste par poste, et on note la cause de chaque écart. C'est cette liste, chantier après chantier, qui devient intéressante. Si les salles de bains finissent toutes 20 % au-dessus des heures vendues, le problème vient du chiffrage, pas de l'équipe, et c'est le prix de la prochaine qu'il faut revoir.
+
+## Ce qu'il faut pour que le réel remonte
+
+Le calcul tient en une soustraction. Le vrai travail consiste à réunir les chiffres réels, et c'est là que la plupart des entreprises butent : les heures restent sur le carnet du chef d'équipe jusqu'à la fin du mois, et les tickets de comptoir traînent dans le camion. [Des données éparpillées](/articles/ia-btp-donnees-propres/) ne se comparent pas.
+
+Trois flux suffisent, chantier par chantier :
+
+1. **Les heures**, [pointées chaque jour par chantier](/articles/application-pointage-chantier/), valorisées à un [coût horaire chargé](/outils/calcul-cout-horaire-main-doeuvre/) qui tient compte des heures non productives.
+2. **Les achats**, rattachés au chantier au moment où la facture fournisseur arrive, pas ressaisis en fin de mois.
+3. **Les avenants**, écrits au moment de la demande du client, pour être signés puis facturés.
+
+Avec ces trois flux, le tableau prévu contre réel se remplit presque seul. C'est ce qu'on met en place [pour les entreprises du second œuvre](/secteurs/btp/) : les données que vous saisissez déjà arrivent au bon chantier, sans ressaisie.
 
 ## Par où commencer
 
-Prenez votre dernier chantier terminé. Essayez de reconstituer, même à la louche : heures réellement passées, total des achats, avenants livrés. Comparez au devis. L'écart va vous surprendre, et il vous dira dans quel sens vous vous trompez sur vos prix. Pour aller vite, notre [calculateur de marge chantier](/outils/calcul-marge-chantier/) fait le calcul à votre place.
-
-C'est exactement ce qu'on met en place au pré-audit : [un suivi de marge chantier par chantier](/secteurs/btp/), à partir de vos données réelles, sans que vous ayez à ressaisir quoi que ce soit. On ne devine plus si un chantier est rentable. On le sait.
+Prenez votre dernier chantier terminé et refaites le tableau ci-dessus, même approximativement : heures réellement passées, factures fournisseurs, travaux faits en plus. Comparez au devis, poste par poste. Le poste qui dérape le plus est celui à suivre en priorité sur le prochain chantier.
 
 ---
 
-**Vous voulez voir ce que ça donne pour votre boîte ?** Pré-audit gratuit en visio, 30 minutes, sans engagement. On regarde comment suivre la marge réelle de vos chantiers, à partir de ce que vous avez déjà.
+**Vous voulez connaître la marge réelle de vos chantiers sans tout reconstituer à la main ?** Pré-audit gratuit en visio, 30 minutes, sans engagement. On regarde où sont vos heures, vos achats et vos avenants aujourd'hui, et comment les faire remonter chantier par chantier.
 
 [Réserver le pré-audit gratuit](/contact/)
 
 ---
 
-*Sources : [Obat — déboursé sec, le guide complet](https://www.obat.fr/blog/debourse-sec/), [Altagem — calculer et suivre le déboursé sec sur chantier BTP en 2026](https://altagem.com/blog/calculer-et-suivre-le-d%C3%A9bours%C3%A9-sec-sur-chantier-btp-en-2026), [Batup — comment suivre la rentabilité d'un chantier BTP](https://www.batup.fr/blog/comment-suivre-rentabilite-chantier-btp/).*
+*Sources : [FFB — Suivi de chantier : 10 min par jour pour maîtriser vos marges](https://www.ffbatiment.fr/gestion-entreprise/comptabilite-banque-assurances/benefices-rentabilite/dossier-ba/10-min-par-jour-pour-maitriser-vos-marges), [CAPEB — Je gère mon entreprise](https://www.capeb.fr/nos-services/je-gere-mon-entreprise), [Légifrance — article 1793 du Code civil](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006443573).*
