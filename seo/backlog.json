@@ -774,5 +774,398 @@
     "status": "validated",
     "reason": "C'est le premier BPF où la fin de la subrogation change la répartition des produits par financeur. L'organisme qui suit chaque dossier (qui a payé, quand, combien d'heures) le remplit sans rien reconstituer, et l'article prolonge fin-subrogation-opco-organisme-formation. Il faudrait le publier avant l'ouverture de la campagne, au début de 2027. Intérêt 2 parce qu'une partie des lecteurs sont des formateurs indépendants.",
     "updatedAt": "2026-11-23"
+  },
+  {
+    "id": "immobilier-planning-menage-conciergerie",
+    "keyword": "logiciel planning conciergerie",
+    "variants": [
+      "planning conciergerie",
+      "agenda conciergerie",
+      "comment gerer le menage airbnb",
+      "automatiser menage airbnb",
+      "menage airbnb comment faire",
+      "airbnb menage fin de sejour"
+    ],
+    "sector": "immobilier",
+    "intent": "informationnelle",
+    "format": "guide",
+    "difficulty": "moyenne",
+    "businessFit": 3,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "logiciel planning conciergerie",
+        "planning conciergerie",
+        "agenda conciergerie",
+        "comment gerer le menage airbnb",
+        "automatiser menage airbnb",
+        "menage airbnb comment faire",
+        "airbnb menage fin de sejour",
+        "frais de ménage conciergerie"
+      ],
+      "gsc": null,
+      "serp": "Éditeurs de PMS (Smoobu, Guesty, Lodgify, PriceLabs) avec des checklists de ménage pour un hôte, une page Rentaplus qui donne sept contrôles côté propriétaire, et des annonces ComeUp. Personne ne traite le planning d'une conciergerie à plusieurs logements et plusieurs prestataires : réservations de plusieurs canaux, rotations le même jour, annulation de dernière minute, preuve de passage, linge, et ce que le PMS ne fait pas."
+    },
+    "reason": "Le planning des ménages est une tâche nommée dans le profil et le premier circuit qui casse quand la conciergerie grandit. automatiser-sa-conciergerie le renvoie au PMS en une ligne et traite la facturation : cet article ferait l'amont opérationnel, avec le cas réel de la conciergerie maintenue depuis septembre 2025, sans chiffre.",
+    "status": "idea",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "immobilier-facture-conciergerie",
+    "keyword": "exemple facture conciergerie airbnb",
+    "variants": [
+      "exemple facture conciergerie",
+      "modèle facture conciergerie",
+      "facture type conciergerie",
+      "comment facturer conciergerie",
+      "combien facture une conciergerie",
+      "comptabilisation facture conciergerie",
+      "logiciel facturation conciergerie"
+    ],
+    "sector": "immobilier",
+    "intent": "modèle",
+    "format": "modèle commenté",
+    "difficulty": "moyenne",
+    "businessFit": 3,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "exemple facture conciergerie airbnb",
+        "exemple facture conciergerie",
+        "modèle facture conciergerie",
+        "facture type conciergerie",
+        "comment facturer conciergerie",
+        "combien facture une conciergerie",
+        "comptabilisation facture conciergerie",
+        "logiciel facturation conciergerie",
+        "logiciel de facturation pour conciergerie"
+      ],
+      "gsc": null,
+      "serp": "Lodgify, Smoobu, Legalstart et Qonto traitent surtout la facture de séjour du propriétaire au voyageur. PriceLabs et info.fr parlent de modes de tarification (forfait, pourcentage). Seul Rentaplus décode une facture mensuelle de conciergerie, du point de vue du propriétaire. Il manque la facture vue de la conciergerie : commission, ménage et linge refacturés, débours, TVA selon le montage, et le relevé qui l'accompagne."
+    },
+    "reason": "Le lecteur facture chaque mois tous ses propriétaires, exactement ce que la conciergerie du cas réel fait en un seul traitement. L'article montre une facture ligne par ligne sans refaire le circuit d'automatisation (lien vers automatiser-sa-conciergerie) ni le montage juridique (lien vers l'article carte G validé). Les règles de TVA restent à citer au BOFiP, avec renvoi à l'expert-comptable.",
+    "status": "idea",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "immobilier-tableau-de-bord-agence",
+    "keyword": "tableau de bord agence immobilière",
+    "variants": [
+      "tableau de bord agent immobilier"
+    ],
+    "sector": "immobilier",
+    "intent": "informationnelle",
+    "format": "guide",
+    "difficulty": "faible",
+    "businessFit": 3,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "tableau de bord agence immobilière",
+        "tableau de bord agent immobilier"
+      ],
+      "gsc": null,
+      "serp": "Toucan Toco (KPI immobiliers génériques, orientés investisseur), HubSpot (tableau de bord commercial tous secteurs), AgencyAnalytics (reporting marketing en anglais traduit), un mémoire universitaire sur un bailleur social. Aucune page ne part des mandats, des visites, des offres et des agents d'une petite agence de transaction, ni de l'endroit où ces données sont saisies."
+    },
+    "reason": "Le pilotage des agents est une tâche du profil, et le cas réel de l'équipe d'agents suivie depuis un seul outil (sans nom ni chiffre) en est la preuve. La demande ne tient qu'à deux suggestions, mais elles reviennent sur la plupart des expansions et la première page est faible. Il s'appuierait sur le registre des mandats validé.",
+    "status": "idea",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "formation-convention-de-formation",
+    "keyword": "convention de formation mentions obligatoires",
+    "variants": [
+      "convention de formation professionnelle mentions obligatoires",
+      "convention de formation mention obligatoire",
+      "convention de formation modèle",
+      "convention de formation modèle gratuit",
+      "convention de formation exemple",
+      "convention de formation obligatoire ou non",
+      "convention de formation opco",
+      "convention de formation 2026",
+      "comment rédiger une convention de formation",
+      "comment faire un avenant à une convention de formation",
+      "délai de rétractation convention de formation"
+    ],
+    "sector": "formation",
+    "intent": "modèle",
+    "format": "modèle commenté",
+    "difficulty": "forte",
+    "businessFit": 3,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "convention de formation modèle gratuit",
+        "convention de formation mentions obligatoires",
+        "convention de formation professionnelle mentions obligatoires",
+        "convention de formation obligatoire ou non",
+        "convention de formation opco",
+        "convention de formation 2026",
+        "comment rédiger une convention de formation",
+        "comment faire un avenant à une convention de formation",
+        "délai de rétractation convention de formation",
+        "convention de formation exemple"
+      ],
+      "gsc": null,
+      "serp": "Centre Inffo (fiche 17-4 et modèle d'exemple), Legalstart, Appvizer, CNFCE, Certiforma (modèle et exemple), Sidecare, Juristique et des modèles d'OPCO (OPCO EP, Uniformation) : première page forte. Les modèles consultés ne disent rien de la fin de la subrogation au 1er octobre 2026, alors que la clause financière (qui paie, quand, et ce qui se passe si l'OPCO ne rembourse pas) en dépend désormais."
+    },
+    "reason": "Les conventions sont la première tâche du profil formation et le CRM du cas réel les génère. La requête est forte, mais l'atout est précis : la clause financière à réécrire depuis la fin de la subrogation, que fin-subrogation-opco-organisme-formation n'aborde que pour les CGV. Mentions à citer depuis L. 6353-1 et D. 6353-1 du Code du travail, sans avis juridique.",
+    "status": "idea",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "formation-feuille-emargement",
+    "keyword": "feuille d'émargement formation obligatoire",
+    "variants": [
+      "feuille d'émargement formation professionnelle",
+      "feuille d'émargement formation à distance",
+      "émargement formation en ligne",
+      "feuille d'émargement formation excel",
+      "feuille d'émargement formation modèle",
+      "fiche émargement formation",
+      "modèle émargement formation"
+    ],
+    "sector": "formation",
+    "intent": "modèle",
+    "format": "modèle commenté",
+    "difficulty": "moyenne",
+    "businessFit": 3,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "feuille d émargement formation obligatoire",
+        "feuille d émargement formation à distance",
+        "feuille d'émargement formation professionnelle",
+        "feuille d émargement formation excel",
+        "feuille d émargement formation modele",
+        "feuille d émargement formation word",
+        "emargement formation en ligne",
+        "émargement formation à distance",
+        "fiche émargement formation"
+      ],
+      "gsc": null,
+      "serp": "Centre Inffo (signature électronique et FOAD, cohérence documentaire au contrôle), Certiforma (modèle et guide), Filiz (orienté CFA), Appvizer, LearnyBox (générateur) et des PDF académiques. La question de la preuve en distanciel (relevé de connexion ou signature) reste sans réponse nette, et aucune page ne relie l'émargement au calcul des heures du certificat de réalisation ni aux exigences propres de chaque financeur."
+    },
+    "reason": "L'émargement est une tâche citée dans le profil et la pièce dont tout le reste dépend (heures réalisées, certificat, facturation). certificat-de-realisation-formation s'en sert comme source mais ne dit pas comment le tenir : l'article ferait l'amont, avec le cas réel où les documents se génèrent depuis le dossier.",
+    "status": "idea",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "formation-logiciel-organisme-formation",
+    "keyword": "logiciel organisme de formation",
+    "variants": [
+      "logiciel organisme de formation qualiopi",
+      "comparatif logiciel organisme de formation",
+      "logiciel gestion organisme de formation",
+      "logiciel centre de formation",
+      "logiciel facturation organisme de formation",
+      "logiciel organisme de formation gratuit"
+    ],
+    "sector": "formation",
+    "intent": "comparatif",
+    "format": "comparatif",
+    "difficulty": "forte",
+    "businessFit": 3,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "logiciel organisme de formation gratuit",
+        "logiciel organisme de formation",
+        "logiciel organisme de formation qualiopi",
+        "comparatif logiciel organisme de formation",
+        "logiciel gestion organisme de formation",
+        "logiciel facturation organisme de formation",
+        "logiciel centre de formation qualiopi"
+      ],
+      "gsc": null,
+      "serp": "La Fabrique du Net (mis à jour en septembre 2026), Appvizer, Certiforma (qui promeut son propre outil), Hackceleration, Digitiz, Plateya, Formalive : des classements d'éditeurs, souvent intéressés. Aucun ne propose une grille de choix à partir des circuits de l'organisme (financeurs, sous-traitance, fin de la subrogation) ni ne traite le cas où aucun logiciel du marché ne colle."
+    },
+    "reason": "Le lecteur qui compare des logiciels a exactement le problème que le diagnostic règle. La première page est forte, d'où l'atout à tenir : aucun partenariat ni commission, une grille par circuit et le cas réel du CRM sur mesure. Il faut garder automatisation-organisme-de-formation sur l'automatisation (sa section sur le logiciel en place renverrait ici) pour éviter que les deux pages se concurrencent.",
+    "status": "idea",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "formation-facturation-cpf-edof",
+    "keyword": "facturation cpf edof",
+    "variants": [
+      "guide edof cpf",
+      "edof cpf formation",
+      "portail edof cpf",
+      "edof cpf c est quoi"
+    ],
+    "sector": "formation",
+    "intent": "informationnelle",
+    "format": "guide",
+    "difficulty": "faible",
+    "businessFit": 2,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "facturation cpf edof",
+        "guide edof cpf",
+        "edof cpf formation",
+        "portail edof cpf",
+        "edof cpf c est quoi"
+      ],
+      "gsc": null,
+      "serp": "Une page de cpformation datée de 2020, un guide EDOF de 2022 hébergé par Certifopac, des pages de formations payantes de Centre Inffo, Filiz (inscription sur EDOF) et OPCO Direct, qui note qu'EDOF reste hors réforme de la facture électronique mais relève de l'e-reporting. Rien de récent ne décrit la déclaration de service fait, le délai de paiement et le rapprochement avec les dossiers."
+    },
+    "reason": "Le CPF est un financeur du profil, et la page est faible et datée. Intérêt 2 : la déclaration sur le portail reste une saisie manuelle (automatisation-organisme-de-formation le dit), seul le suivi des paiements et des pièces s'automatise. Les règles sont à vérifier dans la documentation de la Caisse des Dépôts avant rédaction.",
+    "status": "idea",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "btp-travaux-supplementaires",
+    "keyword": "travaux supplémentaires non prévus au devis",
+    "variants": [
+      "comment facturer des travaux supplémentaires",
+      "facture travaux supplémentaires",
+      "facturation travaux supplémentaires sans devis",
+      "travaux supplémentaires sans devis",
+      "travaux supplémentaires marché privé",
+      "avenant travaux supplémentaires marché privé",
+      "travaux supplémentaires sous traitant",
+      "fiche travaux supplémentaires",
+      "modèle avenant travaux supplémentaires",
+      "tous travaux supplémentaires seront facturés"
+    ],
+    "sector": "btp",
+    "intent": "informationnelle",
+    "format": "guide",
+    "difficulty": "moyenne",
+    "businessFit": 3,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "travaux supplémentaires non prévus au devis",
+        "tous travaux supplémentaires seront facturés",
+        "travaux supplémentaires sans devis",
+        "travaux supplémentaires marché privé",
+        "travaux supplémentaires sous traitant",
+        "avenant travaux supplémentaires marché privé",
+        "comment facturer des travaux supplémentaires",
+        "facture travaux supplémentaires",
+        "facturation travaux supplémentaires sans devis",
+        "fiche travaux supplémentaires",
+        "modèle avenant travaux supplémentaires"
+      ],
+      "gsc": null,
+      "serp": "Côté client particulier (SeLoger, INC, Eurojuris, Habitat Presto), côté marchés publics (Weka, Novlaw) et quelques cabinets d'avocats sur le marché à forfait. La FFB a une page sur les travaux sans ordre de service. Rien ne montre au patron comment tracer un supplément au moment où il est demandé sur le chantier, le faire signer et le retrouver sur la situation suivante."
+    },
+    "reason": "marge-chantier-suivi-reel cite les avenants jamais facturés comme une des trois fuites de marge sans dire comment les éviter. Le lecteur exact a le problème, et l'article relie le chantier, la situation de travaux et la marge (deux calculateurs). Il cite l'article 1793 du Code civil et la jurisprudence sans trancher, avec renvoi à un juriste.",
+    "status": "idea",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "btp-revision-prix-marche-prive",
+    "keyword": "révision de prix marché privé",
+    "variants": [
+      "calcul révision de prix",
+      "calcul revision de prix batiment",
+      "calcul révision de prix excel",
+      "revision de prix ht ou ttc",
+      "révision de prix bt01",
+      "calcul revision de prix bt01",
+      "actualisation de prix btp",
+      "actualisation de prix formule",
+      "révision de prix obligatoire"
+    ],
+    "sector": "btp",
+    "intent": "calcul",
+    "format": "méthode de calcul",
+    "difficulty": "moyenne",
+    "businessFit": 3,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "révision de prix marché privé",
+        "calcul révision de prix excel",
+        "revision de prix ht ou ttc",
+        "révision de prix bt01",
+        "calcul revision de prix bt01",
+        "calcul revision de prix batiment",
+        "calcul de la révision de prix",
+        "actualisation de prix btp",
+        "actualisation de prix formule",
+        "révision de prix obligatoire"
+      ],
+      "gsc": null,
+      "serp": "La CAPEB (fiches et actualités souvent anciennes, outil REVIZ BTP), la FFB (outil réservé), Obat, une note du CNOA et marche-public.fr. La plupart des pages visent les marchés publics. Pour un devis privé, personne ne déroule en un seul endroit la clause à écrire, la formule, le choix de l'index et le décalage de publication, puis l'application sur une situation."
+    },
+    "reason": "La révision de prix fait partie des tâches du profil BTP et le site a déjà le calculateur des index BT, mis à jour automatiquement : l'article explique la méthode et envoie vers /outils/indice-bt01/, qui ne reçoit qu'un lien depuis le corps des articles. Il ne vise pas « indice bt01 », que la page outil garde.",
+    "status": "idea",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "btp-decompte-general-definitif",
+    "keyword": "décompte général définitif marché privé",
+    "variants": [
+      "dgd marché privé",
+      "délai contestation dgd marché privé",
+      "dgd tacite marché privé",
+      "comment faire un décompte général définitif",
+      "qui établit le décompte général définitif",
+      "décompte général définitif modèle excel",
+      "délai de paiement décompte général définitif",
+      "modèle facture decompte general definitif"
+    ],
+    "sector": "btp",
+    "intent": "informationnelle",
+    "format": "guide",
+    "difficulty": "moyenne",
+    "businessFit": 2,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "décompte général définitif marché privé",
+        "dgd marché privé",
+        "délai contestation dgd marché privé",
+        "dgd tacite marché privé",
+        "contestation dgd marché privé",
+        "comment faire un décompte général définitif",
+        "qui établit le décompte général définitif",
+        "décompte général définitif modèle excel",
+        "délai de paiement décompte général définitif",
+        "modèle facture decompte general definitif"
+      ],
+      "gsc": null,
+      "serp": "Des cabinets d'avocats (CMS Francis Lefebvre, Kohen, Victoris, un blog sur consultation.avocat.fr), la FFB sur le paiement du solde, la FNTP et des documents de la CAPEB. Le contentieux est bien couvert, pas la préparation : reprendre les situations, la retenue de garantie, les révisions et les pénalités pour arriver au solde dans les délais de la norme NF P03-001."
+    },
+    "reason": "Le DGD clôt la suite des situations et de la retenue de garantie que les calculateurs du site traitent déjà, et un mémoire en retard peut coûter le solde du chantier. Intérêt 2 : la norme NF P03-001 ne s'applique que si le contrat y renvoie, et beaucoup de recherches visent les marchés publics. Les délais sont à lire dans la version 2017 de la norme avant rédaction.",
+    "status": "idea",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "btp-tableau-suivi-chantier",
+    "keyword": "tableau de suivi de chantier excel",
+    "variants": [
+      "suivi de chantier excel",
+      "comment faire un tableau de suivi de chantier",
+      "gestion de chantier excel",
+      "comment faire un suivi de chantier",
+      "application suivi de chantier gratuit"
+    ],
+    "sector": "btp",
+    "intent": "modèle",
+    "format": "guide",
+    "difficulty": "moyenne",
+    "businessFit": 3,
+    "target": "/articles/marge-chantier-suivi-reel/",
+    "evidence": {
+      "autocomplete": [
+        "suivi de chantier excel",
+        "comment faire un tableau de suivi de chantier",
+        "gestion de chantier excel",
+        "comment faire un suivi de chantier",
+        "comment faire un bon suivi de chantier",
+        "application suivi de chantier gratuit",
+        "gestion de chantier logiciel"
+      ],
+      "gsc": null,
+      "serp": "Obat (guide et modèle gratuit), Appvizer (suivi financier), Qonto (planning), Independant.io, ProjectManager et la FFB. Ce sont des modèles de planning ou de budget, sans lien avec les heures pointées, les achats rattachés au chantier ni les avenants : le suivi qui donne la marge réelle n'y est pas."
+    },
+    "reason": "marge-chantier-suivi-reel (792 mots, sans FAQ) dit déjà ce qu'il faut remonter chantier par chantier : on l'enrichit des colonnes d'un tableau de suivi et de ses limites plutôt que de créer une page concurrente. Le lien vers le calculateur de marge et vers l'article de pointage validé suit.",
+    "status": "idea",
+    "updatedAt": "2026-12-01"
   }
 ]
