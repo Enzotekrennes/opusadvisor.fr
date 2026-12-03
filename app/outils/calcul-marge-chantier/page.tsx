@@ -59,7 +59,7 @@ const formulas = [
 const LEAKS = [
   {
     title: 'Les petites dépenses oubliées',
-    desc: 'EPI, petites fournitures, allers-retours au dépôt : cumulées, elles pèsent 5 à 15 % du déboursé sec.',
+    desc: "EPI, petites fournitures, allers-retours au dépôt : aucune ne pèse lourd, mais elles s'additionnent sur toute la durée du chantier. Si elles ne sont ni prévues au devis ni rattachées au chantier, elles sortent directement de la marge.",
   },
   {
     title: 'Les heures improductives',
