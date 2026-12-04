@@ -1,5 +1,22 @@
 [
     {
+        "id": 32,
+        "slug": "registre-des-mandats-immobilier",
+        "title": "Registre des mandats immobilier : règles et version électronique",
+        "description": "Registre des mandats immobilier : règles de tenue, numéro reporté sur le mandat, version électronique, conservation et risque de nullité, textes à l'appui.",
+        "imageSrc": "/images/Logo_1200x630.png",
+        "icon": "file-text",
+        "publishedAt": "2026-12-04",
+        "category": "Réglementation",
+        "seoTitle": "Registre des mandats immobilier : règles, numéro, nullité",
+        "related": [
+            "facturation-electronique-agence-immobiliere",
+            "automatiser-sa-conciergerie",
+            "diagnostic-operationnel-pme"
+        ],
+        "tools": []
+    },
+    {
         "id": 31,
         "slug": "application-pointage-chantier",
         "title": "Application pointage chantier : quoi exiger, quand Excel suffit",
@@ -49,9 +66,9 @@
         "category": "Réglementation",
         "seoTitle": "Facturation électronique agence immobilière : les agents",
         "related": [
+            "registre-des-mandats-immobilier",
             "automatiser-sa-conciergerie",
-            "facturation-electronique-2026",
-            "facturation-electronique-organisme-formation"
+            "facturation-electronique-2026"
         ],
         "tools": []
     },

@@ -123,7 +123,7 @@ Pénalités de retard : 3 fois le taux d'intérêt légal (taux donné en exempl
 Indemnité forfaitaire pour frais de recouvrement : 40 €
 ```
 
-Le calcul part de 12 000 € d'honoraires TTC encaissés, soit 10 000 € HT, dont l'agent touche 60 %. La référence de la vente et le numéro de mandat servent de clé au rapprochement. La mention « EI », l'échéance, le taux des pénalités de retard et l'indemnité forfaitaire de 40 € figurent parmi les mentions obligatoires d'une facture entre professionnels, d'après la [fiche F31808 de service-public](https://entreprendre.service-public.gouv.fr/vosdroits/F31808).
+Le calcul part de 12 000 € d'honoraires TTC encaissés, soit 10 000 € HT, dont l'agent touche 60 %. La référence de la vente et le numéro de mandat, celui de son inscription au [registre des mandats de l'agence](/articles/registre-des-mandats-immobilier/), servent de clé au rapprochement. La mention « EI », l'échéance, le taux des pénalités de retard et l'indemnité forfaitaire de 40 € figurent parmi les mentions obligatoires d'une facture entre professionnels, d'après la [fiche F31808 de service-public](https://entreprendre.service-public.gouv.fr/vosdroits/F31808).
 
 L'article 293 B cité sur la facture est la référence actuelle. D'après le BOFiP ([BOI-RES-TVA-000253](https://bofip.impots.gouv.fr/bofip/14901-PGP.html/identifiant=BOI-RES-TVA-000253-20261007)), les dispositions législatives sur la TVA passent du CGI au code des impositions sur les biens et services au 1er janvier 2027. Cette référence peut donc changer, et votre comptable vous dira laquelle porter.
 
