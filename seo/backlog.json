@@ -444,9 +444,10 @@
       "gsc": null,
       "serp": "Blogs d'éditeurs (Protexa, quatre pages ; ImmoSign), WebLex, Flash-Immo, un glossaire (Malocateam) et une boutique de registres papier. Les règles (décret n° 72-678, articles 65 et 72 ; inscription chronologique ; numéro reporté sur l'exemplaire du mandant ; conservation dix ans) n'y sont rapportées que par des sources secondaires, et le texte qui autorise le registre électronique n'est cité nulle part. Aucun résultat ne relie le registre au suivi des mandats et des agents dans l'outil de l'agence."
     },
-    "status": "validated",
+    "status": "published",
     "reason": "Obligation propre aux agences (loi Hoguet), tenue au quotidien par le responsable d'équipe, et première brique du suivi des mandats que le système centralise. Intérêt 2 seulement, parce que plusieurs éditeurs vendent déjà un registre dématérialisé (ImmoSign, Protexa). Les textes sont à lire sur Légifrance avant rédaction. Les suggestions sur les mandats de protection future et le Québec sont hors sujet.",
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-04",
+    "slug": "registre-des-mandats-immobilier"
   },
   {
     "id": "immobilier-carte-g-conciergerie",
