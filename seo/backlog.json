@@ -482,9 +482,9 @@
       "gsc": null,
       "serp": "Pages dédiées de PriceLabs, Orus, Lodgify (deux pages), HostLegal, Wonderguest, Le Triplex et de conciergeries locales : critères (maniement de fonds, fixation des prix, gestion des réservations), sanctions, rapport FNAIM d'avril 2026 cité par plusieurs. Les sources se contredisent sur le statut de co-hôte. Aucune ne dit ce que chaque montage (carte G, carte G sans maniement de fonds, versements directs au propriétaire) change dans les flux d'argent, la facture de commission et le compte rendu au propriétaire."
     },
-    "status": "validated",
+    "status": "published",
     "reason": "Question de tout gérant de conciergerie, qui décide de son circuit de facturation. L'article ne tranche pas : il expose la règle et les montages, cite la loi Hoguet et renvoie à un avocat. Pour la facturation elle-même, il renvoie à automatiser-sa-conciergerie, sans la refaire. Le rapport FNAIM est à lire à la source avant d'être cité.",
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-07"
   },
   {
     "id": "immobilier-taxe-de-sejour-conciergerie",

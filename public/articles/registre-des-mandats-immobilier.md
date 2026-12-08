@@ -35,6 +35,8 @@ La carte « transaction » relève de l'article 72 : « Tous les mandats sont me
 
 L'article 1 de l'arrêté ne vise que les titulaires de la carte « Gestion immobilière » (article 65). Un syndic vérifie le modèle à retenir avec sa chambre professionnelle.
 
+Pour une conciergerie de location courte durée, savoir si son activité demande une carte, et laquelle, est une question à part, traitée dans notre article sur [la carte professionnelle d'une conciergerie](/articles/carte-g-conciergerie/).
+
 Avec les deux cartes, l'agence tient deux registres, mais un seul pour la transaction. Dans un [arrêt publié du 10 décembre 2014 (n° 13-24.352)](https://www.legifrance.gouv.fr/juri/id/JURITEXT000029899112), la Cour de cassation juge que « tous les mandats visés par ce texte sont mentionnés sur un registre unique ». L'agence tenait un registre pour la vente, un autre pour la recherche, et la Cour a approuvé la nullité du mandat de recherche. Un cahier tenu à part par un négociateur exposerait, selon la même logique, au même risque.
 
 Côté gestion, autre situation type, l'assemblée générale d'une copropriété désigne le cabinet comme syndic, et cette décision s'inscrit à sa date au registre de gestion (article 65).
