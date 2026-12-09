@@ -30,7 +30,9 @@ On ne revend aucun logiciel. Si on vous conseille d'en changer, on n'y gagne rie
 - **Mise en œuvre** : à partir de 5 500 € ;
 - **Gardien du système** : 400 à 1 500 € par mois, sans engagement.
 
-Pour une entreprise d'une dizaine de personnes, comptez environ 17 500 € sur deux ans, suivi compris. Pour voir clair avant de vous engager, commencez par le pré-audit : si une mission ne vaut pas le coup pour vous, on vous le dit. Si vous voulez seulement un avis écrit et chiffré sur vos outils, l'Audit Stack coûte 990 €.`,
+Pour une entreprise d'une dizaine de personnes, le calcul complet donne environ 12 800 € la première année : 8 000 € de diagnostic et de mise en œuvre, puis le Gardien à 400 € par mois. Ensuite, 4 800 € par an si vous gardez le Gardien, soit environ 17 500 € sur deux ans. Les abonnements de vos outils (Make, Airtable…) sont à votre nom : vous les payez directement à l'éditeur, sans marge de notre part.
+
+Avant la mise en œuvre, le diagnostic chiffre ce que le système doit vous faire gagner : vous comparez, puis vous décidez. Pour voir clair avant même le diagnostic, commencez par le pré-audit : si une mission ne vaut pas le coup pour vous, on vous le dit. Si vous voulez seulement un avis écrit et chiffré sur vos outils, l'Audit Stack coûte 990 €.`,
   },
   {
     question: 'Combien de temps avant de voir des résultats ?',
