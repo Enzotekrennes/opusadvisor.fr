@@ -151,8 +151,8 @@ export default function ConsultantRennesPage() {
                     Trois places pour le BTP en Bretagne et Pays-de-la-Loire
                   </h2>
                   <p className={inner.announceText}>
-                    Pour le bâtiment, on met en place le système complet chez trois entreprises du second œuvre de la région, à 40 %
-                    de moins que le tarif habituel. En échange, on publie le cas au bout de six mois, chiffres à l'appui. On vient sur
+                    Pour le bâtiment, on ouvre trois places pour mettre en place le système complet chez des entreprises du second
+                    œuvre de la région, à 40 % de moins que le tarif habituel. En échange, on publie le cas au bout de six mois, chiffres à l'appui. On vient sur
                     site au moins deux fois pendant la mission.
                   </p>
                   <Link href="/cas-clients#programme-pilote" className={`${sections.more} mt-4`}>
