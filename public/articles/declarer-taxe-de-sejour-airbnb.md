@@ -1,6 +1,6 @@
 ---
 title: "Taxe de séjour Airbnb et Booking : qui déclare en conciergerie"
-metaDescription: "Comment déclarer la taxe de séjour Airbnb, Booking ou en direct : qui collecte, qui déclare, quand, et comment le préparer commune par commune en conciergerie."
+metaDescription: "Comment déclarer la taxe de séjour Airbnb, Booking ou en direct : qui collecte, qui déclare, quand, et comment le préparer par collectivité en conciergerie."
 date: "2026-12-11"
 keywords: ["comment déclarer la taxe de séjour airbnb", "qui reverse la taxe de séjour booking", "qui doit payer la taxe de séjour airbnb", "date limite déclaration taxe de séjour", "taxe de séjour conciergerie"]
 essentiel:
