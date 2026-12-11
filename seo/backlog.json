@@ -519,9 +519,9 @@
       "gsc": null,
       "serp": "Portails de télédéclaration des collectivités (taxesejour.fr), sites LMNP (lmnp.ai) et blogs de conciergeries (Welkomz, Welkeys, Sunea, Occitania). Welkomz traite déjà le rapprochement par commune, canal et statut de collecte ; les autres pages parlent au propriétaire d'un seul logement. Les sources consultées sont secondaires : le CGCT (article L. 2333-34, cité par ces pages) reste à vérifier et à citer. La graine « taxe de séjour conciergerie » ne renvoie aucune suggestion : la demande passe par les requêtes Airbnb et Booking."
     },
-    "status": "validated",
+    "status": "published",
     "reason": "La taxe de séjour fait partie des tâches du profil : une conciergerie présente sur plusieurs communes déclare collectivité par collectivité et selon le canal de réservation, ce que la fiche logement et les réservations suffisent à préparer. Intérêt 2 parce qu'une partie des lecteurs sont des propriétaires d'un seul logement. automatiser-sa-conciergerie ne mentionne que les tarifs par commune : pas de doublon.",
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": "immobilier-tracfin-agence",

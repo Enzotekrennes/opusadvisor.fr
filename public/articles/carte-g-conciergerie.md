@@ -83,7 +83,7 @@ Un voyageur qui réserve sur le site de la conciergerie veut lui virer son acomp
 | Ce qu'elle remet au propriétaire | La reddition de comptes prévue au mandat |
 | Garantie financière | Obligatoire, même sans loyers encaissés |
 
-En février, un propriétaire demande le détail de ses loyers de l'été. Tout part du mandat écrit, qui fixe « l'étendue de ses pouvoirs » pour recevoir loyers et charges ([article 64 du décret](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000033261930)). Il précise les conditions de la reddition de comptes, « qui doit intervenir au moins tous les ans » ([article 66](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006920520)).
+En février, un propriétaire demande le détail de ses loyers de l'été. Tout part du mandat écrit, qui fixe « l'étendue de ses pouvoirs » pour recevoir loyers et charges ([article 64 du décret](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000033261930)). Il précise les conditions de la reddition de comptes, « qui doit intervenir au moins tous les ans » ([article 66](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006920520)). Quand les loyers arrivent sur son compte, la conciergerie entre aussi, à notre lecture, parmi les « autres intermédiaires » qui perçoivent la taxe de séjour selon l'[article L. 2333-33 du CGCT](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036364942), un point détaillé dans [notre article sur la déclaration de la taxe de séjour en conciergerie](/articles/declarer-taxe-de-sejour-airbnb/).
 
 ### Le co-hôte et le versement partagé
 
