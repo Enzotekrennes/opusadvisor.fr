@@ -1,5 +1,22 @@
 [
     {
+        "id": 34,
+        "slug": "declarer-taxe-de-sejour-airbnb",
+        "title": "Taxe de séjour Airbnb et Booking : qui déclare en conciergerie",
+        "description": "Comment déclarer la taxe de séjour Airbnb, Booking ou en direct : qui collecte, qui déclare, quand, et comment le préparer commune par commune en conciergerie.",
+        "imageSrc": "/images/Logo_1200x630.png",
+        "icon": "file-text",
+        "publishedAt": "2026-12-11",
+        "category": "Réglementation",
+        "seoTitle": "Taxe de séjour Airbnb et Booking : qui collecte, qui déclare",
+        "related": [
+            "carte-g-conciergerie",
+            "automatiser-sa-conciergerie",
+            "facturation-electronique-agence-immobiliere"
+        ],
+        "tools": []
+    },
+    {
         "id": 33,
         "slug": "carte-g-conciergerie",
         "title": "Carte G conciergerie : quand elle s'impose et ce qu'elle change",
@@ -102,7 +119,7 @@
         "related": [
             "carte-g-conciergerie",
             "facturation-electronique-agence-immobiliere",
-            "diagnostic-operationnel-pme"
+            "declarer-taxe-de-sejour-airbnb"
         ],
         "tools": []
     },

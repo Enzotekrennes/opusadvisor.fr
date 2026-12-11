@@ -67,7 +67,7 @@ Le numéro d'enregistrement y a sa place, puisqu'il [devra figurer sur l'annonce
 
 La même page de la DGE cite les conciergeries de meublés de tourisme parmi les intermédiaires de meublés. Elle précise que l'inscription à l'API meublés, en version bêta, est obligatoire pour un intermédiaire qui gère au moins un meublé dans une commune déjà inscrite, et elle rattache au numéro d'enregistrement le nombre de jours de location, l'adresse et les URL des annonces. Le détail de ce que cela vous impose se vérifie avec un avocat, et un numéro faux dans la fiche se propage partout.
 
-Les tarifs de taxe de séjour changent chaque année. Une mise à jour par commune, à un seul endroit, suffit.
+Les [tarifs de taxe de séjour](/articles/declarer-taxe-de-sejour-airbnb/) changent chaque année. Une mise à jour par commune, à un seul endroit, suffit.
 
 ## Les factures des prestataires, rattachées au bon logement
 
