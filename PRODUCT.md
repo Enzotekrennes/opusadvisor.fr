@@ -49,7 +49,7 @@ A founder and former developer who both builds the system and stays to maintain 
 
 ## Evidence on Hand
 
-- Three real missions, unnamed (`lib/cases.ts`): a training-organisation network CRM (Next.js, Airtable; 10 modules, 3 240 tests, in production); a concierge company whose whole management system was taken over and has been maintained since September 2025; a real estate agents' follow-up tool built in subcontracting.
+- Three real missions (`lib/cases.ts`): Calipso Formation, named since 2026-12-14 as a partner, and its management app Calipso Hub (Next.js, Airtable; 11 modules, 6 370 tests, in production); an unnamed concierge company whose whole management system was taken over and has been maintained since September 2025; a real estate agents' follow-up tool built in subcontracting.
 - Animated, simplified visuals of those cases (`components/motion/CaseVisual`) and a hero demo of automated flows per sector (`components/motion/AutomationDemo`), labelled as examples.
 - Founder portrait: `public/images/enzo.jpg`. Team page presents Enzo Monnier (founder, former developer) and Gwendoline (associée, in support); Opus is Enzo's company.
 - No published BTP client case: a 3-place BTP pilot programme is published instead (/cas-clients/#programme-pilote). No testimonials, no result figures (hours or euros) for clients. Do not fabricate any of these.

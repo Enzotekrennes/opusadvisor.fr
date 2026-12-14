@@ -31,7 +31,7 @@ export const cases: ClientCase[] = [
     done:
       "On a construit Calipso Hub, leur application de gestion (Next.js, Airtable). Chaque dossier y est suivi, de l'opportunité au certificat de réalisation. Les documents exigés par Qualiopi et les financeurs se génèrent automatiquement, les dossiers partent aux financeurs, et formateurs comme stagiaires ont leur propre espace.",
     result:
-      "Calipso Hub est en production, avec 10 modules et 3 240 tests : l'équipe ne monte plus les dossiers à la main. L'outil continue d'évoluer chaque semaine à partir de ses retours.",
+      "Calipso Hub est en production, avec 11 modules et 6 370 tests : l'équipe ne monte plus les dossiers à la main. L'outil continue d'évoluer chaque semaine à partir de ses retours.",
     level: 'une application centrale',
     summary: "Calipso Hub suit chaque dossier, de l'opportunité au certificat de réalisation.",
     visual: {
