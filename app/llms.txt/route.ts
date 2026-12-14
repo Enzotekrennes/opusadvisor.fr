@@ -56,6 +56,7 @@ export function GET() {
 ## Offres (TVA non applicable, art. 293 B du CGI)
 - [Pré-audit gratuit](${SITE_URL}/contact/): 30 minutes en visio pour repérer 3 points de friction dans les outils de l'entreprise. Gratuit et sans engagement.
 - [Audit Stack](${SITE_URL}/services/#audit-stack): 990 €, 10 jours ouvrés. Cartographie des outils, recommandation pour chacun (l'ajouter, le remplacer ou le relier aux autres) et type de système à prévoir.
+- [Financement de l'audit](${SITE_URL}/services/#financement): avec Calipso Formation (organisme de formation certifié Qualiopi près de Rennes, client puis partenaire d'Opus Advisor), l'Audit Stack se déroule sous forme de formation. Selon le statut du dirigeant, l'AGEFICE, le FAFCEA ou l'OPCO (pour les salariés) peut en prendre tout ou partie en charge ; la demande se fait avant le début de la formation.
 - [Diagnostic opérationnel](${SITE_URL}/services/#diagnostic): 2 500 €, 2 à 3 semaines. Plan chiffré, avec le gain attendu.
 - [Mise en œuvre](${SITE_URL}/services/#implementation): à partir de 5 500 €, 4 à 10 semaines. Construction du système défini au diagnostic, tests sur les vrais dossiers, formation de l'équipe, documentation.
 - [Gardien du système](${SITE_URL}/services/#suivi): 400 à 1 500 € par mois, sans engagement (formule Premium : 12 mois). Surveillance, point mensuel et évolutions du système.
@@ -65,7 +66,7 @@ export function GET() {
 - [Immobilier et conciergerie](${SITE_URL}/secteurs/immobilier/): facturation des propriétaires, plannings de ménage, factures prestataires, suivi des mandats et des agents.
 - [BTP second œuvre](${SITE_URL}/secteurs/btp/): devis, relances d'impayés, suivi de chantier, facturation électronique.
 
-## Cas clients (missions réelles, sans nom de client)
+## Cas clients (missions réelles ; seule Calipso Formation, partenaire, est nommée)
 ${caseLines}
 - Bâtiment : une application de gestion des chantiers (planning des chantiers et devis) construite en sous-traitance pour une agence, chez une entreprise de traitement du bois. Pas encore de mission en direct dans le second œuvre.
 - Programme Opus Pilotes : 3 places pour le BTP second œuvre en Bretagne et Pays-de-la-Loire.
