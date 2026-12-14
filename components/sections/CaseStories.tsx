@@ -12,7 +12,7 @@ import styles from './inner.module.css';
 const capitalise = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
 
 /**
- * Real missions told in full, one window each: the client (unnamed), the title and the level of the
+ * Real missions told in full, one window each: the client (named only when they agreed), the title and the level of the
  * answer, then before, what was done and today; below, the mission's animated visual and its caption.
  * Each story carries the case's slug as id, so other pages can link to it.
  */

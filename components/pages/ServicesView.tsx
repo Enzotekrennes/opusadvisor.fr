@@ -57,7 +57,7 @@ const services: ServiceData[] = [
       'Le coût estimé de chaque chantier à mener',
     ],
     price: '990 €',
-    priceNote: 'TVA non applicable · art. 293 B CGI',
+    priceNote: 'TVA non applicable · art. 293 B CGI · peut être financé, voir plus bas',
     duration: '10 jours ouvrés',
     cta: 'Demander un Audit Stack',
   },
@@ -206,8 +206,55 @@ const OfferBody: React.FC<{ s: ServiceData }> = ({ s }) => (
   </div>
 );
 
+/** Who can fund the Audit Stack once it runs as a training through Calipso Formation, by the reader's status. */
+const FUNDERS = [
+  "L'AGEFICE, si vous dirigez une entreprise du commerce, de l'industrie ou des services",
+  "Le FAFCEA, si vous êtes artisan, comme beaucoup d'entreprises du second œuvre",
+  'Votre OPCO, pour la formation de vos salariés',
+  'La demande se fait avant le début : au pré-audit, on regarde avec vous à quel fonds vous avez droit',
+];
+
 /**
- * Services page: the four steps with their prices and the Audit Stack apart, how they compare with the other options, a short
+ * The funding window under the Audit Stack: the partnership with Calipso Formation (a Qualiopi-certified
+ * training organisation, first a client) lets the audit run as a training paid for by the reader's fund.
+ */
+const FundingBody: React.FC = () => (
+  <div className={inner.offerBody}>
+    <div>
+      <span className={sections.pill}>Avec Calipso Formation</span>
+      <h3 className={inner.offerTitle}>L'audit, financé par votre fonds de formation</h3>
+      <p className={inner.offerHook}>Selon votre statut, une partie ou la totalité de l'Audit Stack peut être prise en charge.</p>
+    </div>
+    <div>
+      <p className={inner.offerText}>
+        <a href="https://calipsoformation.fr/" target="_blank" rel="noopener noreferrer" className={sections.textLink}>
+          Calipso Formation
+        </a>
+        , organisme de formation certifié Qualiopi près de Rennes, est d'abord un client : on a construit Calipso Hub,
+        l'application qui gère ses formations. C'est aujourd'hui aussi notre partenaire. Avec elle, l'Audit Stack se
+        déroule sous forme de formation, que votre fonds de formation peut financer.
+      </p>
+      <p className={inner.offerListTitle}>Qui peut le financer</p>
+      <ul className={inner.ticks}>
+        {FUNDERS.map((line) => (
+          <li key={line}>
+            <Check size={16} strokeWidth={2.6} aria-hidden="true" />
+            <span>{line}</span>
+          </li>
+        ))}
+      </ul>
+      <p className={inner.offerCta}>
+        <Link href="/cas-clients#organisme-de-formation" className={sections.more}>
+          Voir ce qu'on a construit pour Calipso Formation
+          <ArrowRight size={18} strokeWidth={2} aria-hidden="true" />
+        </Link>
+      </p>
+    </div>
+  </div>
+);
+
+/**
+ * Services page: the four steps with their prices, the Audit Stack apart with its funding, how they compare with the other options, a short
  * summary, two links to go further, and the close. An anchor in the address (#diagnostic…) scrolls to
  * its offer once the page is loaded.
  */
@@ -248,6 +295,11 @@ export const ServicesView: React.FC = () => {
         <div id={ALTERNATIVE.id} className={`${inner.offer} mt-7`} data-reveal>
           <Window title="En alternative">
             <OfferBody s={ALTERNATIVE} />
+          </Window>
+        </div>
+        <div id="financement" className={`${inner.offer} mt-7`} data-reveal>
+          <Window title="Financement">
+            <FundingBody />
           </Window>
         </div>
       </Section>

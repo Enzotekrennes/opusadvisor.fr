@@ -88,7 +88,7 @@ export default function FormationPage() {
           },
           {
             title: 'Si vous n’en avez pas',
-            desc: "On vous aide à en choisir un, ou on construit l'application centrale avec vous, comme pour le réseau d'organismes de formation présenté plus bas. On ne touche aucune commission sur les logiciels.",
+            desc: "On vous aide à en choisir un, ou on construit l'application centrale avec vous, comme Calipso Hub pour Calipso Formation, présenté plus bas. On ne touche aucune commission sur les logiciels.",
           },
         ],
       }}

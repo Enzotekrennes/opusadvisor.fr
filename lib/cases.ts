@@ -1,4 +1,5 @@
-// Missions réelles, présentées sans nom de client. Pas de chiffre de résultat (heures gagnées, euros) tant qu'on n'a pas l'accord et les mesures ;
+// Missions réelles. Calipso Formation est nommée (partenaire, accord d'Enzo du 2026-12-14) ; les autres clients restent sans nom.
+// Pas de chiffre de résultat (heures gagnées, euros) tant qu'on n'a pas l'accord et les mesures ;
 // les chiffres techniques déjà publiés par Enzo (modules, tests) sont acceptés.
 // Source unique pour l'accueil, la page Cas clients et les pages Secteurs.
 export type SectorSlug = 'formation' | 'immobilier' | 'btp';
@@ -23,16 +24,16 @@ export const cases: ClientCase[] = [
   {
     slug: 'organisme-de-formation',
     sector: 'formation',
-    client: "Réseau d'organismes de formation",
+    client: 'Calipso Formation · organisme de formation près de Rennes',
     title: 'Les dossiers de financement se préparent et partent tout seuls',
     before:
-      "Chaque dossier se montait à la main : les documents à générer pour chaque stagiaire, puis l'envoi aux financeurs, un par un. Ça prenait beaucoup de temps à l'équipe.",
+      "Calipso Formation travaille avec plus de 70 formateurs. Chaque dossier se montait à la main : les documents à générer pour chaque stagiaire, puis l'envoi aux financeurs, un par un. Ça prenait beaucoup de temps à l'équipe.",
     done:
-      "On a construit un CRM sur mesure (Next.js, Airtable) qui suit chaque dossier, de l'opportunité au certificat de réalisation. Les documents réglementaires se génèrent automatiquement, et les dossiers partent aux financeurs.",
+      "On a construit Calipso Hub, leur application de gestion (Next.js, Airtable). Chaque dossier y est suivi, de l'opportunité au certificat de réalisation. Les documents exigés par Qualiopi et les financeurs se génèrent automatiquement, les dossiers partent aux financeurs, et formateurs comme stagiaires ont leur propre espace.",
     result:
-      "Le système est en production, avec 10 modules et 3 240 tests : l'équipe ne monte plus les dossiers à la main.",
+      "Calipso Hub est en production, avec 10 modules et 3 240 tests : l'équipe ne monte plus les dossiers à la main. L'outil continue d'évoluer chaque semaine à partir de ses retours.",
     level: 'une application centrale',
-    summary: "Un CRM sur mesure suit chaque dossier, de l'opportunité au certificat de réalisation.",
+    summary: "Calipso Hub suit chaque dossier, de l'opportunité au certificat de réalisation.",
     visual: {
       caption: 'Le scénario, en représentation simplifiée.',
     },

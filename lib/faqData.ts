@@ -32,7 +32,9 @@ On ne revend aucun logiciel. Si on vous conseille d'en changer, on n'y gagne rie
 
 Pour une entreprise d'une dizaine de personnes, le calcul complet donne environ 12 800 € la première année : 8 000 € de diagnostic et de mise en œuvre, puis le Gardien à 400 € par mois. Ensuite, 4 800 € par an si vous gardez le Gardien, soit environ 17 600 € sur deux ans. Les abonnements de vos outils (Make, Airtable…) sont à votre nom : vous les payez directement à l'éditeur, sans marge de notre part.
 
-Avant la mise en œuvre, le diagnostic chiffre ce que le système doit vous faire gagner : vous comparez, puis vous décidez. Pour voir clair avant même le diagnostic, commencez par le pré-audit : si une mission ne vaut pas le coup pour vous, on vous le dit. Si vous voulez seulement un avis écrit et chiffré sur vos outils, l'Audit Stack coûte 990 €.`,
+Avant la mise en œuvre, le diagnostic chiffre ce que le système doit vous faire gagner : vous comparez, puis vous décidez. Pour voir clair avant même le diagnostic, commencez par le pré-audit : si une mission ne vaut pas le coup pour vous, on vous le dit. Si vous voulez seulement un avis écrit et chiffré sur vos outils, l'Audit Stack coûte 990 €.
+
+L'Audit Stack peut aussi être financé. Avec notre partenaire Calipso Formation, organisme certifié Qualiopi, il se déroule sous forme de formation : selon votre statut, l'AGEFICE, le FAFCEA ou votre OPCO peut en prendre tout ou partie en charge. [Voir comment](/services/#financement).`,
   },
   {
     question: 'Combien de temps avant de voir des résultats ?',
@@ -117,7 +119,7 @@ On ne revend aucun logiciel. Si on vous conseille d'en changer, on n'y gagne rie
 - **15 à 25 personnes** : Diagnostic 2 500 € + Mise en œuvre 9 000 € + Gardien 600 €/mois. Sur deux ans, environ 26 000 €.
 - **PME de 30 à 60+ personnes, plusieurs agences** : Diagnostic Premium 4 500 € + Mise en œuvre 25 000 € + Gardien Premium 1 500 €/mois, avec engagement de 12 mois. Sur deux ans, environ 65 000 €.
 
-Pour voir clair avant de vous engager, commencez par le pré-audit, gratuit. Si vous voulez seulement un avis écrit et chiffré sur vos outils, l'Audit Stack coûte 990 €.`,
+Pour voir clair avant de vous engager, commencez par le pré-audit, gratuit. Si vous voulez seulement un avis écrit et chiffré sur vos outils, l'Audit Stack coûte 990 €. Si vous êtes artisan, il peut être financé par le FAFCEA, avec notre partenaire Calipso Formation, organisme certifié Qualiopi : [voir comment](/services/#financement).`,
   },
   {
     question: 'Combien de temps avant de voir des résultats ?',
