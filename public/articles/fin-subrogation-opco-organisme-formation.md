@@ -56,7 +56,7 @@ Ce tableau reprend ce que nous avons lu sur les pages publiées par les OPCO. Il
 | [Uniformation](https://www.uniformation.fr/entreprise/actualites/facturation-electronique-modalites-de-mise-en-oeuvre-avec-uniformation-compter-du-1r-septembre-2026) | **Subrogation :** hors nouveau régime selon le communiqué commun du 22 décembre 2025, sans détail sur la subrogation. **Date :** non publié. **À savoir :** sa page du 27 août 2026 sur la facture électronique n'annonce aucun changement pour les formations prises en charge. |
 | [OPCO Santé](https://www.akto.fr/content/uploads/2025/12/CPcommunOpcos_TVA.pdf) | **Subrogation :** hors nouveau régime selon le même communiqué, sans détail sur la subrogation. **Date :** non publié. **À savoir :** aucune page propre trouvée, seul ce communiqué en parle. Demandez à l'OPCO. |
 
-Trois échéances peuvent déjà modifier ce tableau. Akto annonce la version définitive de sa demande de remboursement pour fin novembre 2026. Le transitoire de Constructys, sous réserve de prolongation, et les conventions Magestic d'Ocapiat s'arrêtent le 31 décembre 2026. Début 2027 arrivent les nouvelles modalités de Constructys et le service de gestion avancée d'Atlas, avec une subrogation élargie, à une date encore inconnue.
+Côté Akto, les entreprises saisissent depuis le 20 novembre 2026 une demande de remboursement simplifiée dans Mon Espace. Deux échéances peuvent encore modifier ce tableau. Le transitoire de Constructys, sous réserve de prolongation, et les conventions Magestic d'Ocapiat s'arrêtent le 31 décembre 2026. Début 2027 arrivent les nouvelles modalités de Constructys et le service de gestion avancée d'Atlas, avec une subrogation élargie, à une date encore inconnue.
 
 ## Comment facturer un OPCO quand la subrogation reste
 
