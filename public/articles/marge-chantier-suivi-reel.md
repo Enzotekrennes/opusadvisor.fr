@@ -69,7 +69,7 @@ Sur ce point, la règle dépend du marché. Pour la construction d'un bâtiment 
 
 À la fin du chantier, il est trop tard pour récupérer quoi que ce soit. Le bilan sert à corriger les prochains devis, pas celui-là.
 
-Le point utile se fait pendant le chantier, à chaque situation de travaux ou au moins une fois par mois sur les chantiers longs. On met en face l'avancement facturé et le déboursé déjà engagé. Si 50 % du chantier est facturé et que 70 % des heures prévues sont déjà consommées, l'écart est visible à mi-parcours, au moment où un avenant peut encore se discuter avec le client. Estimez aussi le reste à dépenser : déboursé engagé plus reste à dépenser, comparé au prix, donne la marge probable en fin de chantier.
+Le point utile se fait pendant le chantier, à [chaque situation de travaux](/outils/calcul-situation-de-travaux/) ou au moins une fois par mois sur les chantiers longs. On met en face l'avancement facturé et le déboursé déjà engagé. Si 50 % du chantier est facturé et que 70 % des heures prévues sont déjà consommées, l'écart est visible à mi-parcours, au moment où un avenant peut encore se discuter avec le client. Estimez aussi le reste à dépenser : déboursé engagé plus reste à dépenser, comparé au prix, donne la marge probable en fin de chantier.
 
 À la clôture, on fait le bilan complet, poste par poste, et on note la cause de chaque écart. C'est cette liste, chantier après chantier, qui devient intéressante. Si les salles de bains finissent toutes 20 % au-dessus des heures vendues, le problème vient du chiffrage, pas de l'équipe, et c'est le prix de la prochaine qu'il faut revoir.
 

@@ -67,7 +67,7 @@ Avant même de prendre rendez-vous, vous pouvez faire 3 choses chez vous cette s
 
 **Posez ces 3 questions à votre équipe terrain, en tête-à-tête de 10 minutes.** "Quelle info te manque le plus souvent quand tu démarres un chantier ?" "Qu'est-ce que tu fais à la main qui pourrait être automatique ?" "Qu'est-ce qui te fait perdre 30 minutes par jour pour rien ?" Notez les réponses. Vous tenez là 80 % du diagnostic terrain.
 
-**Exportez ces 5 éléments de votre logiciel BTP.** La liste des chantiers ouverts depuis 12 mois avec marges. Le ratio devis émis sur devis signés. Les délais moyens d'encaissement par client. L'état des [retenues de garantie en cours](/articles/suivi-retenue-de-garantie/). Le rapport [situations facturées vs avancement réel](/outils/calcul-situation-de-travaux/). Si certains de ces exports n'existent pas dans votre formule, c'est déjà une information.
+**Exportez ces 5 éléments de votre logiciel BTP.** La liste des [chantiers ouverts depuis 12 mois avec marges](/articles/marge-chantier-suivi-reel/). Le ratio devis émis sur devis signés. Les [délais moyens d'encaissement par client](/articles/relances-automatiques-impayes-btp/). L'état des [retenues de garantie en cours](/articles/suivi-retenue-de-garantie/). Le rapport [situations facturées vs avancement réel](/outils/calcul-situation-de-travaux/). Si certains de ces exports n'existent pas dans votre formule, c'est déjà une information.
 
 **Suivez un chantier de bout en bout pendant 1 semaine.** Notez chaque fois qu'une info repasse au bureau, chaque fois qu'une même donnée est saisie dans 2 outils différents, chaque fois que quelqu'un cherche un document plus de 30 secondes. À la fin de la semaine, vous avez votre vraie liste de frictions.
 

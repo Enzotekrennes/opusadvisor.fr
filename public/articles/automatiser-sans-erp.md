@@ -70,7 +70,7 @@ Pour une boîte de 15 personnes avec 4 à 5 utilisateurs simultanés, comptez 10
 Électricien, plombier, chauffagiste, menuisier ou peintre : avant de choisir un logiciel, ou de décider d'en changer, vérifiez qu'il couvre ce que votre métier facture vraiment.
 
 - **Des devis bâtis sur votre bibliothèque d'ouvrages**, avec vos prix fournisseurs à jour et [un taux horaire qui couvre vos coûts](/outils/calcul-cout-horaire-main-doeuvre/).
-- **Les situations de travaux et la retenue de garantie**, calculées en cumulé, poste par poste.
+- **Les situations de travaux et [la retenue de garantie](/articles/suivi-retenue-de-garantie/)**, calculées en cumulé, poste par poste.
 - **Les trois taux de TVA du bâtiment** (5,5 %, 10 % et 20 %), et l'autoliquidation quand vous travaillez en sous-traitance.
 - **Les heures passées sur chaque chantier**, pour [comparer la marge prévue à la marge réelle](/articles/marge-chantier-suivi-reel/).
 - **Les contrats d'entretien et le SAV**, si vous êtes chauffagiste ou frigoriste.

@@ -54,7 +54,7 @@ Deux points sont à vérifier dans les pièces de votre marché. D'abord, la dur
 
 ## Pourquoi la retenue se perd entre deux chantiers
 
-La retenue est prélevée par petits morceaux, sur chaque situation, parfois sur dix factures. Elle ne devient réclamable qu'un an après la réception, quand vos équipes sont sur trois autres chantiers et que le dossier est rangé. Le consignataire, lui, n'a aucune raison de vous appeler.
+La retenue est [prélevée par petits morceaux, sur chaque situation](/outils/calcul-situation-de-travaux/), parfois sur dix factures. Elle ne devient réclamable qu'un an après la réception, quand vos équipes sont sur trois autres chantiers et que le dossier est rangé. Le consignataire, lui, n'a aucune raison de vous appeler.
 
 Côté facturation, rien ne vous alerte non plus. Si votre logiciel considère la facture comme payée au montant net, la retenue ne figure dans aucune liste d'impayés. Elle attend sur un compte que personne ne surveille.
 
