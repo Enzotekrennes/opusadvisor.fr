@@ -131,7 +131,7 @@ Les logiciels restent, mais vos données sont éparpillées et vous ne savez pas
 
 ### Système complet, de A à Z
 
-Vous travaillez avec des tableurs et des mails, ou avec trop d'outils qui ne se parlent pas. On commence par choisir les outils, puis on construit l'application et les automatisations, et on forme l'équipe. La réponse peut être un logiciel de gestion du marché.
+Vous travaillez avec des tableurs et des mails, ou avec trop d'outils qui ne se parlent pas. On commence par choisir les outils, puis [on construit l'application et les automatisations](/services/), et on forme l'équipe. La réponse peut être un logiciel de gestion du marché.
 
 ## Les chiffres à suivre sans recompter
 

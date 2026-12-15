@@ -60,7 +60,7 @@ Pour les petits déplacements des ouvriers du bâtiment, les conventions du 7 ma
 
 ## Pourquoi les heures doivent tomber sur le bon chantier
 
-Sans chantier, une heure pointée sert à la paie et s'arrête là. Rattachée au chantier et multipliée par le coût chargé du compagnon, elle devient le coût de main-d'œuvre réel, la donnée qui manque pour [comparer la marge prévue et la marge réelle d'un chantier](/articles/marge-chantier-suivi-reel/). Le coût chargé se calcule avec notre calculateur de coût horaire de main-d'œuvre, et la comparaison avec le [calculateur de marge chantier](/outils/calcul-marge-chantier/).
+Sans chantier, une heure pointée sert à la paie et s'arrête là. Rattachée au chantier et multipliée par le coût chargé du compagnon, elle devient le coût de main-d'œuvre réel, la donnée qui manque pour [comparer la marge prévue et la marge réelle d'un chantier](/articles/marge-chantier-suivi-reel/). Le coût chargé se calcule avec notre [calculateur de coût horaire de main-d'œuvre](/outils/calcul-cout-horaire-main-doeuvre/), et la comparaison avec le [calculateur de marge chantier](/outils/calcul-marge-chantier/).
 
 Exemple construit pour l'illustration. Deux électriciens se partagent entre trois chantiers. Le carnet affiche une semaine complète, et seul le pointage par chantier montre qu'une petite rénovation a pris deux jours de plus que le temps vendu.
 
