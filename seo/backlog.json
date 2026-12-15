@@ -559,9 +559,9 @@
       "gsc": null,
       "serp": "Organismes de formation loi Alur (Maformationimmo, Popacademy, Les formations de Louis), éditeurs (Kappn, kyc.immo, MyNotary), un cabinet d'avocat et la plaquette Tracfin de janvier 2026 sur economie.gouv.fr. Le décret n° 2026-310 du 24 avril 2026 (formation des personnes chargées des obligations, justificatifs conservés cinq ans après la fin des fonctions) est commenté partout, mais seulement par des sources secondaires dans les résultats : à vérifier sur Légifrance. Les pages vendent une formation ou un logiciel de vérification d'identité ; la tenue des preuves dossier par dossier, dans l'outil de suivi des mandats, n'y est qu'un conseil général."
     },
-    "status": "validated",
-    "reason": "Obligation datée de 2026 et contrôlée par la DGCCRF, qui retombe sur le responsable d'équipe : classification, pièces et dates pour chaque dossier, attestations de formation pour chaque agent. Ce sont le suivi des mandats et le pilotage des agents que le système centralise. L'article explique la règle sans donner d'avis juridique.",
-    "updatedAt": "2026-11-23"
+    "status": "rejected",
+    "reason": "Obligation datée de 2026 et contrôlée par la DGCCRF, qui retombe sur le responsable d'équipe : classification, pièces et dates pour chaque dossier, attestations de formation pour chaque agent. Ce sont le suivi des mandats et le pilotage des agents que le système centralise. L'article explique la règle sans donner d'avis juridique. | Rejeté le 2026-12-14 : trois FAIL au contrôle qualité (15/20, 18/20, 15/20). Les sources officielles (brochure Tracfin-DGCCRF 2026, lignes directrices 2018, décret n° 2026-310 sur Légifrance, EUR-Lex) renvoient 403 ou une page de vérification aux requêtes automatiques ; leur contenu n'a été lu que sur des copies tierces ou des sources secondaires, et le dernier contrôle a bloqué sur des citations des lignes directrices 2018 non vérifiables. Sujet repris possible si quelqu'un relit ces textes officiels dans un navigateur.",
+    "updatedAt": "2026-12-14"
   },
   {
     "id": "btp-relance-devis",
