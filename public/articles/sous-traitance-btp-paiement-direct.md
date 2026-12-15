@@ -7,6 +7,15 @@ essentiel:
   - "Si l'entreprise principale ne vous paie pas, la loi de 1975 vous permet de réclamer votre dû au maître d'ouvrage : action directe sur un marché privé, paiement direct sur un marché public. Il faut que le maître d'ouvrage vous ait accepté et ait agréé vos conditions de paiement."
   - "En sous-traitance dans le bâtiment, la facture se fait hors taxes avec la mention « Autoliquidation » : c'est l'entreprise principale qui déclare la TVA."
   - "Faire accepter votre entreprise et agréer vos conditions de paiement dès le démarrage, puis facturer avec les bonnes mentions, retire au donneur d'ordre la plupart des prétextes pour retarder le paiement."
+faq:
+  - q: "Un sous-traitant impayé peut-il se retourner contre le client final ?"
+    a: "Oui. Sur un marché privé, l'action directe (article 12 de la loi du 31 décembre 1975) permet de réclamer son dû au maître d'ouvrage un mois après une mise en demeure restée sans effet, dont il reçoit copie. Sur un marché public, le sous-traitant accepté est payé directement par l'acheteur."
+  - q: "Que peut réclamer le sous-traitant au maître d'ouvrage ?"
+    a: "Seulement ce que le maître d'ouvrage devait encore à l'entreprise principale le jour où il reçoit la copie de la mise en demeure (article 13 de la loi de 1975). S'il a déjà tout réglé, il ne reste rien à réclamer."
+  - q: "Faut-il mettre la TVA sur une facture de sous-traitance dans le bâtiment ?"
+    a: "Non. Les travaux de construction sous-traités relèvent de l'autoliquidation (article 283, 2 nonies du CGI) : le sous-traitant facture hors taxes avec la mention « Autoliquidation », et l'entreprise principale déclare la TVA."
+  - q: "Que se passe-t-il si le sous-traitant n'a pas été accepté par le maître d'ouvrage ?"
+    a: "Sans acceptation et agrément des conditions de paiement (article 3 de la loi), l'action directe peut être déclarée irrecevable. La Cour de cassation l'a confirmé le 10 novembre 2016, même quand le sous-traitant avait été accepté sans que ses conditions de paiement soient agréées."
 ctaMid:
   text: "Une situation à facturer en autoliquidation ? Le calculateur donne le montant HT, la retenue de garantie et le net à payer."
   label: "Calculer la situation"

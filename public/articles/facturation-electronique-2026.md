@@ -7,6 +7,15 @@ essentiel:
   - "Depuis le 1er septembre 2026, toutes les entreprises assujetties à la TVA doivent pouvoir recevoir des factures électroniques, via une plateforme agréée."
   - "Le 1er septembre 2027, les PME et les microentreprises devront aussi les émettre."
   - "Trois chantiers pour s'y préparer : choisir une plateforme agréée, compléter le fichier clients (SIREN, adresse de livraison), recenser vos flux de factures."
+faq:
+  - q: "Une TPE doit-elle recevoir les factures électroniques dès 2026 ?"
+    a: "Oui. Depuis le 1er septembre 2026, toutes les entreprises, quelle que soit leur taille, doivent pouvoir recevoir des factures électroniques dès lors que leur fournisseur doit les émettre sous ce format. Il faut pour cela avoir choisi une plateforme agréée."
+  - q: "Quand une PME doit-elle émettre ses factures au format électronique ?"
+    a: "À partir du 1er septembre 2027 pour les PME et les micro-entreprises, qui transmettront aussi leurs données de transaction et de paiement à l'administration. Les grandes entreprises et les ETI émettent depuis le 1er septembre 2026."
+  - q: "Quelles mentions ajouter sur les factures ?"
+    a: "Quatre mentions : le numéro SIREN du client professionnel, l'adresse de livraison des biens si elle diffère de celle du client, la nature des opérations (biens, services ou les deux) et, le cas échéant, l'option pour le paiement de la TVA d'après les débits."
+  - q: "Que risque une entreprise sans plateforme agréée ?"
+    a: "Après une mise en demeure restée sans effet pendant 3 mois, une amende de 500 €, puis 1 000 € tous les 3 mois tant que la situation dure (article 1737 du CGI). Pendant la phase de démarrage, la DGFiP dit viser l'inertie plutôt que les entreprises engagées dans une mise en conformité sérieuse."
 ctaMid:
   text: "Où en est votre entreprise ? Le diagnostic gratuit vous le dit en 2 minutes : réception, émission et dates qui vous concernent. Le verdict s'affiche sans laisser votre email."
   label: "Faire le diagnostic"

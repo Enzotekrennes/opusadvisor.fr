@@ -271,6 +271,7 @@
         "imageSrc": "/images/Logo_1200x630.png",
         "icon": "file-text",
         "publishedAt": "2026-11-05",
+        "updatedAt": "2026-12-15",
         "category": "Réglementation",
         "seoTitle": "Fin subrogation OPCO : qui facturer depuis octobre 2026",
         "related": [
@@ -328,7 +329,7 @@
         "imageSrc": "/images/Logo_1200x630.png",
         "icon": "file-text",
         "publishedAt": "2026-06-10",
-        "updatedAt": "2026-11-16",
+        "updatedAt": "2026-12-15",
         "category": "Réglementation",
         "seoTitle": "Sous-traitance BTP : paiement direct et autoliquidation",
         "related": [
@@ -385,11 +386,11 @@
         "id": 13,
         "slug": "maprimerenov-2026",
         "title": "MaPrimeRénov' 2026 : ce qui change pour les dossiers des artisans",
-        "description": "Suspendue en janvier, rouverte le 23 février, durcie sur le gaz le 1er septembre : MaPrimeRénov' a changé trois fois en 2026. Le coût, c'est le dossier.",
+        "description": "MaPrimeRénov' a changé quatre fois en 2026, jusqu'au passage des pompes à chaleur aux primes CEE en décembre. Pour l'artisan, le coût, c'est le dossier.",
         "imageSrc": "/images/Logo_1200x630.png",
         "icon": "alert-triangle",
         "publishedAt": "2026-05-22",
-        "updatedAt": "2026-11-11",
+        "updatedAt": "2026-12-15",
         "category": "Réglementation",
         "seoTitle": "MaPrimeRénov' 2026 : ce qui change pour les artisans",
         "related": [
@@ -406,7 +407,7 @@
         "imageSrc": "/images/Logo_1200x630.png",
         "icon": "file-text",
         "publishedAt": "2026-05-20",
-        "updatedAt": "2026-11-11",
+        "updatedAt": "2026-12-15",
         "category": "Réglementation",
         "seoTitle": "Facturation électronique 2026-2027 : le point pour les TPE",
         "related": [
