@@ -63,7 +63,7 @@ Vous n'avez pas besoin d'un juriste à demeure. Vous avez besoin que le circuit 
 - **L'acceptation et l'agrément de vos conditions de paiement**, demandés par écrit au maître d'ouvrage dès le démarrage. C'est ce qui ouvre l'action directe ou le paiement direct.
 - **Des devis et factures avec les bonnes mentions** : autoliquidation, références du marché. Calés dans vos modèles, pas réécrits à chaque fois.
 - **Un suivi des échéances** : qui doit payer quoi, à quelle date, et [la relance qui part toute seule au bon moment](/articles/relances-automatiques-impayes-btp/).
-- **Les pièces classées par chantier**, accessibles le jour où il faut activer un recours.
+- **Les pièces classées par chantier**, accessibles le jour où il faut activer un recours. Ajoutez-y la copie du [procès-verbal de réception](/articles/pv-reception-travaux/), à demander à l'entreprise principale dès que la réception est prononcée.
 
 Ce cadrage retire au donneur d'ordre ses prétextes pour retarder le paiement.
 
