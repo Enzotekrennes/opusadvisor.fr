@@ -732,9 +732,9 @@
       "gsc": null,
       "serp": "La CAPEB et une dizaine de pages de modèles (Philtr, VoxActe, ArchiVoice, Kiolo, Techtime, Declarpro, Youtrust, Travauxsanspiège). Les sources se contredisent sur l'obligation d'un écrit (la CAPEB d'un côté, la réception tacite admise par la Cour de cassation de l'autre). Aucune page consultée n'explique la réception entre l'entreprise principale et son sous-traitant, ni ce que la date déclenche côté entreprise : libération de la retenue, garanties, solde."
     },
-    "status": "validated",
+    "status": "published",
     "reason": "Forte demande et lecteur exact, mais la première page est très disputée. L'atout est le calculateur de retenue de garantie, qui donne la date de libération à partir de la réception, et l'article ferait l'amont de suivi-retenue-de-garantie. Intérêt 2 parce que beaucoup de particuliers cherchent un simple modèle.",
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-16"
   },
   {
     "id": "formation-bilan-pedagogique-financier",

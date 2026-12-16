@@ -1,5 +1,24 @@
 [
     {
+        "id": 35,
+        "slug": "pv-reception-travaux",
+        "title": "PV de réception de travaux : modèle, sous-traitant et dates clés",
+        "description": "PV de réception de travaux : modèle commenté pour l'entreprise, réserves, sous-traitant, et les dates que la réception fixe (retenue, garanties).",
+        "imageSrc": "/images/Logo_1200x630.png",
+        "icon": "file-text",
+        "publishedAt": "2026-12-16",
+        "category": "Réglementation",
+        "seoTitle": "PV de réception de travaux : modèle, réserves, sous-traitant",
+        "related": [
+            "suivi-retenue-de-garantie",
+            "sous-traitance-btp-paiement-direct",
+            "relances-automatiques-impayes-btp"
+        ],
+        "tools": [
+            "calcul-retenue-de-garantie"
+        ]
+    },
+    {
         "id": 34,
         "slug": "declarer-taxe-de-sejour-airbnb",
         "title": "Taxe de séjour Airbnb et Booking : qui déclare en conciergerie",
@@ -172,7 +191,7 @@
         "related": [
             "relances-automatiques-impayes-btp",
             "sous-traitance-btp-paiement-direct",
-            "marge-chantier-suivi-reel"
+            "pv-reception-travaux"
         ],
         "tools": [
             "calcul-retenue-de-garantie",

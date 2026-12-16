@@ -74,7 +74,9 @@ export default function RetentionPage() {
 
       <ToolH2>Quand la récupérer</ToolH2>
       <ToolP>
-        Un an après la réception des travaux, même sans accord écrit du client, sauf s'il a notifié une opposition motivée
+        Un an après la{' '}
+        <ToolLink href="/articles/pv-reception-travaux/">réception des travaux</ToolLink>, même sans accord écrit du client,
+        sauf s'il a notifié une opposition motivée
         par lettre recommandée. Notez la date dès la réception :{' '}
         <ToolLink href="/articles/suivi-retenue-de-garantie/">une retenue que personne ne réclame</ToolLink> finit souvent
         par être oubliée.
