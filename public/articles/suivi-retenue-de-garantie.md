@@ -38,7 +38,7 @@ Pour chiffrer la retenue d'une facture, sur le HT ou le TTC, utilisez le [calcul
 
 ## Marché privé : un an après la réception, réserves ou pas
 
-Tout part de la date de réception des travaux, celle du procès-verbal. Un an plus tard, l'article 2 de la loi s'applique : la caution est libérée ou les sommes consignées vous sont versées, même sans mainlevée du client, que la réception ait été faite avec ou sans réserve.
+Tout part de [la date de réception des travaux, celle du procès-verbal](/articles/pv-reception-travaux/). Un an plus tard, l'article 2 de la loi s'applique : la caution est libérée ou les sommes consignées vous sont versées, même sans mainlevée du client, que la réception ait été faite avec ou sans réserve.
 
 Pour bloquer la somme, le client doit faire une démarche précise avant la fin de cette année : notifier une opposition motivée par l'inexécution de vos obligations. Elle part en lettre recommandée, à la caution ou au consignataire. Une réserve inscrite au procès-verbal ne suffit donc pas, à elle seule, à garder votre argent. Et si l'opposition est abusive, la loi prévoit des dommages-intérêts.
 
