@@ -91,7 +91,7 @@ Les émargements se gardent au moins jusqu'au 4 mai 2032, la facture plus longte
 | Programme et supports remis au stagiaire | Les mêmes échéances que les émargements |
 | Contrats de sous-traitance | Gardés par le donneur d'ordre pour le CPF, mêmes échéances que les émargements |
 | Factures et pièces comptables | 10 ans (Code de commerce) ; 10 ans en fiscal si le délai expire après le 1er janvier 2027 |
-| Bilan pédagogique et financier | Aucune durée propre dans les textes lus ; gardez-le avec les pièces de l'exercice |
+| [Bilan pédagogique et financier](/articles/bilan-pedagogique-et-financier/) | Aucune durée propre dans les textes lus ; gardez-le avec les pièces de l'exercice |
 | Preuves Qualiopi | Aucune durée fixée ; toutes les actions depuis le précédent audit restent accessibles |
 
 Par prudence, si un contrôle ou un litige est en cours sur une session, gardez son dossier jusqu'à la fin de la procédure, quelle que soit la date calculée.
