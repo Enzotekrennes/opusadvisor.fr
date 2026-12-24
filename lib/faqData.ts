@@ -206,6 +206,52 @@ Les experts-comptables repèrent souvent des fuites chez leurs clients : situati
   },
 ];
 
+// FAQ de la page Secteurs > Formation.
+export const faqsFormation: Faq[] = [
+  {
+    question: 'Les dossiers de financement partent-ils vraiment tout seuls ?',
+    answer: `Leur préparation, oui : la convention, le programme et le certificat de réalisation se remplissent avec les informations déjà saisies.
+
+L'envoi dépend du financeur. S'il accepte les dossiers par mail, le système les envoie. Les dossiers OPCO se déposent sur l'extranet de chaque OPCO : votre équipe les y dépose, déjà complets.`,
+  },
+  {
+    question: 'Est-ce que ça aide pour Qualiopi et pour le BPF ?',
+    answer: `Oui, pour la préparation. Émargements, évaluations et certificats se rangent dans le dossier de la session au moment où ils sont produits. Les heures, les stagiaires et les produits se comptent au fil de l'année.
+
+La déclaration du BPF et les réponses à l'auditeur restent à votre charge. Pour les préparer : [les documents demandés à l'audit Qualiopi](/articles/documents-obligatoires-qualiopi/) et [le BPF, cadre par cadre](/articles/bilan-pedagogique-et-financier/).`,
+  },
+  {
+    question: 'Qui garde les données de nos stagiaires ?',
+    answer: `Vous. Les outils qu'on installe (Airtable, Make…) sont ouverts au nom de votre organisme, et les données y restent.
+
+Si on arrête de travailler ensemble, vous gardez les comptes, les données et la documentation.`,
+  },
+];
+
+// FAQ de la page Secteurs > Immobilier.
+export const faqsImmobilier: Faq[] = [
+  {
+    question: 'On garde notre channel manager ou notre logiciel de transaction ?',
+    answer: `Oui, s'il fait l'affaire. Beds24, Smoobu, Lodgify, Apimo, Hektor ou Netty continuent de gérer vos réservations ou vos mandats, et le système part de leurs données.
+
+Un point à vérifier au départ : l'accès à ces données dépend de l'éditeur et de votre abonnement.
+
+On ne revend aucun logiciel. Si on vous conseille d'en changer, on n'y gagne rien.`,
+  },
+  {
+    question: 'Chaque propriétaire a son contrat. Un seul traitement peut-il tous les facturer ?',
+    answer: `Oui. Le taux de commission et les règles de chaque contrat sont notés dans la fiche du propriétaire, et le traitement les applique. Les factures se créent en brouillon : quelqu'un les valide avant l'envoi.
+
+C'est en place chez [une conciergerie](/cas-clients/#conciergerie), qui avait une automatisation par propriétaire. Il n'en reste qu'une pour tous.`,
+  },
+  {
+    question: "On a déjà un système, monté par quelqu'un d'autre. Vous le reprenez ?",
+    answer: `Oui. On l'a fait pour [une conciergerie](/cas-clients/#conciergerie) : ses applications Softr ont été refaites et ses automatisations revues.
+
+Depuis septembre 2025, on en assure la maintenance et les évolutions.`,
+  },
+];
+
 // Texte aplati (sans markdown) pour le schema FAQPage.
 const plainText = (md: string): string =>
   md.replace(/\*\*/g, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/^- /gm, '• ').trim();
