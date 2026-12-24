@@ -1,5 +1,22 @@
 [
     {
+        "id": 36,
+        "slug": "bilan-pedagogique-et-financier",
+        "title": "Bilan pédagogique et financier 2027 : date, cadres et subrogation",
+        "description": "Bilan pédagogique et financier 2027 : date limite, cadres, sous-traitance et effet de la fin de la subrogation. Remplir le BPF sans rien reconstituer.",
+        "imageSrc": "/images/Logo_1200x630.png",
+        "icon": "file-text",
+        "publishedAt": "2026-12-23",
+        "category": "Réglementation",
+        "seoTitle": "Bilan pédagogique et financier 2027 : remplir le BPF",
+        "related": [
+            "fin-subrogation-opco-organisme-formation",
+            "certificat-de-realisation-formation",
+            "automatisation-organisme-de-formation"
+        ],
+        "tools": []
+    },
+    {
         "id": 35,
         "slug": "pv-reception-travaux",
         "title": "PV de réception de travaux : modèle, sous-traitant et dates clés",
@@ -275,7 +292,7 @@
         "seoTitle": "Automatisation organisme de formation : rappels et documents",
         "related": [
             "fin-subrogation-opco-organisme-formation",
-            "facturation-electronique-2026",
+            "bilan-pedagogique-et-financier",
             "audit-de-surveillance-qualiopi"
         ],
         "tools": [

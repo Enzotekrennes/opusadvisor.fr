@@ -772,9 +772,9 @@
       "gsc": null,
       "serp": "Service-public (Cerfa 10443 et sa notice), la DREETS PACA, le guide juridique annuel de Centre Inffo et des guides complets d'éditeurs et de cabinets (Filiz, Digiforma, Copilof, Certiforma, Certifopac, Loop). Selon Certiforma et Copilof, l'échéance légale est le 30 avril 2027 (article R. 6352-23), un éventuel report restant à confirmer sur Mon Activité Formation. Form-dev note qu'aucune consigne de la DGEFP ne dit encore où ventiler au cadre C les produits payés par l'entreprise et remboursés par l'OPCO depuis le 1er octobre 2026, alors que l'exercice 2026 relève des deux régimes."
     },
-    "status": "validated",
+    "status": "published",
     "reason": "C'est le premier BPF où la fin de la subrogation change la répartition des produits par financeur. L'organisme qui suit chaque dossier (qui a payé, quand, combien d'heures) le remplit sans rien reconstituer, et l'article prolonge fin-subrogation-opco-organisme-formation. Il faudrait le publier avant l'ouverture de la campagne, au début de 2027. Intérêt 2 parce qu'une partie des lecteurs sont des formateurs indépendants.",
-    "updatedAt": "2026-11-23"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "immobilier-planning-menage-conciergerie",

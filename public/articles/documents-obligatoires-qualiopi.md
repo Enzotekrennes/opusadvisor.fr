@@ -48,7 +48,7 @@ L'article 1 bis-I de l'arrêté liste les données que le certificateur « colle
 - le cas échéant, les certifications ou labels déjà obtenus ;
 - pour les CFA, le compte rendu du dernier conseil de perfectionnement, ou la preuve de sa constitution pour un nouvel entrant ;
 - la période souhaitée pour l'audit ;
-- le dernier bilan pédagogique et financier.
+- le [dernier bilan pédagogique et financier](/articles/bilan-pedagogique-et-financier/).
 
 Sans bilan pédagogique et financier, un organisme qui débute transmet les produits perçus par catégorie de financeur, tirés de sa comptabilité. Le certificateur peut les vérifier sur place.
 
