@@ -973,6 +973,115 @@
   margin-top: 24px;
 }
 
+/* ---------- What the steps add up to (Services page) ---------- */
+.totalGrid {
+  display: grid;
+  gap: 36px 56px;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .totalGrid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+}
+
+.totalText {
+  margin-top: 22px;
+  color: #3c4866;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.totalText strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.totalNote {
+  margin-top: 12px;
+  color: var(--ink-soft);
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+.totals {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.totals th,
+.totals td {
+  padding: 17px 20px;
+  border-bottom: 1px solid #f0f2f7;
+  text-align: right;
+  vertical-align: top;
+}
+
+.totals th:first-child {
+  text-align: left;
+}
+
+.totals thead th {
+  padding-block: 12px;
+  border-bottom-color: var(--rule);
+  color: #66708a;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.totals tbody th {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.totals small {
+  display: block;
+  margin-top: 3px;
+  color: var(--ink-soft);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.totals td {
+  color: #3c4866;
+  font-size: 16px;
+}
+
+.totals tfoot th,
+.totals tfoot td {
+  border-bottom: 0;
+  background: #f6f8fc;
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+@media (max-width: 479px) {
+  .totals th,
+  .totals td {
+    padding-inline: 8px;
+  }
+
+  .totals th:first-child {
+    padding-left: 16px;
+  }
+
+  .totals tbody th,
+  .totals td {
+    font-size: 15px;
+  }
+
+  .totals :is(th, td):last-child {
+    padding-right: 16px;
+  }
+
+  .totals tfoot :is(th, td) {
+    font-size: 16px;
+  }
+}
+
 /* A panel of ticked lines, two columns on large screens. */
 .tickPanel {
   margin-top: 44px;
