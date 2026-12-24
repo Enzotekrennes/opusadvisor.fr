@@ -1,6 +1,7 @@
 import { getAllArticles } from '@/lib/articles';
 import { cases } from '@/lib/cases';
-import { faqs } from '@/lib/faqData';
+import { faqs, faqsFormation, faqsImmobilier, faqsServices } from '@/lib/faqData';
+import { priceExample } from '@/lib/method';
 import { tools } from '@/lib/tools';
 
 const SITE_URL = 'https://opusadvisor.fr';
@@ -29,7 +30,7 @@ export function GET() {
 
   const caseLines = cases.map((c) => `- ${c.client} : ${c.title}. ${c.done} ${c.result}`).join('\n');
 
-  const faqLines = faqs.map((f) => `### ${f.question}\n${plain(f.answer)}`).join('\n\n');
+  const faqLines = [...faqs, ...faqsServices, ...faqsFormation, ...faqsImmobilier].map((f) => `### ${f.question}\n${plain(f.answer)}`).join('\n\n');
 
   const body = `# Opus Advisor
 
@@ -60,6 +61,7 @@ export function GET() {
 - [Diagnostic opérationnel](${SITE_URL}/services/#diagnostic): 2 500 €, 2 à 3 semaines. Plan chiffré, avec le gain attendu.
 - [Mise en œuvre](${SITE_URL}/services/#implementation): à partir de 5 500 €, 4 à 10 semaines. Construction du système défini au diagnostic, tests sur les vrais dossiers, formation de l'équipe, documentation.
 - [Gardien du système](${SITE_URL}/services/#suivi): 400 à 1 500 € par mois, sans engagement (formule Premium : 12 mois). Surveillance, point mensuel et évolutions du système.
+- [Exemple de total](${SITE_URL}/services/#total) pour une entreprise d'une dizaine de personnes : ${priceExample.firstYear} la première année (diagnostic ${priceExample.diagnostic}, mise en œuvre ${priceExample.build}, Gardien 12 mois à ${priceExample.guardianPerMonth}), puis ${priceExample.guardianPerYear} par an tant que le Gardien est gardé, soit ${priceExample.twoYears} sur deux ans. Sans le Gardien, qui est facultatif : ${priceExample.setUp}, une seule fois. Abonnements des outils en plus, payés à l'éditeur.
 
 ## Secteurs
 - [Organismes de formation](${SITE_URL}/secteurs/formation/): conventions, convocations, émargements, dossiers pour les financeurs, preuves Qualiopi, BPF.
