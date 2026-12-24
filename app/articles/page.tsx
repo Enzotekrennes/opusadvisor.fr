@@ -8,9 +8,9 @@ import { ArticlesGrid } from '@/components/pages/ArticlesGrid';
 import { getAllArticles } from '@/lib/articles';
 
 const PAGE_URL = 'https://opusadvisor.fr/articles/';
-const PAGE_TITLE = 'Articles sur la gestion des entreprises du BTP';
+const PAGE_TITLE = 'Guides : formation, immobilier et BTP';
 const PAGE_DESCRIPTION =
-  "Conseils et retours terrain pour les patrons du BTP second œuvre : consolidation des outils, comparatifs Batappli/Obat/EBP, facturation 2027, automatisations.";
+  "Obligations, facturation, dossiers à tenir et automatisations : des guides sourcés pour les organismes de formation, l'immobilier et le bâtiment.";
 
 export const metadata: Metadata = {
   title: PAGE_TITLE,
@@ -54,8 +54,8 @@ export default function ArticlesPage() {
       <main id="contenu" className="flex-grow">
         <PageHero
           titleId="articles-title"
-          title="Conseils et retours terrain."
-          lede="Méthodes de consolidation, outils BTP comparés, facturation électronique, automatisations testées sur le terrain. Lecture courte, sans jargon."
+          title="Des guides pour la formation, l'immobilier et le bâtiment."
+          lede="Obligations, facturation, dossiers à tenir, automatisations : chaque guide cite ses sources, sans jargon."
         />
         <Section tone="ground">
           <ArticlesGrid articles={articles} />

@@ -23,14 +23,14 @@ On ne revend aucun logiciel. Si on vous conseille d'en changer, on n'y gagne rie
   },
   {
     question: 'Combien ça coûte ?',
-    answer: `Chaque étape a son prix, affiché sur la page Services :
+    answer: `Chaque étape a son prix, affiché sur la [page Services et tarifs](/services/) :
 
 - **Pré-audit** : gratuit ;
 - **Diagnostic** : 2 500 € ;
 - **Mise en œuvre** : à partir de 5 500 € ;
 - **Gardien du système** : 400 à 1 500 € par mois, sans engagement.
 
-Pour une entreprise d'une dizaine de personnes, le calcul complet donne environ 12 800 € la première année : 8 000 € de diagnostic et de mise en œuvre, puis le Gardien à 400 € par mois. Ensuite, 4 800 € par an si vous gardez le Gardien, soit environ 17 600 € sur deux ans. Les abonnements de vos outils (Make, Airtable…) sont à votre nom : vous les payez directement à l'éditeur, sans marge de notre part.
+La même page donne [le total sur un an et sur deux ans](/services/#total) pour une entreprise d'une dizaine de personnes.
 
 Avant la mise en œuvre, le diagnostic chiffre ce que le système doit vous faire gagner : vous comparez, puis vous décidez. Pour voir clair avant même le diagnostic, commencez par le pré-audit : si une mission ne vaut pas le coup pour vous, on vous le dit. Si vous voulez seulement un avis écrit et chiffré sur vos outils, l'Audit Stack coûte 990 €.
 
@@ -82,6 +82,40 @@ Le Gardien est sans engagement, sauf la formule Premium (12 mois). Vous le garde
     answer: `Oui, et c'est même souvent une bonne idée.
 
 On se partage le travail : votre expert-comptable garde la comptabilité et le pilotage financier, on s'occupe des outils et de la façon dont ils s'enchaînent au quotidien.`,
+  },
+];
+
+// FAQ de la page Services et tarifs : ce qu'on se demande une fois les prix lus.
+export const faqsServices: Faq[] = [
+  {
+    question: 'Audit Stack ou diagnostic : lequel choisir ?',
+    answer: `L'Audit Stack (990 €, 10 jours ouvrés) porte sur vos outils : vous recevez une recommandation pour chacun, l'ajouter, le remplacer ou le relier.
+
+Le diagnostic (2 500 €, 2 à 3 semaines) porte sur toute l'entreprise : entretiens avec l'équipe, circuit des devis et des factures, puis un plan chiffré présenté en direct.
+
+Si vous comptez faire construire un système, prenez le diagnostic.`,
+  },
+  {
+    question: "Peut-on s'arrêter après le diagnostic ?",
+    answer: `Oui. Chaque étape se décide séparément.
+
+Le plan vous appartient : vous pouvez l'appliquer vous-même ou le confier à quelqu'un d'autre.`,
+  },
+  {
+    question: 'Que comprend le prix de la mise en œuvre ?',
+    answer: `La construction du système prévu au diagnostic, les tests sur vos vrais dossiers, la formation de l'équipe et la documentation.
+
+Les abonnements aux outils (Make, Airtable…) sont en plus : ils sont à votre nom et vous les payez à l'éditeur, sans marge de notre part.`,
+  },
+  {
+    question: 'Faut-il ajouter la TVA à ces prix ?',
+    answer: `Non. La TVA ne s'applique pas (article 293 B du CGI) : le prix affiché est le prix payé.`,
+  },
+  {
+    question: 'Le Gardien est-il obligatoire ?',
+    answer: `Non. Sans lui, votre système continue de tourner, les comptes restent à votre nom et la documentation permet à un autre prestataire de le reprendre.
+
+Avec lui, on surveille les automatisations, on répare en cas de panne, et 2 à 4 heures d'évolutions sont comprises chaque mois, à partir de 400 €.`,
   },
 ];
 
@@ -169,6 +203,52 @@ Le Gardien est sans engagement, sauf la formule Premium (12 mois). Vous le garde
 On se partage le travail : votre expert-comptable garde la comptabilité et le pilotage financier, on s'occupe des outils et de la façon dont ils s'enchaînent au quotidien.
 
 Les experts-comptables repèrent souvent des fuites chez leurs clients : situations oubliées, retenues de garantie jamais récupérées, marges chantier illisibles. C'est exactement le genre de problème qu'on règle.`,
+  },
+];
+
+// FAQ de la page Secteurs > Formation.
+export const faqsFormation: Faq[] = [
+  {
+    question: 'Les dossiers de financement partent-ils vraiment tout seuls ?',
+    answer: `Leur préparation, oui : la convention, le programme et le certificat de réalisation se remplissent avec les informations déjà saisies.
+
+L'envoi dépend du financeur. S'il accepte les dossiers par mail, le système les envoie. Les dossiers OPCO se déposent sur l'extranet de chaque OPCO : votre équipe les y dépose, déjà complets.`,
+  },
+  {
+    question: 'Est-ce que ça aide pour Qualiopi et pour le BPF ?',
+    answer: `Oui, pour la préparation. Émargements, évaluations et certificats se rangent dans le dossier de la session au moment où ils sont produits. Les heures, les stagiaires et les produits se comptent au fil de l'année.
+
+La déclaration du BPF et les réponses à l'auditeur restent à votre charge. Pour les préparer : [les documents demandés à l'audit Qualiopi](/articles/documents-obligatoires-qualiopi/) et [le BPF, cadre par cadre](/articles/bilan-pedagogique-et-financier/).`,
+  },
+  {
+    question: 'Qui garde les données de nos stagiaires ?',
+    answer: `Vous. Les outils qu'on installe (Airtable, Make…) sont ouverts au nom de votre organisme, et les données y restent.
+
+Si on arrête de travailler ensemble, vous gardez les comptes, les données et la documentation.`,
+  },
+];
+
+// FAQ de la page Secteurs > Immobilier.
+export const faqsImmobilier: Faq[] = [
+  {
+    question: 'On garde notre channel manager ou notre logiciel de transaction ?',
+    answer: `Oui, s'il fait l'affaire. Beds24, Smoobu, Lodgify, Apimo, Hektor ou Netty continuent de gérer vos réservations ou vos mandats, et le système part de leurs données.
+
+Un point à vérifier au départ : l'accès à ces données dépend de l'éditeur et de votre abonnement.
+
+On ne revend aucun logiciel. Si on vous conseille d'en changer, on n'y gagne rien.`,
+  },
+  {
+    question: 'Chaque propriétaire a son contrat. Un seul traitement peut-il tous les facturer ?',
+    answer: `Oui. Le taux de commission et les règles de chaque contrat sont notés dans la fiche du propriétaire, et le traitement les applique. Les factures se créent en brouillon : quelqu'un les valide avant l'envoi.
+
+C'est en place chez [une conciergerie](/cas-clients/#conciergerie), qui avait une automatisation par propriétaire. Il n'en reste qu'une pour tous.`,
+  },
+  {
+    question: "On a déjà un système, monté par quelqu'un d'autre. Vous le reprenez ?",
+    answer: `Oui. On l'a fait pour [une conciergerie](/cas-clients/#conciergerie) : ses applications Softr ont été refaites et ses automatisations revues.
+
+Depuis septembre 2025, on en assure la maintenance et les évolutions.`,
   },
 ];
 

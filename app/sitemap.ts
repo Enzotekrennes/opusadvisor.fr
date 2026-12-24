@@ -10,26 +10,27 @@ export const dynamic = 'force-static';
 // Date de la dernière modification réelle du contenu de chaque page. À mettre à jour quand on
 // modifie une page : une date qui change à chaque mise en ligne finit ignorée par Google.
 const PAGES: { path: string; updated: string; changeFrequency: 'weekly' | 'monthly' | 'yearly'; priority: number }[] = [
-  { path: '/', updated: '2026-10-31', changeFrequency: 'weekly', priority: 1.0 },
-  { path: '/services/', updated: '2026-10-23', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/secteurs/', updated: '2026-10-23', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/secteurs/formation/', updated: '2026-11-05', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/secteurs/immobilier/', updated: '2026-10-23', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/secteurs/btp/', updated: '2026-11-11', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/cas-clients/', updated: '2026-10-23', changeFrequency: 'monthly', priority: 0.7 },
-  { path: '/equipe/', updated: '2026-10-31', changeFrequency: 'monthly', priority: 0.6 },
-  { path: '/contact/', updated: '2026-10-31', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/outils/', updated: '2026-10-31', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/consultant-rennes/', updated: '2026-10-23', changeFrequency: 'monthly', priority: 0.7 },
-  { path: '/diagnostic-facture-electronique/', updated: '2026-10-31', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/mentions-legales/', updated: '2026-10-31', changeFrequency: 'yearly', priority: 0.1 },
+  { path: '/', updated: '2026-12-24', changeFrequency: 'weekly', priority: 1.0 },
+  { path: '/services/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/secteurs/', updated: '2026-11-17', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/secteurs/formation/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/secteurs/immobilier/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/secteurs/btp/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/cas-clients/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/equipe/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.6 },
+  { path: '/contact/', updated: '2026-11-29', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/outils/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/consultant-rennes/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/diagnostic-facture-electronique/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/mentions-legales/', updated: '2026-11-29', changeFrequency: 'yearly', priority: 0.1 },
 ];
 const TOOLS_UPDATED = '2026-10-23';
 // Outils dont le texte a changé depuis TOOLS_UPDATED.
 const TOOL_UPDATED: Record<string, string> = {
-  'calcul-situation-de-travaux': '2026-11-11',
-  'calcul-retenue-de-garantie': '2026-11-11',
-  'calcul-cout-horaire-main-doeuvre': '2026-11-11',
+  'calcul-situation-de-travaux': '2026-12-24',
+  'calcul-retenue-de-garantie': '2026-12-24',
+  'calcul-cout-horaire-main-doeuvre': '2026-12-24',
+  'calcul-marge-chantier': '2026-12-24',
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

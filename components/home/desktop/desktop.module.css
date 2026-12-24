@@ -1066,13 +1066,10 @@
     animation: drift 90s ease-in-out infinite alternate;
   }
 
-  /* The copy arrives first, line by line, then the window settles, then the Dock rises. */
-  .copy > * {
+  /* The title is there at once: it is the first thing to read, and what search engines time. The rest of
+     the copy arrives around it, line by line, then the window settles, then the Dock rises. */
+  .copy > :not(h1) {
     animation: enter 0.9s var(--ease-out) backwards;
-  }
-
-  .copy > :nth-child(2) {
-    animation-delay: 0.06s;
   }
 
   .copy > :nth-child(3) {

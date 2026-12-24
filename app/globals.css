@@ -410,9 +410,15 @@ article :not(pre) > code::after {
   align-items: center;
   gap: 16px;
   font-size: 14.5px;
+  white-space: nowrap;
 }
 @media (min-width: 1280px) {
   .site-bar-status { display: flex; }
+}
+/* Small laptops: tighter gaps leave room for the longest date ("sam. 10 mars") on one line. */
+@media (min-width: 1280px) and (max-width: 1359px) {
+  .site-bar-inner,
+  .site-bar-links { gap: 24px; }
 }
 .site-bar-burger {
   margin-right: -10px;

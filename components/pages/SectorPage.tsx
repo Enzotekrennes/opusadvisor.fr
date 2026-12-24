@@ -7,12 +7,14 @@ import { PointsPanel } from '@/components/sections/PointsPanel';
 import { SetupWindow } from '@/components/sections/SetupWindow';
 import { CaseStories } from '@/components/sections/CaseStories';
 import { HomeMethod } from '@/components/sections/HomeMethod';
+import { HomeFaq } from '@/components/sections/HomeFaq';
 import { HomeClose } from '@/components/sections/HomeClose';
 import { Section, SectionHead } from '@/components/sections/Section';
 import { LinkCards } from '@/components/sections/LinkCards';
 import { getAllArticles } from '@/lib/articles';
 import type { ClientCase } from '@/lib/cases';
 import type { DemoKey } from '@/lib/demoFlows';
+import { faqPageJsonLd, type Faq } from '@/lib/faqData';
 import type { DesktopIcon } from '@/lib/homeDesktop';
 
 /** The sector's icon, the same as in the home page's Dock, from the demo it shows. */
@@ -32,6 +34,8 @@ export interface SectorPageProps {
   existingSoftware?: { title: string; lede?: string; items: { title: string; desc: string }[] };
   cases: ClientCase[];
   demo: DemoKey[];
+  /** The sector's own questions, also given to search engines. Those on prices and delays stay on the home and Services pages. */
+  faq: Faq[];
   ctaTitle: string;
   ctaText: string;
   /** Articles mis en avant, dans l'ordre d'affichage. Sans article, la section n'apparaît pas. */
@@ -41,7 +45,7 @@ export interface SectorPageProps {
 /**
  * Template of the /secteurs/* pages (BTP has its own page): the sector's hero with its example flow,
  * its pains, what is set up, how it sits next to the sector's software, its missions, the method and prices,
- * articles to read, and the close.
+ * its questions, articles to read, and the close.
  */
 export const SectorPage: React.FC<SectorPageProps> = (p) => {
   const breadcrumbJsonLd = {
@@ -67,11 +71,13 @@ export const SectorPage: React.FC<SectorPageProps> = (p) => {
   const softwareTone = p.existingSoftware ? nextTone() : 'ground';
   const casesTone = hasCases ? nextTone() : 'ground';
   const methodTone = nextTone();
+  const faqTone = nextTone();
   const readingTone = nextTone();
 
   return (
     <div className="min-h-screen flex flex-col bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(p.faq)) }} />
       <Header />
       <main id="contenu" className="flex-grow">
         <PageHero
@@ -110,6 +116,8 @@ export const SectorPage: React.FC<SectorPageProps> = (p) => {
         )}
 
         <HomeMethod tone={methodTone} />
+
+        <HomeFaq items={p.faq} tone={faqTone} />
 
         {readingArticles.length > 0 && (
           <Section tone={readingTone} labelledBy="reading-title">

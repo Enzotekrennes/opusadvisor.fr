@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { SectorPage } from '@/components/pages/SectorPage';
 import { casesFor } from '@/lib/cases';
+import { faqsFormation } from '@/lib/faqData';
 
 const PAGE_URL = 'https://opusadvisor.fr/secteurs/formation/';
 const PAGE_TITLE = 'Automatisation pour organisme de formation';
@@ -95,6 +96,7 @@ export default function FormationPage() {
       demo={['formation']}
       cases={casesFor('formation')}
       reading={{ title: 'À lire pour les organismes de formation', slugs: ['automatisation-organisme-de-formation', 'fin-subrogation-opco-organisme-formation', 'facturation-electronique-organisme-formation', 'audit-de-surveillance-qualiopi', 'conservation-documents-organisme-de-formation', 'certificat-de-realisation-formation', 'facture-organisme-de-formation-sans-tva', 'documents-obligatoires-qualiopi', 'bilan-pedagogique-et-financier'] }}
+      faq={faqsFormation}
       ctaTitle="Combien d'heures par session passent dans les dossiers ?"
       ctaText="Pendant le pré-audit, on suit le parcours d'un stagiaire dans vos outils, de l'inscription à la facturation, et on repère ce qui peut partir tout seul. 30 minutes en visio, gratuites."
     />

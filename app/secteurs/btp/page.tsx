@@ -19,20 +19,24 @@ import inner from '@/components/sections/inner.module.css';
 import { faqsBtp, faqPageJsonLd } from '@/lib/faqData';
 import { tools } from '@/lib/tools';
 import { getAllArticles } from '@/lib/articles';
+import { frenchSpacing } from '@/lib/typo';
 
 const PAGE_URL = 'https://opusadvisor.fr/secteurs/btp/';
 
 // Articles mis en avant sur la page BTP, dans l'ordre d'affichage.
 const BTP_ARTICLES = [
   'relances-automatiques-impayes-btp',
+  'relance-devis-btp',
   'suivi-retenue-de-garantie',
+  'pv-reception-travaux',
   'marge-chantier-suivi-reel',
+  'application-pointage-chantier',
   'temps-administratif-artisans-btp',
   'sous-traitance-btp-paiement-direct',
   'maprimerenov-2026',
   'facturation-electronique-2026',
 ];
-const PAGE_TITLE = 'Logiciel second œuvre : devis, chantiers et relances reliés';
+const PAGE_TITLE = 'Logiciel second œuvre : lequel choisir ?';
 const PAGE_DESCRIPTION =
   'Quel logiciel pour une entreprise du second œuvre ? Batappli, Obat, Tolteck ou EBP : on vérifie si le vôtre suffit, puis on le relie à vos chantiers.';
 
@@ -76,6 +80,10 @@ const STATS = [
     source: 'Journal du Net',
   },
 ];
+
+/** The question the page's title asks: answered in full right under the hero, the others stay in the FAQ. */
+const [SOFTWARE, ...OTHER_QUESTIONS] = faqsBtp;
+const [SOFTWARE_LEDE, ...SOFTWARE_TEXT] = SOFTWARE.answer.split('\n\n');
 
 /** What the visitor may recognise in their week; ticking them changes the message below. */
 const PAINS = [
@@ -174,7 +182,7 @@ export default function BtpPage() {
             { label: 'Chauffage-clim' },
             { label: 'De 8 à 60+ collaborateurs' },
           ]}
-          title="Objectif : rendre 10 heures par semaine aux patrons du second œuvre."
+          title="Votre logiciel du second œuvre, relié à vos chantiers et à vos relances."
           lede="Le devis part le jour de la visite, et la relance s'envoie toute seule quand le client tarde à payer. On construit le système qu'il vous faut, à partir de vos outils ou de zéro."
           aside={<AutomationDemo keys={['btp']} />}
         >
@@ -183,6 +191,15 @@ export default function BtpPage() {
             30 minutes en visio, gratuites et sans engagement · Opus Advisor, basé à Vannes, intervient partout en France.
           </p>
         </PageHero>
+
+        <Section id="logiciel" tone="white" labelledBy="software-title">
+          <SectionHead id="software-title" title={SOFTWARE.question} lede={SOFTWARE_LEDE} />
+          <div className={inner.answer} data-reveal data-reveal-delay="1">
+            {SOFTWARE_TEXT.map((text) => (
+              <p key={text}>{frenchSpacing(text)}</p>
+            ))}
+          </div>
+        </Section>
 
         <Section id="contexte" tone="ground" labelledBy="context-title">
           <SectionHead id="context-title" title="Le bâtiment a pris du retard sur ses outils." lede="Quatre chiffres, avec leurs sources." />
@@ -229,7 +246,7 @@ export default function BtpPage() {
 
         <HomeMethod tone="ground" />
 
-        <HomeFaq items={faqsBtp} tone="white" />
+        <HomeFaq items={OTHER_QUESTIONS} tone="white" />
 
         <Section tone="ground" labelledBy="btp-resources-title">
           <SectionHead

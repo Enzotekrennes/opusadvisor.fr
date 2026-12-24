@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { ServicesView } from '@/components/pages/ServicesView';
+import { HomeFaq } from '@/components/sections/HomeFaq';
+import { faqsServices, faqPageJsonLd } from '@/lib/faqData';
 
 const PAGE_URL = 'https://opusadvisor.fr/services/';
 const PAGE_TITLE = 'Services et tarifs : audit et mise en œuvre';
@@ -63,8 +65,9 @@ export default function ServicesPage() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(offersJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPageJsonLd(faqsServices)) }} />
       <Header />
-      <ServicesView />
+      <ServicesView faq={<HomeFaq items={faqsServices} title="Vos questions sur les tarifs" tone="ground" />} />
       <Footer />
     </div>
   );

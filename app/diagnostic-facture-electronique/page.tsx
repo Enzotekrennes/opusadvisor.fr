@@ -10,7 +10,7 @@ import { FAQ as FAQ_RAW, typo } from '@/lib/einvoice/rules';
 const FAQ = FAQ_RAW.map((f) => ({ question: typo(f.question), answer: typo(f.answer) }));
 
 const PAGE_URL = 'https://opusadvisor.fr/diagnostic-facture-electronique/';
-const PAGE_TITLE = 'Facture électronique obligatoire : êtes-vous prêt ? Diagnostic gratuit';
+const PAGE_TITLE = 'Facture électronique obligatoire : diagnostic gratuit';
 const PAGE_DESCRIPTION =
   'Réception, émission, e-reporting : en 7 questions, sachez où en est votre entreprise face à la facture électronique et quelles dates vous concernent.';
 

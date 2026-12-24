@@ -8,7 +8,7 @@ const PAGE_DESCRIPTION =
   "Retenue de garantie sur le HT ou le TTC : c'est le marché qui fixe la base. Calculez les 5 %, le net versé et la date de libération.";
 
 export const metadata: Metadata = {
-  title: PAGE_TITLE,
+  title: { absolute: PAGE_TITLE },
   description: PAGE_DESCRIPTION,
   alternates: { canonical: PAGE_URL },
   openGraph: { title: PAGE_TITLE, description: PAGE_DESCRIPTION, url: PAGE_URL, type: 'website', images: [{ url: 'https://opusadvisor.fr/images/Logo_1200x630.png' }] },
@@ -79,7 +79,8 @@ export default function RetentionPage() {
         sauf s'il a notifié une opposition motivée
         par lettre recommandée. Notez la date dès la réception :{' '}
         <ToolLink href="/articles/suivi-retenue-de-garantie/">une retenue que personne ne réclame</ToolLink> finit souvent
-        par être oubliée.
+        par être oubliée. Un système de gestion peut garder ces dates et vous prévenir le jour venu :{' '}
+        <ToolLink href="/services/">voir nos tarifs</ToolLink>.
       </ToolP>
 
       <ToolH2>Et sur les marchés publics ?</ToolH2>

@@ -18,7 +18,7 @@ const PAGE_TITLE = `Indice BT01 ${monthLabel(latest)} : dernière valeur et simu
 const PAGE_DESCRIPTION = `Dernier indice BT01 publié : ${fmtIndex(latestValue)} pour ${monthLabel(latest)} (base 100 en 2010). Historique sur 12 mois, tous les index BT et simulateur de révision de prix.`;
 
 export const metadata: Metadata = {
-  title: PAGE_TITLE,
+  title: { absolute: PAGE_TITLE },
   description: PAGE_DESCRIPTION,
   alternates: { canonical: PAGE_URL },
   openGraph: { title: PAGE_TITLE, description: PAGE_DESCRIPTION, url: PAGE_URL, type: 'website', images: [{ url: 'https://opusadvisor.fr/images/Logo_1200x630.png' }] },
@@ -133,7 +133,8 @@ export default function IndiceBt01Page() {
         <ToolP>
           Pour facturer les situations, notre{' '}
           <ToolLink href="/outils/calcul-situation-de-travaux/">calculateur de facture de situation</ToolLink> donne le
-          montant HT, la TVA et la retenue de garantie.
+          montant HT, la TVA et la retenue de garantie. Si vos révisions reviennent chaque mois, on peut relier l'indice à
+          votre facturation : <ToolLink href="/services/">voir nos tarifs</ToolLink>.
         </ToolP>
 
         <ToolH2>Tous les index BT</ToolH2>

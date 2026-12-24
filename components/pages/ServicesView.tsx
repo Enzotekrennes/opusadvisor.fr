@@ -11,6 +11,7 @@ import { WindowCards } from '@/components/sections/WindowCards';
 import { HomeClose } from '@/components/sections/HomeClose';
 import sections from '@/components/sections/sections.module.css';
 import inner from '@/components/sections/inner.module.css';
+import { priceExample } from '@/lib/method';
 
 interface ServiceData {
   id: string;
@@ -253,12 +254,59 @@ const FundingBody: React.FC = () => (
   </div>
 );
 
+/** The worked example over two years: each step's price, then what the company pays each year. */
+const TotalTable: React.FC = () => (
+  <Window title="Exemple sur deux ans">
+    <table className={inner.totals}>
+      <caption className="sr-only">
+        Ce que paie une entreprise d'une dizaine de personnes la première et la deuxième année, étape par étape
+      </caption>
+      <thead>
+        <tr>
+          <th scope="col">Étape</th>
+          <th scope="col">Première année</th>
+          <th scope="col">Deuxième année</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Diagnostic opérationnel</th>
+          <td>{priceExample.diagnostic}</td>
+          <td>0&nbsp;€</td>
+        </tr>
+        <tr>
+          <th scope="row">Mise en œuvre</th>
+          <td>{priceExample.build}</td>
+          <td>0&nbsp;€</td>
+        </tr>
+        <tr>
+          <th scope="row">
+            Gardien du système
+            <small>12 mois à {priceExample.guardianPerMonth}</small>
+          </th>
+          <td>{priceExample.guardianPerYear}</td>
+          <td>{priceExample.guardianPerYear}</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th scope="row">Total</th>
+          <td>{priceExample.firstYear}</td>
+          <td>{priceExample.guardianPerYear}</td>
+        </tr>
+      </tfoot>
+    </table>
+  </Window>
+);
+
 /**
- * Services page: the four steps with their prices, the Audit Stack apart with its funding, how they compare with the other options, a short
- * summary, two links to go further, and the close. An anchor in the address (#diagnostic…) scrolls to
- * its offer once the page is loaded.
+ * Services page: the four steps with their prices, the Audit Stack apart with its funding, what it all adds
+ * up to, how they compare with the other options, a short summary, the questions on prices, two links to go
+ * further, and the close. An anchor in the address (#diagnostic…) scrolls to its offer once the page is loaded.
+ *
+ * @param faq the page's questions, rendered by the server: the Markdown reader stays out of the page's script.
  */
-export const ServicesView: React.FC = () => {
+export const ServicesView: React.FC<{ faq: React.ReactNode }> = ({ faq }) => {
   useEffect(() => {
     const id = window.location.hash.replace('#', '');
     const element = id ? document.getElementById(id) : null;
@@ -304,14 +352,37 @@ export const ServicesView: React.FC = () => {
         </div>
       </Section>
 
+      <Section id="total" tone="white" labelledBy="total-title">
+        <div className={inner.totalGrid}>
+          <div>
+            <SectionHead
+              id="total-title"
+              title="Combien ça fait au total ?"
+              lede="Un exemple pour une entreprise d'une dizaine de personnes, aux prix affichés sur cette page."
+            />
+            <p className={inner.totalText}>
+              Sur deux ans, elle paie <strong>{priceExample.twoYears}</strong>. Sans le Gardien, qui est facultatif, elle
+              paie {priceExample.setUp}, une seule fois.
+            </p>
+            <p className={inner.totalNote}>
+              La mise en œuvre est chiffrée précisément après le diagnostic. Les abonnements de vos outils (Make,
+              Airtable…) sont en plus, à payer directement à l'éditeur.
+            </p>
+          </div>
+          <div data-reveal data-reveal-delay="1">
+            <TotalTable />
+          </div>
+        </div>
+      </Section>
+
       <PointsPanel
         id="compare-title"
         title="Par rapport aux autres options"
         items={comparisons.map((c) => ({ title: c.vs, desc: c.text }))}
-        tone="white"
+        tone="ground"
       />
 
-      <Section id="identite" tone="ground" labelledBy="summary-title">
+      <Section id="identite" tone="white" labelledBy="summary-title">
         <SectionHead id="summary-title" title="En résumé" />
         <ul className={inner.tickPanel} data-reveal data-reveal-delay="1">
           {summary.map((line) => (
@@ -322,6 +393,8 @@ export const ServicesView: React.FC = () => {
           ))}
         </ul>
       </Section>
+
+      {faq}
 
       <Section tone="white" labelledBy="further-title">
         <SectionHead id="further-title" title="Avant de décider, prenez deux minutes" />
@@ -338,7 +411,7 @@ export const ServicesView: React.FC = () => {
               key: 'articles',
               label: 'Conseils et retours terrain',
               title: 'Nos articles, pour voir comment on travaille',
-              text: 'Facturation électronique, relances, marge, outils comparés : des articles courts, écrits d’abord pour les patrons du BTP.',
+              text: 'Obligations, facturation, dossiers à tenir : des guides sourcés pour la formation, l’immobilier et le bâtiment.',
               href: '/articles',
             },
           ]}
