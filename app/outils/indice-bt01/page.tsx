@@ -133,7 +133,8 @@ export default function IndiceBt01Page() {
         <ToolP>
           Pour facturer les situations, notre{' '}
           <ToolLink href="/outils/calcul-situation-de-travaux/">calculateur de facture de situation</ToolLink> donne le
-          montant HT, la TVA et la retenue de garantie.
+          montant HT, la TVA et la retenue de garantie. Si vos révisions reviennent chaque mois, on peut relier l'indice à
+          votre facturation : <ToolLink href="/services/">voir nos tarifs</ToolLink>.
         </ToolP>
 
         <ToolH2>Tous les index BT</ToolH2>

@@ -107,7 +107,7 @@ Chaque dossier de session porte quatre champs :
 3. la date du dernier paiement reçu ;
 4. la date de fin de conservation, calculée à partir des trois premiers.
 
-Un classeur impose ce calcul à la main, un système de gestion où chaque information est saisie une fois le fait seul. C'est la logique que nous avons appliquée pour un organisme de formation dont les dossiers de financement se préparent et partent désormais sans ressaisie. Les [systèmes de gestion que nous construisons pour les organismes de formation](/secteurs/formation/) reposent sur ce principe.
+Un classeur impose ce calcul à la main, un système de gestion où chaque information est saisie une fois le fait seul. C'est la logique que nous avons appliquée pour un organisme de formation dont les dossiers de financement se préparent et partent désormais sans ressaisie. Les [systèmes de gestion que nous construisons pour les organismes de formation](/secteurs/formation/) reposent sur ce principe, et [nos tarifs sont affichés](/services/).
 
 Une session close et antérieure au dernier audit peut passer en archivage intermédiaire, si elle reste consultable à temps. La CNIL, dans sa page sur les durées de conservation, décrit cette séparation d'avec la base active, où les données sont « consultées de manière ponctuelle et motivée par des personnes spécifiquement habilitées ». Tout garder dix ans par précaution n'est donc pas neutre. À la dernière échéance, supprimez celles qui ne sont plus nécessaires.
 

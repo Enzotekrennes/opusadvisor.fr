@@ -1,6 +1,7 @@
 import React from 'react';
 import type { Metadata } from 'next';
-import { Check, HardHat } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowRight, Check, HardHat } from 'lucide-react';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { PageHero } from '@/components/sections/PageHero';
@@ -126,7 +127,14 @@ export default function CasClientsPage() {
           </div>
         </Section>
 
-        <PointsPanel id="profile-title" title="Le programme est pour vous si…" items={profilCriteria} tone="ground" />
+        <PointsPanel id="profile-title" title="Le programme est pour vous si…" items={profilCriteria} tone="ground">
+          <p className={inner.headLink}>
+            <Link href="/consultant-rennes" className={sections.more}>
+              Nos interventions autour de Rennes
+              <ArrowRight size={18} strokeWidth={2} aria-hidden="true" />
+            </Link>
+          </p>
+        </PointsPanel>
 
         <Section tone="white" labelledBy="deal-title">
           <SectionHead id="deal-title" title="Ce qu'on échange." />

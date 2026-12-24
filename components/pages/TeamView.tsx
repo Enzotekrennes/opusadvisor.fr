@@ -1,9 +1,11 @@
 import React from 'react';
-import { MapPin, Calendar } from 'lucide-react';
+import Link from 'next/link';
+import { ArrowRight, MapPin, Calendar } from 'lucide-react';
 import { PageHero } from '@/components/sections/PageHero';
 import { Section } from '@/components/sections/Section';
 import { Window } from '@/components/sections/Window';
 import { HomeClose } from '@/components/sections/HomeClose';
+import sections from '@/components/sections/sections.module.css';
 import inner from '@/components/sections/inner.module.css';
 
 interface Bullet {
@@ -120,6 +122,12 @@ export const TeamView: React.FC = () => (
           </li>
         ))}
       </ul>
+      <p className={inner.headLink}>
+        <Link href="/consultant-rennes" className={sections.more}>
+          Nos interventions autour de Rennes
+          <ArrowRight size={18} strokeWidth={2} aria-hidden="true" />
+        </Link>
+      </p>
     </Section>
 
     <HomeClose

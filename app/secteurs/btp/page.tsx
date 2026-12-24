@@ -26,8 +26,11 @@ const PAGE_URL = 'https://opusadvisor.fr/secteurs/btp/';
 // Articles mis en avant sur la page BTP, dans l'ordre d'affichage.
 const BTP_ARTICLES = [
   'relances-automatiques-impayes-btp',
+  'relance-devis-btp',
   'suivi-retenue-de-garantie',
+  'pv-reception-travaux',
   'marge-chantier-suivi-reel',
+  'application-pointage-chantier',
   'temps-administratif-artisans-btp',
   'sous-traitance-btp-paiement-direct',
   'maprimerenov-2026',
