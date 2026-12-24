@@ -8,7 +8,7 @@ const PAGE_DESCRIPTION =
   'Calculez la marge d’un chantier BTP : déboursé sec, prix de revient, marge brute, bénéfice et prix de vente conseillé. Gratuit et sans inscription.';
 
 export const metadata: Metadata = {
-  title: PAGE_TITLE,
+  title: { absolute: PAGE_TITLE },
   description: PAGE_DESCRIPTION,
   alternates: { canonical: PAGE_URL },
   openGraph: {

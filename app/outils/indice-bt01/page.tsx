@@ -18,7 +18,7 @@ const PAGE_TITLE = `Indice BT01 ${monthLabel(latest)} : dernière valeur et simu
 const PAGE_DESCRIPTION = `Dernier indice BT01 publié : ${fmtIndex(latestValue)} pour ${monthLabel(latest)} (base 100 en 2010). Historique sur 12 mois, tous les index BT et simulateur de révision de prix.`;
 
 export const metadata: Metadata = {
-  title: PAGE_TITLE,
+  title: { absolute: PAGE_TITLE },
   description: PAGE_DESCRIPTION,
   alternates: { canonical: PAGE_URL },
   openGraph: { title: PAGE_TITLE, description: PAGE_DESCRIPTION, url: PAGE_URL, type: 'website', images: [{ url: 'https://opusadvisor.fr/images/Logo_1200x630.png' }] },

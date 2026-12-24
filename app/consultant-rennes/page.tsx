@@ -20,7 +20,7 @@ const PAGE_DESCRIPTION =
   "À Rennes, Opus Advisor construit des systèmes de gestion automatisés pour la formation, l'immobilier et le BTP, en Ille-et-Vilaine et autour. Pré-audit gratuit.";
 
 export const metadata: Metadata = {
-  title: PAGE_TITLE,
+  title: { absolute: PAGE_TITLE },
   description: PAGE_DESCRIPTION,
   alternates: { canonical: PAGE_URL },
   openGraph: { title: PAGE_TITLE, description: PAGE_DESCRIPTION, url: PAGE_URL, type: 'website', images: [{ url: `${SITE_URL}/images/Logo_1200x630.png` }] },

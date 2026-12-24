@@ -248,6 +248,17 @@
   gap: 14px 32px;
 }
 
+/* ---------- A written answer under a section heading ---------- */
+.answer {
+  max-width: 760px;
+  margin-top: 24px;
+  display: grid;
+  gap: 16px;
+  color: #3c4866;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
 /* ---------- Points in a panel: pains, criteria ---------- */
 .panel {
   margin-top: 44px;

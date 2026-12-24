@@ -19,7 +19,7 @@ const PAGE_DESCRIPTION =
   "Dossiers de financement automatisés, système de gestion d'une conciergerie repris et maintenu, outil de suivi d'agents immobiliers : nos missions réelles.";
 
 export const metadata: Metadata = {
-  title: PAGE_TITLE,
+  title: { absolute: PAGE_TITLE },
   description: PAGE_DESCRIPTION,
   alternates: { canonical: PAGE_URL },
   openGraph: {
