@@ -1,4 +1,5 @@
-// Missions réelles. Calipso Formation est nommée (partenaire, accord d'Enzo du 2026-12-14) ; les autres clients restent sans nom.
+// Missions réelles. Calipso Formation (partenaire, accord d'Enzo du 2026-12-14) et Madame Conciergerie (accord d'Enzo du 2026-12-25)
+// sont nommées ; l'équipe d'agents immobiliers (mission en sous-traitance) reste sans nom.
 // Pas de chiffre de résultat (heures gagnées, euros) tant qu'on n'a pas l'accord et les mesures ;
 // les chiffres techniques déjà publiés par Enzo (modules, tests) sont acceptés.
 // Source unique pour l'accueil, la page Cas clients et les pages Secteurs.
@@ -41,10 +42,10 @@ export const cases: ClientCase[] = [
   {
     slug: 'conciergerie',
     sector: 'immobilier',
-    client: 'Conciergerie',
+    client: 'Madame Conciergerie · location courte durée à Rennes',
     title: 'Tout le système de gestion repris, puis suivi chaque mois',
     before:
-      "Le système existait déjà : des applications sur Softr et des automatisations. La facturation, par exemple, reposait sur une automatisation par propriétaire. Chaque nouveau propriétaire en ajoutait une, et chaque changement devait être reporté partout.",
+      "Madame Conciergerie avait déjà un système : des applications sur Softr et des automatisations. La facturation, par exemple, reposait sur une automatisation par propriétaire. Chaque nouveau propriétaire en ajoutait une, et chaque changement devait être reporté partout.",
     done:
       "On a repris l'ensemble du système. Les applications Softr ont été refaites et les automatisations revues : la facturation de tous les propriétaires passe maintenant par une seule automatisation. Depuis septembre 2025, on en assure la maintenance et les évolutions.",
     result: "Un système plus simple à surveiller et à faire évoluer, suivi chaque mois. Un nouveau propriétaire ne demande plus de nouvelle automatisation.",

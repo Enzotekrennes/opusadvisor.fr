@@ -7,7 +7,7 @@ import { WindowCards } from './WindowCards';
 import styles from './sections.module.css';
 
 /**
- * The three real missions, unnamed, as three windows, each opening its full story on the Cases page.
+ * The three real missions as three windows, each opening its full story on the Cases page.
  * On the home page it sits right under the desktop hero and answers its last link.
  */
 export const HomeCases: React.FC<{ title?: string; tone?: 'ground' | 'white' }> = ({
@@ -15,7 +15,7 @@ export const HomeCases: React.FC<{ title?: string; tone?: 'ground' | 'white' }> 
   tone = 'ground',
 }) => (
   <Section tone={tone} labelledBy="cases-title">
-    <SectionHead id="cases-title" title={title} lede="Trois missions récentes, présentées sans le nom des clients." centered />
+    <SectionHead id="cases-title" title={title} lede="Trois missions récentes, dans la formation et l'immobilier." centered />
     <WindowCards
       items={cases.map((c) => ({
         key: c.slug,
