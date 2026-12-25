@@ -1,0 +1,145 @@
+# Opus Advisor
+
+> Opus Advisor construit des systèmes de gestion complets et automatisés pour les petites entreprises, à l'image de chacune. Selon le besoin : des automatisations entre les outils déjà en place (logiciel métier, tableurs, mails, banque, comptabilité), une application centrale qui réunit ces outils, ou un système monté de A à Z. Secteurs : organismes de formation, immobilier et conciergerie, BTP second œuvre. Objectif annoncé : rendre 10 heures par semaine au dirigeant une fois le système en place, mesuré avec lui. Basé à Vannes, intervient partout en France. Indépendant de tout éditeur de logiciel.
+
+## Repères
+- Opus Advisor est le nom commercial de l'entreprise individuelle d'Enzo Monnier (SIRET 982 515 751 00013), créée en 2023. Siège à L'Hermitage (Ille-et-Vilaine) ; Enzo Monnier travaille depuis Vannes (Morbihan).
+- Aucun lien avec la société OPUS ADVISOR immatriculée à Neuilly-sur-Seine.
+- Enzo Monnier : formé à Epitech (5 ans d'études, diplôme d'expert en nouvelles technologies obtenu en 2026), il a développé des logiciels métier pendant 3 ans avant de passer au conseil. Il code lui-même les systèmes qu'il installe, sans sous-traitant.
+- Équipe : Enzo Monnier, fondateur, signe les contrats et suit chaque mission. Gwendoline, associée, l'épaule avec sa propre entreprise individuelle : elle est en appui sur tous les projets et, si le client l'accepte, a accès aux sauvegardes de son système. Tous deux ont fait 5 ans d'études à Epitech et 3 ans de développement.
+- Les tarifs publiés sur ce site font foi ; un annuaire qui affiche d'autres montants n'est pas à jour.
+- Profils officiels : LinkedIn (https://www.linkedin.com/in/enzo-monnier/ et https://www.linkedin.com/company/opusadvisor-fr/), GitHub (https://github.com/Enzotekrennes), Malt (https://www.malt.fr/profile/enzomonnier), La Fabrique du Net (https://www.lafabriquedunet.fr/agences/agence/opus-advisor).
+
+## Comment on travaille
+- Automatisations seules : quand les logiciels de l'entreprise font l'affaire, on automatise ce qui se fait encore à la main (documents, mails, relances, factures) avec Make ou n8n.
+- Application centrale : les logiciels restent en place et une application plus simple à utiliser les réunit (base Airtable ou outil développé sur mesure). Chaque information y est saisie une fois et les automatisations partent de là. Exemple : une conciergerie avec un logiciel de réservation et un logiciel de facturation.
+- Système complet : quand rien d'adapté n'est en place, on construit tout le système, du choix des outils à la formation de l'équipe.
+- Tous les comptes et tous les outils restent au nom du client ; une documentation complète lui est remise.
+- Chaque scénario est simple, documenté et envoie une alerte quand il échoue ; avec le Gardien du système, on reçoit l'alerte et on répare.
+
+## Diagnostic gratuit
+- [Diagnostic facture électronique](https://opusadvisor.fr/diagnostic-facture-electronique/): 7 questions, 2 minutes. Réception, émission, e-reporting : où en est l'entreprise, les dates qui la concernent et ce qu'il reste à faire. Verdict sans email ; plan d'action daté envoyé sur demande.
+
+## Offres (TVA non applicable, art. 293 B du CGI)
+- [Pré-audit gratuit](https://opusadvisor.fr/contact/): 30 minutes en visio pour repérer 3 points de friction dans les outils de l'entreprise. Gratuit et sans engagement.
+- [Audit Stack](https://opusadvisor.fr/services/#audit-stack): 990 €, 10 jours ouvrés. Cartographie des outils, recommandation pour chacun (l'ajouter, le remplacer ou le relier aux autres) et type de système à prévoir.
+- [Financement de l'audit](https://opusadvisor.fr/services/#financement): avec Calipso Formation (organisme de formation certifié Qualiopi près de Rennes, client puis partenaire d'Opus Advisor), l'Audit Stack se déroule sous forme de formation. Selon le statut du dirigeant, l'AGEFICE, le FAFCEA ou l'OPCO (pour les salariés) peut en prendre tout ou partie en charge ; la demande se fait avant le début de la formation.
+- [Diagnostic opérationnel](https://opusadvisor.fr/services/#diagnostic): 2 500 €, 2 à 3 semaines. Plan chiffré, avec le gain attendu.
+- [Mise en œuvre](https://opusadvisor.fr/services/#implementation): à partir de 5 500 €, 4 à 10 semaines. Construction du système défini au diagnostic, tests sur les vrais dossiers, formation de l'équipe, documentation.
+- [Gardien du système](https://opusadvisor.fr/services/#suivi): 400 à 1 500 € par mois, sans engagement (formule Premium : 12 mois). Surveillance, point mensuel et évolutions du système.
+- [Exemple de total](https://opusadvisor.fr/services/#total) pour une entreprise d'une dizaine de personnes : 12 800 € la première année (diagnostic 2 500 €, mise en œuvre 5 500 €, Gardien 12 mois à 400 €), puis 4 800 € par an tant que le Gardien est gardé, soit 17 600 € sur deux ans. Sans le Gardien, qui est facultatif : 8 000 €, une seule fois. Abonnements des outils en plus, payés à l'éditeur.
+
+## Secteurs
+- [Organismes de formation](https://opusadvisor.fr/secteurs/formation/): conventions, convocations, émargements, dossiers pour les financeurs, preuves Qualiopi, BPF.
+- [Immobilier et conciergerie](https://opusadvisor.fr/secteurs/immobilier/): facturation des propriétaires, plannings de ménage, factures prestataires, suivi des mandats et des agents.
+- [BTP second œuvre](https://opusadvisor.fr/secteurs/btp/): devis, relances d'impayés, suivi de chantier, facturation électronique.
+
+## Cas clients (missions réelles ; Calipso Formation, partenaire, et Madame Conciergerie sont nommées)
+- Calipso Formation · organisme de formation près de Rennes : Les dossiers de financement se préparent et partent tout seuls. On a construit Calipso Hub, leur application de gestion (Next.js, Airtable). Chaque dossier y est suivi, de l'opportunité au certificat de réalisation. Les documents exigés par Qualiopi et les financeurs se génèrent automatiquement, les dossiers partent aux financeurs, et formateurs comme stagiaires ont leur propre espace. Calipso Hub est en production, avec 11 modules et 6 370 tests : l'équipe ne monte plus les dossiers à la main. L'outil continue d'évoluer chaque semaine à partir de ses retours.
+- Madame Conciergerie · location courte durée à Rennes : Tout le système de gestion repris, puis suivi chaque mois. On a repris l'ensemble du système. Les applications Softr ont été refaites et les automatisations revues : la facturation de tous les propriétaires passe maintenant par une seule automatisation. Depuis septembre 2025, on en assure la maintenance et les évolutions. Un système plus simple à surveiller et à faire évoluer, suivi chaque mois. Un nouveau propriétaire ne demande plus de nouvelle automatisation.
+- Équipe d'agents immobiliers · mission en sous-traitance : Un manager qui suit toute son équipe depuis un seul outil. On a construit l'outil de suivi : les dossiers de chaque agent, la gestion de chaque bien et l'avancement des ventes, au même endroit. Le manager revoit les dossiers de son équipe et voit où en sont les ventes, sans courir après l'information.
+- Bâtiment : une application de gestion des chantiers (planning des chantiers et devis) construite en sous-traitance pour une agence, chez une entreprise de traitement du bois. Pas encore de mission en direct dans le second œuvre.
+- Programme Opus Pilotes : 3 places pour le BTP second œuvre en Bretagne et Pays-de-la-Loire.
+Détails : https://opusadvisor.fr/cas-clients/
+
+## Questions fréquentes
+### Avec quels types d’entreprises travaillez-vous ?
+Surtout avec des organismes de formation, des entreprises de l'immobilier (agences, conciergeries) et le BTP second œuvre. Le point commun : du travail sur le terrain ou auprès des clients, et un administratif qui déborde. Dossiers, factures, relances, plannings, le tout ressaisi dans plusieurs outils. Si votre entreprise ne correspond pas à ce profil, on vous le dit dès le pré-audit.
+
+### Faut-il changer de logiciel ?
+Pas forcément. Si vos logiciels font l'affaire, on les garde : on corrige leur paramétrage, on les relie au reste (tableurs, mails, banque, planning) et, si besoin, on ajoute une application centrale plus simple à utiliser. S'ils sont inadaptés, ou si vous partez de zéro, on construit le système complet avec vous. On ne revend aucun logiciel. Si on vous conseille d'en changer, on n'y gagne rien.
+
+### Combien ça coûte ?
+Chaque étape a son prix, affiché sur la page Services et tarifs (https://opusadvisor.fr/services/) : Pré-audit : gratuit ; Diagnostic : 2 500 € ; Mise en œuvre : à partir de 5 500 € ; Gardien du système : 400 à 1 500 € par mois, sans engagement. La même page donne le total sur un an et sur deux ans (https://opusadvisor.fr/services/#total) pour une entreprise d'une dizaine de personnes. Avant la mise en œuvre, le diagnostic chiffre ce que le système doit vous faire gagner : vous comparez, puis vous décidez. Pour voir clair avant même le diagnostic, commencez par le pré-audit : si une mission ne vaut pas le coup pour vous, on vous le dit. Si vous voulez seulement un avis écrit et chiffré sur vos outils, l'Audit Stack coûte 990 €. L'Audit Stack peut aussi être financé. Avec notre partenaire Calipso Formation, organisme certifié Qualiopi, il se déroule sous forme de formation : selon votre statut, l'AGEFICE, le FAFCEA ou votre OPCO peut en prendre tout ou partie en charge. Voir comment (https://opusadvisor.fr/services/#financement).
+
+### Combien de temps avant de voir des résultats ?
+L'objectif : vous rendre 10 heures par semaine une fois le système en place. Le diagnostic chiffre le gain attendu pour votre entreprise, et on le mesure ensuite avec vous, sur vos chiffres. Dans le détail : le diagnostic est livré 2 à 3 semaines après le cadrage ; la mise en œuvre prend 4 à 10 semaines selon ce qu'il y a à installer ; les premiers gains se mesurent dès la deuxième semaine de mise en œuvre. Si on ne peut pas chiffrer le gain au départ, on ne s'engage pas.
+
+### Je ne suis pas à l'aise avec l'informatique. Il va falloir apprendre 10 outils ?
+Non, on fait le contraire. Le système est construit pour les personnes qui l'utilisent. Ce que vous savez déjà utiliser reste (votre logiciel, Excel, vos mails, WhatsApp), et ce qu'on ajoute est fait pour être simple : un seul écran à ouvrir au lieu de cinq. On forme la personne qui gère l'administratif en 2 heures, et les équipes en 1 heure. La documentation reste chez vous.
+
+### Et la facturation électronique, vous gérez ?
+Oui, on l'aborde à chaque mission. Depuis septembre 2026, toutes les entreprises doivent pouvoir recevoir des factures électroniques. En septembre 2027, les PME devront aussi les émettre. Un système propre se prépare en 2 à 3 mois : plus vous attendez, plus la mise en conformité coûtera cher dans l'urgence. Pour savoir où vous en êtes, faites le diagnostic gratuit (https://opusadvisor.fr/diagnostic-facture-electronique/) : 7 questions, 2 minutes, sans laisser votre email. La veille réglementaire de votre secteur est comprise dans le Gardien du système.
+
+### Et si Enzo n'est pas disponible, ou si vous disparaissez dans 2 ans ?
+Votre système continue de tourner. Gwendoline, associée, est en appui sur tous les projets : si vous l'acceptez, elle a aussi accès aux sauvegardes de votre système. Et pour qu'il tienne même sans nous, on prend quatre engagements : des scénarios simples, documentés un par un, qui envoient une alerte quand ils échouent, et qu'un autre prestataire peut reprendre ; une documentation complète remise à votre équipe à la fin de la mise en œuvre ; la formation des personnes qui utilisent le système au quotidien ; tous les comptes et tous les outils restent à votre nom, jamais au nôtre. Le Gardien est sans engagement, sauf la formule Premium (12 mois). Vous le gardez tant qu'il vous sert.
+
+### Vous pouvez travailler avec mon expert-comptable ?
+Oui, et c'est même souvent une bonne idée. On se partage le travail : votre expert-comptable garde la comptabilité et le pilotage financier, on s'occupe des outils et de la façon dont ils s'enchaînent au quotidien.
+
+### Audit Stack ou diagnostic : lequel choisir ?
+L'Audit Stack (990 €, 10 jours ouvrés) porte sur vos outils : vous recevez une recommandation pour chacun, l'ajouter, le remplacer ou le relier. Le diagnostic (2 500 €, 2 à 3 semaines) porte sur toute l'entreprise : entretiens avec l'équipe, circuit des devis et des factures, puis un plan chiffré présenté en direct. Si vous comptez faire construire un système, prenez le diagnostic.
+
+### Peut-on s'arrêter après le diagnostic ?
+Oui. Chaque étape se décide séparément. Le plan vous appartient : vous pouvez l'appliquer vous-même ou le confier à quelqu'un d'autre.
+
+### Que comprend le prix de la mise en œuvre ?
+La construction du système prévu au diagnostic, les tests sur vos vrais dossiers, la formation de l'équipe et la documentation. Les abonnements aux outils (Make, Airtable…) sont en plus : ils sont à votre nom et vous les payez à l'éditeur, sans marge de notre part.
+
+### Faut-il ajouter la TVA à ces prix ?
+Non. La TVA ne s'applique pas (article 293 B du CGI) : le prix affiché est le prix payé.
+
+### Le Gardien est-il obligatoire ?
+Non. Sans lui, votre système continue de tourner, les comptes restent à votre nom et la documentation permet à un autre prestataire de le reprendre. Avec lui, on surveille les automatisations, on répare en cas de panne, et 2 à 4 heures d'évolutions sont comprises chaque mois, à partir de 400 €.
+
+### Les dossiers de financement partent-ils vraiment tout seuls ?
+Leur préparation, oui : la convention, le programme et le certificat de réalisation se remplissent avec les informations déjà saisies. L'envoi dépend du financeur. S'il accepte les dossiers par mail, le système les envoie. Les dossiers OPCO se déposent sur l'extranet de chaque OPCO : votre équipe les y dépose, déjà complets.
+
+### Est-ce que ça aide pour Qualiopi et pour le BPF ?
+Oui, pour la préparation. Émargements, évaluations et certificats se rangent dans le dossier de la session au moment où ils sont produits. Les heures, les stagiaires et les produits se comptent au fil de l'année. La déclaration du BPF et les réponses à l'auditeur restent à votre charge. Pour les préparer : les documents demandés à l'audit Qualiopi (https://opusadvisor.fr/articles/documents-obligatoires-qualiopi/) et le BPF, cadre par cadre (https://opusadvisor.fr/articles/bilan-pedagogique-et-financier/).
+
+### Qui garde les données de nos stagiaires ?
+Vous. Les outils qu'on installe (Airtable, Make…) sont ouverts au nom de votre organisme, et les données y restent. Si on arrête de travailler ensemble, vous gardez les comptes, les données et la documentation.
+
+### On garde notre channel manager ou notre logiciel de transaction ?
+Oui, s'il fait l'affaire. Beds24, Smoobu, Lodgify, Apimo, Hektor ou Netty continuent de gérer vos réservations ou vos mandats, et le système part de leurs données. Un point à vérifier au départ : l'accès à ces données dépend de l'éditeur et de votre abonnement. On ne revend aucun logiciel. Si on vous conseille d'en changer, on n'y gagne rien.
+
+### Chaque propriétaire a son contrat. Un seul traitement peut-il tous les facturer ?
+Oui. Le taux de commission et les règles de chaque contrat sont notés dans la fiche du propriétaire, et le traitement les applique. Les factures se créent en brouillon : quelqu'un les valide avant l'envoi. C'est en place chez Madame Conciergerie (https://opusadvisor.fr/cas-clients/#conciergerie), qui avait une automatisation par propriétaire. Il n'en reste qu'une pour tous.
+
+### On a déjà un système, monté par quelqu'un d'autre. Vous le reprenez ?
+Oui. On l'a fait pour Madame Conciergerie (https://opusadvisor.fr/cas-clients/#conciergerie) : ses applications Softr ont été refaites et ses automatisations revues. Depuis septembre 2025, on en assure la maintenance et les évolutions.
+
+## Outils gratuits
+- [Calcul de marge chantier](https://opusadvisor.fr/outils/calcul-marge-chantier/): Déboursé sec, prix de revient, marge brute, bénéfice net et prix de vente à pratiquer pour gagner ce que vous visez.
+- [Calcul du coût horaire de main-d'œuvre](https://opusadvisor.fr/outils/calcul-cout-horaire-main-doeuvre/): Ce que coûte vraiment une heure de compagnon (salaire chargé, indemnités, véhicule, heures facturées) et le taux horaire à facturer.
+- [Indice BT01 et révision de prix](https://opusadvisor.fr/outils/indice-bt01/): Dernières valeurs des index BT publiés par l'INSEE, mises à jour automatiquement, et calcul de la révision d'un prix entre deux mois.
+- [Calcul des pénalités de retard](https://opusadvisor.fr/outils/calcul-penalites-de-retard/): Pénalités dues sur une facture payée en retard entre professionnels, au taux en vigueur à l'échéance, avec l'indemnité de 40 €.
+- [Calcul de la retenue de garantie](https://opusadvisor.fr/outils/calcul-retenue-de-garantie/): Montant de la retenue de garantie sur un marché de travaux, sur le HT ou le TTC, avec sa date de libération.
+- [Calcul d’une facture de situation](https://opusadvisor.fr/outils/calcul-situation-de-travaux/): Montant d’une situation de travaux à partir de l’avancement cumulé : HT, TVA, retenue de garantie et net à payer.
+
+## Articles
+- [Bilan pédagogique et financier 2027 : date, cadres et subrogation](https://opusadvisor.fr/articles/bilan-pedagogique-et-financier/): Bilan pédagogique et financier 2027 : date limite, cadres, sous-traitance et effet de la fin de la subrogation. Remplir le BPF sans rien reconstituer.
+- [PV de réception de travaux : modèle, sous-traitant et dates clés](https://opusadvisor.fr/articles/pv-reception-travaux/): PV de réception de travaux : modèle commenté pour l'entreprise, réserves, sous-traitant, et les dates que la réception fixe (retenue, garanties).
+- [Taxe de séjour Airbnb et Booking : qui déclare en conciergerie](https://opusadvisor.fr/articles/declarer-taxe-de-sejour-airbnb/): Comment déclarer la taxe de séjour Airbnb, Booking ou en direct : qui collecte, qui déclare, quand, et comment le préparer par collectivité en conciergerie.
+- [Carte G conciergerie : quand elle s'impose et ce qu'elle change](https://opusadvisor.fr/articles/carte-g-conciergerie/): Carte G conciergerie : qui doit l'avoir, ce que dit la loi Hoguet, et ce que chaque montage change aux loyers, à la facture et au relevé du propriétaire.
+- [Registre des mandats immobilier : règles et version électronique](https://opusadvisor.fr/articles/registre-des-mandats-immobilier/): Registre des mandats immobilier : règles de tenue, numéro reporté sur le mandat, version électronique, conservation et risque de nullité, textes à l'appui.
+- [Application pointage chantier : quoi exiger, quand Excel suffit](https://opusadvisor.fr/articles/application-pointage-chantier/): Application pointage chantier : ce que doit relever chaque heure pour la paie et la marge, quand Excel suffit et ce que dit le Code du travail.
+- [Relance devis : modèles, délais et devis expiré dans le BTP](https://opusadvisor.fr/articles/relance-devis-btp/): Relance de devis sans réponse : modèles de mail, SMS et appel, quand relancer, quand s'arrêter et comment refaire le prix d'un devis expiré.
+- [Facturation électronique en agence immobilière : vos agents aussi](https://opusadvisor.fr/articles/facturation-electronique-agence-immobiliere/): Facturation électronique en agence immobilière : recevoir les factures des agents, les rapprocher des ventes, déclarer les honoraires des particuliers.
+- [Automatiser sa conciergerie : par où commencer après le PMS](https://opusadvisor.fr/articles/automatiser-sa-conciergerie/): Automatiser sa conciergerie : ce que le PMS laisse à la main et par où commencer, de la facture prestataire au relevé du propriétaire.
+- [Documents obligatoires Qualiopi : les preuves par critère](https://opusadvisor.fr/articles/documents-obligatoires-qualiopi/): Documents obligatoires Qualiopi : le dossier transmis au certificateur, les preuves de chaque critère depuis novembre 2026 et comment les ranger par session.
+- [Facture d'un organisme de formation sans TVA : modèle commenté](https://opusadvisor.fr/articles/facture-organisme-de-formation-sans-tva/): Facture d'un organisme de formation sans TVA : mentions obligatoires, mention d'exonération, franchise ou exonération, et facture OPCO avec reste à charge.
+- [Retenue de garantie : suivre et réclamer vos 5 % à temps](https://opusadvisor.fr/articles/suivi-retenue-de-garantie/): Retenue de garantie : quand elle doit vous être rendue en marché privé ou public, comment suivre chaque échéance et quoi envoyer au client.
+- [Certificat de réalisation formation : le modèle commenté](https://opusadvisor.fr/articles/certificat-de-realisation-formation/): Certificat de réalisation : modèle du ministère commenté champ par champ, calcul des heures, absences, durée de conservation et envoi à l'OPCO ou au client.
+- [Délai de conservation des documents d'un organisme de formation](https://opusadvisor.fr/articles/conservation-documents-organisme-de-formation/): Émargements, conventions, factures : durée de conservation et point de départ selon l'État, le CPF, les OPCO et le Code de commerce, avec les textes 2026.
+- [Audit de surveillance Qualiopi : indicateurs, durée et preuves](https://opusadvisor.fr/articles/audit-de-surveillance-qualiopi/): Audit de surveillance Qualiopi : indicateurs vérifiés, durée selon votre chiffre d'affaires, cas sur site et preuves à retrouver depuis novembre 2026.
+- [Organisme de formation : facturation électronique et TVA exonérée](https://opusadvisor.fr/articles/facturation-electronique-organisme-formation/): Organisme de formation exonéré, mixte ou taxable : ce que la facturation électronique impose depuis septembre 2026, avec les textes officiels.
+- [Automatisation d'un organisme de formation : par où commencer](https://opusadvisor.fr/articles/automatisation-organisme-de-formation/): Automatiser les rappels de session, les convocations et les documents d'un organisme de formation : ce que fait déjà votre logiciel et par quoi commencer.
+- [Fin de la subrogation OPCO : qui facturer depuis octobre 2026](https://opusadvisor.fr/articles/fin-subrogation-opco-organisme-formation/): Subrogation OPCO depuis octobre 2026 : qui facturer selon l'OPCO et le dossier, et comment suivre paiements et relances dans votre organisme.
+- [Marge prévue contre marge réelle : suivre un chantier BTP](https://opusadvisor.fr/articles/marge-chantier-suivi-reel/): Comparer la marge prévue et la marge réelle d'un chantier BTP : tableau poste par poste, lecture des écarts, et quand faire le point avant la fin.
+- [L'IA dans le BTP : inutile tant que vos données sont en vrac](https://opusadvisor.fr/articles/ia-btp-donnees-propres/): Une étude 2026 sur 621 entreprises du BTP le confirme : le frein n°1 à l'IA, c'est la qualité des données. Pourquoi il faut ranger avant d'automatiser.
+- [Sous-traitance BTP : paiement direct et autoliquidation de TVA](https://opusadvisor.fr/articles/sous-traitance-btp-paiement-direct/): Sous-traitant BTP impayé : action directe ou paiement direct auprès du maître d'ouvrage (loi de 1975), et mention d'autoliquidation de TVA sur vos factures.
+- [Temps administratif des artisans du BTP : 13 h par semaine](https://opusadvisor.fr/articles/temps-administratif-artisans-btp/): Une étude d'avril 2026 chiffre à 13 h 21/semaine le temps administratif d'un patron du bâtiment. Où il part, et comment en récupérer la moitié.
+- [Pénurie de main-d'œuvre dans le BTP : garder vos bons ouvriers](https://opusadvisor.fr/articles/penurie-main-doeuvre-organisation/): Recrutements en baisse de 16 % dans le BTP en 2026, profils qualifiés introuvables. Garder vos bons gars se joue surtout sur l'organisation des chantiers.
+- [MaPrimeRénov' 2026 : ce qui change pour les dossiers des artisans](https://opusadvisor.fr/articles/maprimerenov-2026/): MaPrimeRénov' a changé quatre fois en 2026, jusqu'au passage des pompes à chaleur aux primes CEE en décembre. Pour l'artisan, le coût, c'est le dossier.
+- [Facturation électronique 2026-2027 : où en sont les TPE du BTP](https://opusadvisor.fr/articles/facturation-electronique-2026/): Facturation électronique : depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir ses factures, et les PME les émettront en 2027. Quoi préparer.
+- [Facture impayée dans le BTP : modèles de relance et séquence](https://opusadvisor.fr/articles/relances-automatiques-impayes-btp/): Modèles de relance de facture impayée pour le BTP : rappel, relance par mail, dernier rappel avant mise en demeure, et la séquence pour les automatiser.
+- [Logiciel BTP second œuvre : s'équiper sans ERP, 200 à 500 €/mois](https://opusadvisor.fr/articles/automatiser-sans-erp/): Quel logiciel pour le second œuvre, et faut-il un ERP ? Le plus souvent, 200 à 500 €/mois d'outils bien reliés couvrent 90 % du besoin. Pourquoi, et comment.
+- [Comment on diagnostique une boîte du second œuvre en 3 semaines](https://opusadvisor.fr/articles/diagnostic-operationnel-pme/): Les cabinets facturent un audit 15 à 30 000 € sur 2-3 mois. Notre méthode tient en 3 semaines pour 2 500 €. Ce qu'on regarde et pourquoi ça suffit.
+- [Appli de suivi de chantier sur mesure : quand ça vaut le coup](https://opusadvisor.fr/articles/applications-glide/): Glide, Softr, Bubble : une application de suivi de chantier sur mesure est utile dans 3 cas précis. Comment le savoir avant d'y mettre 5 000 à 15 000 €.
+
+## À propos
+- [Équipe](https://opusadvisor.fr/equipe/): Enzo Monnier (fondateur, ancien développeur, il code lui-même les systèmes) et Gwendoline (associée).
+- [Consultant à Rennes](https://opusadvisor.fr/consultant-rennes/): installés à Vannes, déplacements sur site pendant les missions à moins de deux heures de Rennes (Bretagne, Pays-de-la-Loire) ; pré-audit en visio partout en France.
+- Contact : enzo@opusadvisor.fr
