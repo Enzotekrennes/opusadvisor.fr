@@ -242,11 +242,11 @@ On ne revend aucun logiciel. Si on vous conseille d'en changer, on n'y gagne rie
     question: 'Chaque propriétaire a son contrat. Un seul traitement peut-il tous les facturer ?',
     answer: `Oui. Le taux de commission et les règles de chaque contrat sont notés dans la fiche du propriétaire, et le traitement les applique. Les factures se créent en brouillon : quelqu'un les valide avant l'envoi.
 
-C'est en place chez [une conciergerie](/cas-clients/#conciergerie), qui avait une automatisation par propriétaire. Il n'en reste qu'une pour tous.`,
+C'est en place chez [Madame Conciergerie](/cas-clients/#conciergerie), qui avait une automatisation par propriétaire. Il n'en reste qu'une pour tous.`,
   },
   {
     question: "On a déjà un système, monté par quelqu'un d'autre. Vous le reprenez ?",
-    answer: `Oui. On l'a fait pour [une conciergerie](/cas-clients/#conciergerie) : ses applications Softr ont été refaites et ses automatisations revues.
+    answer: `Oui. On l'a fait pour [Madame Conciergerie](/cas-clients/#conciergerie) : ses applications Softr ont été refaites et ses automatisations revues.
 
 Depuis septembre 2025, on en assure la maintenance et les évolutions.`,
   },

@@ -23,7 +23,7 @@ Calipso Formation est aussi partenaire : avec elle, l'Audit Stack peut se dérou
 ### Immobilier et conciergerie (`/secteurs/immobilier/`)
 Lecteur : gérant de conciergerie de location courte durée, ou responsable d'une petite équipe d'agents immobiliers.
 Ce qui lui coûte du temps : synchronisation des réservations, planning des ménages, documents voyageurs, facturation et relevés des propriétaires, taxe de séjour, suivi des mandats, pilotage des agents.
-Preuves réelles publiées : une conciergerie dont on a repris tout le système de gestion (applications Softr refaites, automatisations revues, dont la facturation de tous les propriétaires par une seule automatisation) et qu'on maintient depuis septembre 2025, une équipe d'agents suivie depuis un seul outil (sans nom ni chiffre). Ne pas résumer la conciergerie à « une seule automatisation de facturation ».
+Preuves réelles publiées : Madame Conciergerie (location courte durée à Rennes, cas « conciergerie », nommée depuis le 2026-12-25), dont on a repris tout le système de gestion (applications Softr refaites, automatisations revues, dont la facturation de tous les propriétaires par une seule automatisation) et qu'on maintient depuis septembre 2025, une équipe d'agents suivie depuis un seul outil (sans nom ni chiffre). Ne pas résumer Madame Conciergerie à « une seule automatisation de facturation ».
 
 ### BTP second œuvre (`/secteurs/btp/`)
 Lecteur : patron d'une entreprise d'électricité, plomberie, CVC, menuiserie, peinture, de 8 à 60 collaborateurs et plus (jamais « 8-25 »).
@@ -58,7 +58,7 @@ Ne jamais présenter l'intelligence artificielle comme le cœur de l'offre, et n
 ## Ce qu'on ne fait jamais
 
 - Inventer un chiffre, un client, un témoignage, une étude ou une citation. Tout chiffre a une source réelle citée en bas d'article.
-- Nommer un client.
+- Nommer un client, sauf Calipso Formation et Madame Conciergerie, et seulement pour leur cas publié.
 - Promettre un résultat chiffré pour le lecteur (« vous gagnerez 12 h ») sans le présenter comme un ordre de grandeur sourcé.
 - Donner un avis juridique ou fiscal tranché : on explique la règle, on cite le texte officiel, on renvoie au professionnel compétent quand il y a un enjeu.
 

@@ -99,7 +99,7 @@ export default function CasClientsPage() {
         <PageHero
           titleId="cases-page-title"
           title="Ce qu'on a mis en place chez nos clients."
-          lede="Trois missions récentes, dans la formation et l'immobilier. Calipso Formation, devenue partenaire, est nommée. Les deux autres clients restent confidentiels ; on peut entrer dans le détail pendant le pré-audit."
+          lede="Trois missions récentes, dans la formation et l'immobilier : Calipso Formation (devenue partenaire), Madame Conciergerie et une équipe d'agents immobiliers dont le nom reste confidentiel. On peut entrer dans le détail pendant le pré-audit."
         />
 
         <CaseStories id="stories-title" title="Trois missions, trois problèmes concrets" cases={cases} tone="ground" />

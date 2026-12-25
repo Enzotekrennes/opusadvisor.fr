@@ -10,13 +10,13 @@ export const dynamic = 'force-static';
 // Date de la dernière modification réelle du contenu de chaque page. À mettre à jour quand on
 // modifie une page : une date qui change à chaque mise en ligne finit ignorée par Google.
 const PAGES: { path: string; updated: string; changeFrequency: 'weekly' | 'monthly' | 'yearly'; priority: number }[] = [
-  { path: '/', updated: '2026-12-24', changeFrequency: 'weekly', priority: 1.0 },
+  { path: '/', updated: '2026-12-25', changeFrequency: 'weekly', priority: 1.0 },
   { path: '/services/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/secteurs/', updated: '2026-11-17', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/secteurs/', updated: '2026-12-25', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/secteurs/formation/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/secteurs/immobilier/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/secteurs/immobilier/', updated: '2026-12-25', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/secteurs/btp/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.8 },
-  { path: '/cas-clients/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/cas-clients/', updated: '2026-12-25', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/equipe/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.6 },
   { path: '/contact/', updated: '2026-11-29', changeFrequency: 'monthly', priority: 0.8 },
   { path: '/outils/', updated: '2026-12-24', changeFrequency: 'monthly', priority: 0.8 },
