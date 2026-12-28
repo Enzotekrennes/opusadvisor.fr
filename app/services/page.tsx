@@ -51,7 +51,7 @@ const offersJsonLd = {
   itemListElement: [
     offer('Pré-audit gratuit', '30 minutes en visio pour repérer 3 points de friction dans vos outils. Sans engagement.', '/contact/', { price: '0' }),
     offer('Audit Stack', 'Cartographie de vos outils et recommandation pour chacun, livrée en 10 jours ouvrés.', '/services/#audit-stack', { price: '990' }),
-    offer('Diagnostic opérationnel', 'Plan chiffré en 2 à 3 semaines, avec le gain attendu.', '/services/#diagnostic', { price: '2500' }),
+    offer('Diagnostic opérationnel', 'Plan chiffré en 2 à 3 semaines, avec le gain attendu. 1 000 € déduits si vous signez la mise en œuvre.', '/services/#diagnostic', { price: '2500' }),
     offer('Mise en œuvre', 'Construction du système défini au diagnostic, formation de l’équipe et documentation, en 4 à 10 semaines.', '/services/#implementation', {
       priceSpecification: { '@type': 'PriceSpecification', minPrice: 5500, priceCurrency: 'EUR' },
     }),

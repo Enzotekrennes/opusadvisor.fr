@@ -11,7 +11,7 @@ import { WindowCards } from '@/components/sections/WindowCards';
 import { HomeClose } from '@/components/sections/HomeClose';
 import sections from '@/components/sections/sections.module.css';
 import inner from '@/components/sections/inner.module.css';
-import { priceExample } from '@/lib/method';
+import { pilotPrice, priceExample } from '@/lib/method';
 
 interface ServiceData {
   id: string;
@@ -77,7 +77,7 @@ const services: ServiceData[] = [
       'Une restitution en direct avec votre équipe',
     ],
     price: '2 500 €',
-    priceNote: 'TVA non applicable · art. 293 B CGI',
+    priceNote: '1 000 € déduits si vous signez la mise en œuvre · TVA non applicable, art. 293 B CGI',
     duration: '2 à 3 semaines',
   },
   {
@@ -108,8 +108,9 @@ const services: ServiceData[] = [
       "Quelqu'un qui connaît votre système reste disponible. On fait un point chaque mois, on surveille les automatisations, on répare si quelque chose casse et on ajoute ce qui manque au fil de l'eau. Vous m'écrivez directement, sans ticket ni centre d'appel.",
     deliverables: [
       'La surveillance des automatisations, avec une alerte en cas de panne',
+      'Une réponse sous un jour ouvré si quelque chose casse',
       'Un point par mois, en visio de 30 minutes ou par écrit',
-      "2 à 4 heures d'évolutions comprises chaque mois",
+      "2 à 4 heures d'évolutions comprises chaque mois, le reste sur devis",
       'Un accès direct par mail et WhatsApp',
       'La documentation tenue à jour',
     ],
@@ -280,6 +281,11 @@ const TotalTable: React.FC = () => (
           <td>0&nbsp;€</td>
         </tr>
         <tr>
+          <th scope="row">Part du diagnostic déduite</th>
+          <td>−{priceExample.credit}</td>
+          <td>0&nbsp;€</td>
+        </tr>
+        <tr>
           <th scope="row">
             Gardien du système
             <small>12 mois à {priceExample.guardianPerMonth}</small>
@@ -404,7 +410,7 @@ export const ServicesView: React.FC<{ faq: React.ReactNode }> = ({ faq }) => {
               key: 'pilotes',
               label: 'Programme pilote · 3 places',
               title: 'Opus Pilotes : construisez la première version avec nous',
-              text: 'Pour le BTP : trois entreprises du second œuvre, 40 % moins cher que le tarif normal, avec un accès direct. En échange, on documente ensemble ce qui marche.',
+              text: `Pour le BTP : trois entreprises du second œuvre, à partir de ${pilotPrice.from} au lieu de ${pilotPrice.catalogue}, avec un accès direct. En échange, on documente ensemble ce qui marche.`,
               href: '/cas-clients#programme-pilote',
             },
             {
