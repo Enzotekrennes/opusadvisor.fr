@@ -14,6 +14,14 @@ Le point commun : du travail sur le terrain ou auprès des clients, et un admini
 Si votre entreprise ne correspond pas à ce profil, on vous le dit dès le pré-audit.`,
   },
   {
+    question: "Dans quels cas n'a-t-on pas besoin de vous ?",
+    answer: `Quand un logiciel de votre métier couvre déjà l'essentiel et que votre équipe ne ressaisit presque rien. Dans ce cas, bien le paramétrer suffit, et l'éditeur peut vous y aider.
+
+Pareil si vous avez peu de dossiers, ou une seule tâche pénible par mois : le temps gagné ne rembourserait pas la mission.
+
+On regarde ça ensemble au pré-audit, et on vous dit franchement si on peut vous être utile.`,
+  },
+  {
     question: 'Faut-il changer de logiciel ?',
     answer: `Pas forcément. Si vos logiciels font l'affaire, on les garde : on corrige leur paramétrage, on les relie au reste (tableurs, mails, banque, planning) et, si besoin, on ajoute une application centrale plus simple à utiliser.
 
@@ -26,7 +34,7 @@ On ne revend aucun logiciel. Si on vous conseille d'en changer, on n'y gagne rie
     answer: `Chaque étape a son prix, affiché sur la [page Services et tarifs](/services/) :
 
 - **Pré-audit** : gratuit ;
-- **Diagnostic** : 2 500 € ;
+- **Diagnostic** : 2 500 €, dont 1 000 € déduits si vous signez la mise en œuvre ;
 - **Mise en œuvre** : à partir de 5 500 € ;
 - **Gardien du système** : 400 à 1 500 € par mois, sans engagement.
 
@@ -75,7 +83,7 @@ Et pour qu'il tienne même sans nous, on prend quatre engagements :
 - la formation des personnes qui utilisent le système au quotidien ;
 - tous les comptes et tous les outils restent à votre nom, jamais au nôtre.
 
-Le Gardien est sans engagement, sauf la formule Premium (12 mois). Vous le gardez tant qu'il vous sert.`,
+Avec le Gardien, on répond sous un jour ouvré en cas de panne. Il est sans engagement, sauf la formule Premium (12 mois) : vous le gardez tant qu'il vous sert.`,
   },
   {
     question: 'Vous pouvez travailler avec mon expert-comptable ?',
@@ -93,7 +101,7 @@ export const faqsServices: Faq[] = [
 
 Le diagnostic (2 500 €, 2 à 3 semaines) porte sur toute l'entreprise : entretiens avec l'équipe, circuit des devis et des factures, puis un plan chiffré présenté en direct.
 
-Si vous comptez faire construire un système, prenez le diagnostic.`,
+Si vous comptez faire construire un système, prenez le diagnostic : 1 000 € sont déduits de la mise en œuvre si vous la signez.`,
   },
   {
     question: "Peut-on s'arrêter après le diagnostic ?",
@@ -115,7 +123,21 @@ Les abonnements aux outils (Make, Airtable…) sont en plus : ils sont à votre 
     question: 'Le Gardien est-il obligatoire ?',
     answer: `Non. Sans lui, votre système continue de tourner, les comptes restent à votre nom et la documentation permet à un autre prestataire de le reprendre.
 
-Avec lui, on surveille les automatisations, on répare en cas de panne, et 2 à 4 heures d'évolutions sont comprises chaque mois, à partir de 400 €.`,
+Avec lui, on surveille les automatisations, on répare en cas de panne, et 2 à 4 heures d'évolutions sont comprises chaque mois, à partir de 400 €. En cas de panne, on vous répond sous un jour ouvré.
+
+Une demande qui dépasse ces heures fait l'objet d'un devis à part, que vous validez avant qu'on commence.`,
+  },
+  {
+    question: 'Qui signe le contrat, et qui fait le travail ?',
+    answer: `Enzo Monnier, pour les deux. Il signe le contrat avec son entreprise individuelle, il en répond, et c'est lui qui construit votre système.
+
+Gwendoline, associée, est en appui sur tous les projets, avec sa propre entreprise individuelle. Votre interlocuteur reste Enzo du pré-audit au Gardien.`,
+  },
+  {
+    question: 'Où sont stockées nos données ?',
+    answer: `Dans vos outils, sur vos comptes. Les systèmes qu'on installe (Airtable, Make, Softr, Supabase…) sont ouverts au nom de votre entreprise, et vos données y restent.
+
+Aucune donnée de client n'est stockée sur le serveur de ce site. Le pays où chaque outil héberge vos données dépend de son éditeur : on le vérifie avec vous avant de le choisir.`,
   },
 ];
 
@@ -138,6 +160,12 @@ On connaît votre vocabulaire (CCTP, DPGF, situation, retenue de garantie, MaPri
 Si votre boîte ne correspond pas à ce profil, on vous le dit dès le premier appel.`,
   },
   {
+    question: 'Qui signe le contrat, et qui fait le travail ?',
+    answer: `Enzo Monnier, pour les deux. Il signe le contrat avec son entreprise individuelle, il en répond, et c'est lui qui construit votre système.
+
+Gwendoline, associée, est en appui sur tous les projets, avec sa propre entreprise individuelle. Votre interlocuteur reste Enzo du pré-audit au Gardien.`,
+  },
+  {
     question: "J'utilise déjà Batappli (ou Tolteck, Obat, EBP). Il faut que je change ?",
     answer: `Pas forcément. Si votre logiciel fait l'affaire, on le garde : on corrige son paramétrage, on le relie au reste (Excel, WhatsApp, la banque, le planning) et, si besoin, on ajoute une application centrale où se retrouvent vos chantiers.
 
@@ -147,11 +175,11 @@ On ne revend aucun logiciel. Si on vous conseille d'en changer, on n'y gagne rie
   },
   {
     question: 'Combien ça coûte, au total, de refaire mon système ?',
-    answer: `Ça dépend surtout de la taille de votre boîte. Trois cas typiques :
+    answer: `Ça dépend surtout de la taille de votre boîte. Trois cas typiques, une fois déduits les 1 000 € du diagnostic qu'on retire de la mise en œuvre :
 
-- **8 à 12 personnes** : Diagnostic 2 500 € + Mise en œuvre 5 500 € + Gardien 400 €/mois sans engagement. Sur deux ans, comptez environ 17 600 € au total.
-- **15 à 25 personnes** : Diagnostic 2 500 € + Mise en œuvre 9 000 € + Gardien 600 €/mois. Sur deux ans, environ 26 000 €.
-- **PME de 30 à 60+ personnes, plusieurs agences** : Diagnostic Premium 4 500 € + Mise en œuvre 25 000 € + Gardien Premium 1 500 €/mois, avec engagement de 12 mois. Sur deux ans, environ 65 000 €.
+- **8 à 12 personnes** : Diagnostic 2 500 € + Mise en œuvre 5 500 € + Gardien 400 €/mois sans engagement. Sur deux ans, comptez environ 16 600 € au total.
+- **15 à 25 personnes** : Diagnostic 2 500 € + Mise en œuvre 9 000 € + Gardien 600 €/mois. Sur deux ans, environ 25 000 €.
+- **PME de 30 à 60+ personnes, plusieurs agences** : Diagnostic Premium 4 500 € + Mise en œuvre 25 000 € + Gardien Premium 1 500 €/mois, avec engagement de 12 mois. Sur deux ans, environ 64 500 €.
 
 Pour voir clair avant de vous engager, commencez par le pré-audit, gratuit. Si vous voulez seulement un avis écrit et chiffré sur vos outils, l'Audit Stack coûte 990 €. Si vous êtes artisan, il peut être financé par le FAFCEA, avec notre partenaire Calipso Formation, organisme certifié Qualiopi : [voir comment](/services/#financement).`,
   },
@@ -194,7 +222,7 @@ Et pour qu'il tienne même sans nous, on prend quatre engagements :
 - la formation de vos collaborateurs (secrétaire, chefs d'équipe, chargé d'affaires) ;
 - tous les comptes et tous les outils restent à votre nom, jamais au nôtre.
 
-Le Gardien est sans engagement, sauf la formule Premium (12 mois). Vous le gardez tant qu'il vous sert.`,
+Avec le Gardien, on répond sous un jour ouvré en cas de panne. Il est sans engagement, sauf la formule Premium (12 mois) : vous le gardez tant qu'il vous sert.`,
   },
   {
     question: 'Vous pouvez travailler avec mon expert-comptable ?',
@@ -237,6 +265,12 @@ export const faqsImmobilier: Faq[] = [
 Un point à vérifier au départ : l'accès à ces données dépend de l'éditeur et de votre abonnement.
 
 On ne revend aucun logiciel. Si on vous conseille d'en changer, on n'y gagne rien.`,
+  },
+  {
+    question: 'Un logiciel de conciergerie ne suffit-il pas ?',
+    answer: `Si, tant que vous gérez peu de logements et que vos contrats se ressemblent. Gardez alors votre logiciel et paramétrez-le bien.
+
+On devient utile quand vous ressaisissez d'un outil à l'autre : des contrats différents selon les propriétaires, des factures de prestataires à répartir, des plannings de ménage tenus à part.`,
   },
   {
     question: 'Chaque propriétaire a son contrat. Un seul traitement peut-il tous les facturer ?',
