@@ -664,9 +664,9 @@
       },
       "serp": "Pages commerciales d'éditeurs (Orisha et Onaya, Divalto, Progib-Oslo Bâtiment, Tactidevis, SQI, Bulbiz, Winstox), chacune pour un profil (ERP de PME, devis et métré, artisan seul), sans comparatif indépendant ni prix. La requête arrive aujourd'hui sur penurie-main-doeuvre-organisation, en position 16, alors que l'article qui traite le choix du logiciel est automatiser-sans-erp. L'autocomplétion ne renvoie aucune suggestion sur cette graine."
     },
-    "status": "idea",
-    "reason": "Seule requête de la Search Console en position de gain (65 impressions, position 16, export du 2026-11-18). Plutôt qu'un nouvel article, on enrichit automatiser-sans-erp : titre et introduction sur le logiciel du second œuvre, puis une section par métier (électricité, plomberie et CVC, menuiserie, peinture). penurie-main-doeuvre-organisation lui envoie un lien avec cette ancre. Il faudra vérifier quelle page Google retient après la modification.",
-    "updatedAt": "2026-11-23"
+    "status": "published",
+    "reason": "Seule requête de la Search Console en position de gain (65 impressions, position 16, export du 2026-11-18). Plutôt qu'un nouvel article, on enrichit automatiser-sans-erp : titre et introduction sur le logiciel du second œuvre, puis une section par métier (électricité, plomberie et CVC, menuiserie, peinture). penurie-main-doeuvre-organisation lui envoie un lien avec cette ancre. Fait le 2026-11-29 : titre, introduction, section sur ce qu'un logiciel de second œuvre doit savoir faire et lien depuis penurie-main-doeuvre-organisation. Reste à vérifier dans la Search Console quelle page Google retient.",
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "btp-e-reporting-paiement",
@@ -696,9 +696,9 @@
       "gsc": null,
       "serp": "Impots.gouv (page et fiche 8 sur les données de paiement) et le BOFiP (BOI-TVA-DECLA-20-30-60) posent la règle : prestations de services à TVA exigible à l'encaissement, en B2B comme en B2C, statut « Encaissée » pour les factures électroniques, opérations autoliquidées exclues. Sur l'angle BTP, des pages récentes existent déjà (Compta-Online, Kalceo, KellyAssist, Orgavision, Myne, Lio-app) et se contredisent sur la façon de porter la retenue de garantie dans la facture. Ce qui manque : le circuit qui rapproche chaque encaissement de sa situation, jusqu'à la retenue rendue un an après la réception."
     },
-    "status": "idea",
-    "reason": "Une entreprise du second œuvre facture des prestations de services. Elle devra donc transmettre ses encaissements situation par situation, au plus tard en septembre 2027 pour les PME selon les sources consultées : c'est un rapprochement bancaire à automatiser, relié aux calculateurs de situation et de retenue de garantie. facturation-electronique-2026 ne parle pas de l'e-reporting. Avant rédaction, vérifier le diagnostic gratuit : il ne prévoit l'e-reporting que pour les ventes aux particuliers ou à l'étranger et contredirait l'article.",
-    "updatedAt": "2026-11-23"
+    "status": "validated",
+    "reason": "Une entreprise du second œuvre facture des prestations de services. Elle devra donc transmettre ses encaissements situation par situation, au plus tard en septembre 2027 pour les PME selon les sources consultées : c'est un rapprochement bancaire à automatiser, relié aux calculateurs de situation et de retenue de garantie. facturation-electronique-2026 ne parle pas de l'e-reporting. Le diagnostic gratuit prévoit déjà l'e-reporting des paiements pour les prestations de services : l'article doit dire la même chose que lib/einvoice/diagnostic.ts.",
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "btp-pv-reception-travaux",
@@ -845,8 +845,8 @@
       "serp": "Lodgify, Smoobu, Legalstart et Qonto traitent surtout la facture de séjour du propriétaire au voyageur. PriceLabs et info.fr parlent de modes de tarification (forfait, pourcentage). Seul Rentaplus décode une facture mensuelle de conciergerie, du point de vue du propriétaire. Il manque la facture vue de la conciergerie : commission, ménage et linge refacturés, débours, TVA selon le montage, et le relevé qui l'accompagne."
     },
     "reason": "Le lecteur facture chaque mois tous ses propriétaires, exactement ce que la conciergerie du cas réel fait en un seul traitement. L'article montre une facture ligne par ligne sans refaire le circuit d'automatisation (lien vers automatiser-sa-conciergerie) ni le montage juridique (lien vers l'article carte G validé). Les règles de TVA restent à citer au BOFiP, avec renvoi à l'expert-comptable.",
-    "status": "idea",
-    "updatedAt": "2026-12-01"
+    "status": "validated",
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "immobilier-tableau-de-bord-agence",
@@ -869,8 +869,8 @@
       "serp": "Toucan Toco (KPI immobiliers génériques, orientés investisseur), HubSpot (tableau de bord commercial tous secteurs), AgencyAnalytics (reporting marketing en anglais traduit), un mémoire universitaire sur un bailleur social. Aucune page ne part des mandats, des visites, des offres et des agents d'une petite agence de transaction, ni de l'endroit où ces données sont saisies."
     },
     "reason": "Le pilotage des agents est une tâche du profil, et le cas réel de l'équipe d'agents suivie depuis un seul outil (sans nom ni chiffre) en est la preuve. La demande ne tient qu'à deux suggestions, mais elles reviennent sur la plupart des expansions et la première page est faible. Il s'appuierait sur le registre des mandats validé.",
-    "status": "idea",
-    "updatedAt": "2026-12-01"
+    "status": "validated",
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "formation-convention-de-formation",
@@ -948,8 +948,8 @@
       "serp": "Centre Inffo (signature électronique et FOAD, cohérence documentaire au contrôle), Certiforma (modèle et guide), Filiz (orienté CFA), Appvizer, LearnyBox (générateur) et des PDF académiques. La question de la preuve en distanciel (relevé de connexion ou signature) reste sans réponse nette, et aucune page ne relie l'émargement au calcul des heures du certificat de réalisation ni aux exigences propres de chaque financeur."
     },
     "reason": "L'émargement est une tâche citée dans le profil et la pièce dont tout le reste dépend (heures réalisées, certificat, facturation). certificat-de-realisation-formation s'en sert comme source mais ne dit pas comment le tenir : l'article ferait l'amont, avec le cas réel où les documents se génèrent depuis le dossier.",
-    "status": "idea",
-    "updatedAt": "2026-12-01"
+    "status": "validated",
+    "updatedAt": "2026-12-28"
   },
   {
     "id": "formation-logiciel-organisme-formation",
