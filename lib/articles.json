@@ -1,5 +1,22 @@
 [
     {
+        "id": 37,
+        "slug": "tableau-de-bord-agence-immobiliere",
+        "title": "Tableau de bord d'agence immobilière : mandats, ventes, agents",
+        "description": "Tableau de bord d'agence immobilière : mandats, visites, offres, actes signés et échéances par agent, tirés de vos dossiers, sans compilation mensuelle.",
+        "imageSrc": "/images/Logo_1200x630.png",
+        "icon": "file-text",
+        "publishedAt": "2026-12-30",
+        "category": "Méthode",
+        "seoTitle": "Tableau de bord agence immobilière : mandats, ventes, agents",
+        "related": [
+            "registre-des-mandats-immobilier",
+            "facturation-electronique-agence-immobiliere",
+            "automatiser-sa-conciergerie"
+        ],
+        "tools": []
+    },
+    {
         "id": 36,
         "slug": "bilan-pedagogique-et-financier",
         "title": "Bilan pédagogique et financier 2027 : date, cadres et subrogation",
@@ -82,7 +99,7 @@
         "related": [
             "facturation-electronique-agence-immobiliere",
             "automatiser-sa-conciergerie",
-            "diagnostic-operationnel-pme"
+            "tableau-de-bord-agence-immobiliere"
         ],
         "tools": []
     },
