@@ -85,7 +85,7 @@ La jurisprudence n'est donc pas uniforme, en gestion surtout. Si une commission 
 
 ## Relier le registre au suivi des mandats de l'agence
 
-Votre outil de suivi ne remplace pas le registre, document réglementaire, mais il peut reprendre son numéro comme clé pour retrouver l'agent, le bien, l'échéance, la vente et la commission. Ce numéro relie aussi chaque facture de commission à sa vente, comme le montre [notre article sur la facturation électronique en agence immobilière](/articles/facturation-electronique-agence-immobiliere/).
+Votre outil de suivi ne remplace pas le registre, document réglementaire, mais il peut reprendre son numéro comme clé pour retrouver l'agent, le bien, l'échéance, la vente et la commission. C'est aussi lui qui permet de tirer des dossiers un [tableau de bord d'agence par mandat, vente et agent](/articles/tableau-de-bord-agence-immobiliere/), sans compilation en fin de mois. Ce numéro relie aussi chaque facture de commission à sa vente, comme le montre [notre article sur la facturation électronique en agence immobilière](/articles/facturation-electronique-agence-immobiliere/).
 
 En sous-traitance, nous avons construit pour une équipe d'agents immobiliers un outil de suivi des dossiers, des biens et des ventes ([cas publié](/cas-clients/)). Ce cas ne contient pas de registre des mandats. Le numéro du registre s'y ajouterait comme champ de la fiche dossier. Notre approche est décrite sur [notre page dédiée au suivi des mandats, des agents et des ventes en immobilier](/secteurs/immobilier/).
 

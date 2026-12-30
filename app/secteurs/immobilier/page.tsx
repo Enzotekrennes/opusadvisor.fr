@@ -73,7 +73,7 @@ export default function ImmobilierPage() {
       ]}
       demo={['conciergerie', 'agence']}
       cases={casesFor('immobilier')}
-      reading={{ title: 'À lire pour les conciergeries et les agences', slugs: ['automatiser-sa-conciergerie', 'registre-des-mandats-immobilier', 'declarer-taxe-de-sejour-airbnb', 'carte-g-conciergerie', 'facturation-electronique-agence-immobiliere'] }}
+      reading={{ title: 'À lire pour les conciergeries et les agences', slugs: ['automatiser-sa-conciergerie', 'registre-des-mandats-immobilier', 'declarer-taxe-de-sejour-airbnb', 'carte-g-conciergerie', 'facturation-electronique-agence-immobiliere', 'tableau-de-bord-agence-immobiliere'] }}
       faq={faqsImmobilier}
       ctaTitle="Combien de temps vous prend la fin de mois ?"
       ctaText="On regarde ensemble votre facturation des propriétaires ou le suivi de votre équipe, et ce qui peut se faire tout seul. 30 minutes en visio, gratuites."
