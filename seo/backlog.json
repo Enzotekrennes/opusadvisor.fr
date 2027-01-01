@@ -1168,5 +1168,336 @@
     "reason": "marge-chantier-suivi-reel (792 mots, sans FAQ) dit déjà ce qu'il faut remonter chantier par chantier : on l'enrichit des colonnes d'un tableau de suivi et de ses limites plutôt que de créer une page concurrente. Le lien vers le calculateur de marge et vers l'article de pointage validé suit.",
     "status": "idea",
     "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "immobilier-logiciel-conciergerie",
+    "keyword": "logiciel conciergerie",
+    "variants": [
+      "logiciel gestion conciergerie",
+      "logiciel conciergerie airbnb",
+      "logiciel conciergerie location saisonnière",
+      "logiciel conciergerie gratuit",
+      "meilleur logiciel conciergerie",
+      "logiciel pms conciergerie"
+    ],
+    "sector": "immobilier",
+    "intent": "comparatif",
+    "format": "comparatif",
+    "difficulty": "forte",
+    "businessFit": 3,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "logiciel conciergerie",
+        "logiciel conciergerie gratuit",
+        "logiciel conciergerie airbnb",
+        "logiciel conciergerie location saisonnière",
+        "logiciel gestion conciergerie",
+        "logiciel pms conciergerie",
+        "meilleur logiciel conciergerie"
+      ],
+      "gsc": null,
+      "serp": "Première page tenue par les éditeurs eux-mêmes (Guesty, Lodgify, Smoobu, Hostfully, RentalReady/GuestReady) et la page partenaires d'Airbnb, plus un guide de choix chez PriceLabs. Aucun comparatif indépendant, aucun ne dit ce que le PMS laisse à la main (règles de chaque contrat, factures prestataires, relevés propriétaires)."
+    },
+    "reason": "Lecteur exactement ciblé (gérant qui choisit ou change d'outil) ; requête forte retenue pour un atout précis : le cas publié Madame Conciergerie, dont on a repris tout le système, permet un comparatif par critères de gestion et non par fiches éditeurs. Distinct de immobilier-planning-menage-conciergerie (planning des ménages) et de la variante « logiciel facturation conciergerie » déjà rattachée à immobilier-facture-conciergerie.",
+    "status": "idea",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "id": "formation-evaluation-a-chaud",
+    "keyword": "évaluation à chaud formation modèle",
+    "variants": [
+      "évaluation à chaud formation",
+      "évaluation à chaud formation qualiopi",
+      "questionnaire de satisfaction formation",
+      "questionnaire de satisfaction formation exemple",
+      "questionnaire de satisfaction formation à chaud",
+      "questionnaire de satisfaction formation à froid",
+      "questionnaire de satisfaction formation en ligne",
+      "évaluation à chaud et à froid formation",
+      "fiche évaluation formation à chaud"
+    ],
+    "sector": "formation",
+    "intent": "modèle",
+    "format": "modèle commenté",
+    "difficulty": "moyenne",
+    "businessFit": 3,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "évaluation à chaud formation modèle",
+        "évaluation à chaud formation pdf",
+        "évaluation à chaud formation qualiopi",
+        "fiche d évaluation à chaud de formation modèle word",
+        "questionnaire de satisfaction formation exemple gratuit",
+        "questionnaire de satisfaction formation à chaud",
+        "questionnaire de satisfaction formation à froid",
+        "questionnaire de satisfaction formation en ligne",
+        "évaluation formateur qualiopi"
+      ],
+      "gsc": null,
+      "serp": "Certiforma occupe plusieurs places (modèles, évaluation à chaud, à froid), puis Learnybox, OpenClassrooms, Appvizer, Factorial, Akto et une FAQ Centre Inffo. Ce sont des modèles de questions ; personne ne traite l'envoi, la relance et la consolidation des réponses session par session, ni leur usage comme preuve (indicateur 30) à l'audit."
+    },
+    "reason": "Tâche répétée à chaque session et preuve Qualiopi demandée à l'audit : c'est exactement ce que l'application centrale automatise (envoi après la session, relance, tableau consolidé), avec le cas Calipso Formation comme appui.",
+    "status": "idea",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "id": "formation-prise-en-charge-opco",
+    "keyword": "demande de prise en charge opco",
+    "variants": [
+      "comment demander une prise en charge opco",
+      "comment faire une demande de prise en charge opco",
+      "delai demande de prise en charge opco",
+      "formulaire demande de prise en charge opco",
+      "ou trouver l'accord de prise en charge opco",
+      "attestation de prise en charge par l'opco",
+      "prise en charge opco sans qualiopi",
+      "demande de prise en charge formation opco"
+    ],
+    "sector": "formation",
+    "intent": "informationnelle",
+    "format": "guide",
+    "difficulty": "moyenne",
+    "businessFit": 3,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "demande de prise en charge opco",
+        "delai demande de prise en charge opco",
+        "formulaire demande de prise en charge opco",
+        "comment faire une demande de prise en charge opco",
+        "comment demander une prise en charge opco",
+        "ou trouver l'accord de prise en charge opco",
+        "attestation de prise en charge par l'opco",
+        "prise en charge opco sans qualiopi",
+        "prise en charge opco formation"
+      ],
+      "gsc": null,
+      "serp": "Résultats éclatés : pages et PDF de chaque OPCO (OPCO EP, OPCO Santé, OPCO 2i), questions parlementaires, FAQ d'un organisme (CNFCE), un blog RH. Aucun ne prend le point de vue de l'organisme qui suit des dizaines de demandes et d'accords chez plusieurs OPCO (pièces, délais, accord manquant avant la session)."
+    },
+    "reason": "Dossier de financement cité dans le profil comme perte de temps, en amont de la facturation déjà traitée par fin-subrogation-opco-organisme-formation (qui ne couvre pas la demande) ; le suivi dossier par dossier est le cœur de Calipso Hub. Suggestions d'apprentissage et de contrat de professionnalisation (côté CFA/employeur) laissées de côté.",
+    "status": "idea",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "id": "btp-bon-intervention",
+    "keyword": "bon d'intervention modèle",
+    "variants": [
+      "bon d intervention excel",
+      "bon d'intervention exemple",
+      "bon d'intervention gratuit",
+      "bon d intervention word",
+      "fiche d intervention excel gratuit",
+      "logiciel bon d intervention gratuit",
+      "application bon d intervention gratuit",
+      "bon d'intervention numérique gratuit",
+      "bon d intervention obligatoire",
+      "bon d'intervention maintenance"
+    ],
+    "sector": "btp",
+    "intent": "modèle",
+    "format": "modèle commenté",
+    "difficulty": "moyenne",
+    "businessFit": 3,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "bon d intervention modèle",
+        "bon d intervention excel",
+        "bon d'intervention exemple",
+        "bon d'intervention gratuit",
+        "fiche d intervention excel gratuit",
+        "logiciel bon d intervention gratuit",
+        "application bon d intervention gratuit",
+        "bon d'intervention numérique gratuit",
+        "bon d intervention obligatoire",
+        "bon d intervention maintenance"
+      ],
+      "gsc": null,
+      "serp": "Abby et Obat (guides avec modèle), puis des pages grand public de la DGCCRF, de justice.fr et de l'UFC sur le dépannage, un vieux kit CAPEB et des PDF pédagogiques. Aucune page ne relie le bon signé sur place à la facture, au pointage et à la marge : le bon reste un formulaire isolé."
+    },
+    "reason": "Document quotidien des électriciens, plombiers et chauffagistes en dépannage et maintenance ; le passage du bon papier à la facture est une ressaisie que le système supprime, avec liens naturels vers application-pointage-chantier et le calculateur de coût horaire.",
+    "status": "idea",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "id": "formation-test-positionnement",
+    "keyword": "test de positionnement formation",
+    "variants": [
+      "questionnaire de positionnement formation",
+      "test de positionnement formation exemple",
+      "modele test de positionnement formation",
+      "test de positionnement avant formation",
+      "test de positionnement formation professionnelle",
+      "exemple questionnaire de positionnement formation"
+    ],
+    "sector": "formation",
+    "intent": "modèle",
+    "format": "modèle commenté",
+    "difficulty": "moyenne",
+    "businessFit": 2,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "test de positionnement formation",
+        "questionnaire de positionnement formation",
+        "test de positionnement formation exemple",
+        "test de positionnement formation professionnelle",
+        "modele test de positionnement formation",
+        "test de positionnement avant formation",
+        "exemple questionnaire de positionnement formation"
+      ],
+      "gsc": null,
+      "serp": "Certiforma domine (indicateur 8, rapport, bilan de positionnement, exemples), avec Learnybox, le guide de lecture AFNOR, des PDF Éducation nationale et des documents isolés. Contenus centrés sur les questions à poser ; la conservation de la trace datée par stagiaire et l'adaptation du parcours qui en découle restent peu traitées."
+    },
+    "reason": "Preuve Qualiopi exigée pour chaque stagiaire (indicateur 8), que documents-obligatoires-qualiopi cite sans la détailler ; intérêt 2 car une bonne part de la demande porte sur le contenu pédagogique du test, pas sur sa gestion.",
+    "status": "idea",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "id": "immobilier-contrat-conciergerie",
+    "keyword": "contrat de conciergerie modèle",
+    "variants": [
+      "contrat de conciergerie modèle gratuit",
+      "contrat de conciergerie location courte durée",
+      "contrat de conciergerie location saisonnière",
+      "exemple de contrat de conciergerie airbnb",
+      "contrat type conciergerie airbnb",
+      "contrat entre conciergerie et proprietaire",
+      "contrat de prestation de conciergerie",
+      "comment rompre un contrat de conciergerie",
+      "résiliation contrat de conciergerie"
+    ],
+    "sector": "immobilier",
+    "intent": "modèle",
+    "format": "modèle commenté",
+    "difficulty": "moyenne",
+    "businessFit": 2,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "contrat de conciergerie modèle gratuit",
+        "contrat de conciergerie location courte durée",
+        "exemple de contrat de conciergerie airbnb",
+        "comment rompre un contrat de conciergerie",
+        "contrat de conciergerie airbnb pdf",
+        "contrat type conciergerie airbnb",
+        "contrat entre conciergerie et proprietaire",
+        "contrat de prestation de conciergerie",
+        "résiliation contrat de conciergerie"
+      ],
+      "gsc": null,
+      "serp": "Lodgify (modèle gratuit et pack validé par avocat), Eldorado Immobilier, PriceLabs, Rentaplus, quelques blogs de conciergeries et comparateurs. Modèles et listes de clauses ; aucun ne montre comment chaque clause (assiette de commission, postes refacturés, rythme de facturation) devient une règle que la facture et le relevé du propriétaire doivent appliquer."
+    },
+    "reason": "Le gérant de conciergerie rédige un contrat par propriétaire et ses règles pilotent ensuite facturation et relevés (angle déjà posé dans automatiser-sa-conciergerie) ; intérêt 2 car le sujet est d'abord juridique : on explique les clauses, on renvoie à l'avocat, la variante « sans carte G » reste à carte-g-conciergerie.",
+    "status": "idea",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "id": "btp-mention-tva-taux-reduit",
+    "keyword": "attestation tva 10 travaux",
+    "variants": [
+      "attestation tva 10 travaux obligatoire",
+      "attestation simplifiée tva 10 travaux",
+      "attestation normale tva 10 travaux",
+      "attestation tva 10 renovation",
+      "attestation tva 10 travaux rénovation",
+      "document tva 10 travaux"
+    ],
+    "sector": "btp",
+    "intent": "informationnelle",
+    "format": "guide",
+    "difficulty": "moyenne",
+    "businessFit": 2,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "attestation tva 10 travaux obligatoire",
+        "attestation tva 10 travaux",
+        "document tva 10 travaux",
+        "attestation simplifiée tva 10 travaux",
+        "attestation normale tva 10 travaux",
+        "attestation tva 10 renovation",
+        "attestation tva 10 travaux rénovation"
+      ],
+      "gsc": null,
+      "serp": "FFB et CAPEB (actualités, souvent pour adhérents), KPMG Avocats, Crowe, comparepdp et le BOFiP : tous disent que l'attestation Cerfa a disparu en 2025 au profit d'une mention sur devis et facture (modèles BOFiP d'octobre 2025, mention facture signalée par la CAPEB en septembre 2026, à vérifier). Aucune page ne montre comment intégrer la mention dans ses modèles de devis et de factures ni comment garder la trace de l'accord du client."
+    },
+    "reason": "La requête « attestation » est encore tapée alors que la règle a changé : le patron de second œuvre doit mettre à jour ses modèles de devis et de factures, ce que le système fait une fois pour tous les documents. Règle expliquée avec le BOFiP cité, sans avis fiscal tranché.",
+    "status": "idea",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "id": "formation-programme-de-formation",
+    "keyword": "programme de formation mentions obligatoires",
+    "variants": [
+      "programme de formation modèle gratuit",
+      "programme de formation exemple",
+      "programme de formation type",
+      "programme de formation type qualiopi",
+      "comment rédiger un programme de formation",
+      "comment faire un programme de formation"
+    ],
+    "sector": "formation",
+    "intent": "modèle",
+    "format": "modèle commenté",
+    "difficulty": "moyenne",
+    "businessFit": 2,
+    "target": "new",
+    "evidence": {
+      "autocomplete": [
+        "programme de formation modèle gratuit",
+        "programme de formation exemple",
+        "programme de formation mentions obligatoires",
+        "programme de formation type",
+        "programme de formation type qualiopi",
+        "comment rédiger un programme de formation",
+        "comment faire un programme de formation",
+        "comment creer un programme de formation"
+      ],
+      "gsc": null,
+      "serp": "Certiforma (liste de mentions, modèle), guide de lecture Qualiopi AFNOR, Centre Inffo, DREETS et pages universitaires. Aucun texte officiel ne donne une liste unique dans les extraits ; personne ne traite la tenue à jour de dizaines de programmes (version, date, accessibilité) entre le catalogue, la convention et l'audit."
+    },
+    "reason": "Document de base de chaque action, demandé par l'auditeur et les financeurs, qui se démultiplie avec le catalogue : l'angle est de le tenir à un seul endroit pour qu'il alimente convention et convocations ; intérêt 2 car la demande porte surtout sur la rédaction.",
+    "status": "idea",
+    "updatedAt": "2027-01-01"
+  },
+  {
+    "id": "btp-autoliquidation-mention-facture",
+    "keyword": "autoliquidation tva btp mention sur facture",
+    "variants": [
+      "autoliquidation tva sous traitance mention facture",
+      "autoliquidation btp mention",
+      "autoliquidation tva sous traitance btp",
+      "autoliquidation tva sous traitance exemple",
+      "autoliquidation tva btp comptabilisation",
+      "autoliquidation btp ca3",
+      "autoliquidation tva sous traitance ecriture comptable"
+    ],
+    "sector": "btp",
+    "intent": "informationnelle",
+    "format": "guide",
+    "difficulty": "forte",
+    "businessFit": 2,
+    "target": "/articles/sous-traitance-btp-paiement-direct/",
+    "evidence": {
+      "autocomplete": [
+        "autoliquidation tva btp mention sur facture",
+        "autoliquidation btp sous traitance",
+        "autoliquidation btp mention",
+        "autoliquidation tva btp 2026",
+        "tva autoliquidation btp comptabilisation",
+        "autoliquidation btp ca3",
+        "autoliquidation tva sous traitance mention facture",
+        "autoliquidation tva sous traitance exemple",
+        "autoliquidation tva sous traitance ecriture comptable"
+      ],
+      "gsc": null,
+      "serp": "BOFiP, justice.fr, Legalstart, Pennylane, Keobiz, Obat, Abby, Indy, Clementine, Legifiscal : première page solide, mais des fiches fiscales génériques, sans exemple de situation de travaux ni de passage à la facture électronique de septembre 2027."
+    },
+    "reason": "L'article sous-traitance-btp-paiement-direct (1 043 mots) vise déjà « autoliquidation TVA sous-traitance » et n'y consacre qu'une section : on l'enrichit (mention exacte, exemple de situation en autoliquidation avec le calculateur, CA3, facture électronique) plutôt que de créer une page concurrente. Requête forte retenue pour cet atout, l'article existant et le calculateur.",
+    "status": "idea",
+    "updatedAt": "2027-01-01"
   }
 ]
